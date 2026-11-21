@@ -1,0 +1,5 @@
+retry,initial,chosen,geometry_pass,delta_closer,center_no_worse,ring_no_worse,hf_below_ceiling
+fb1,quant1,quant1,1,1,0,1,1
+repeat1,quant1,quant1,1,0,0,1,1
+fb2,quant2,quant2,1,0,0,1,1
+repeat2,quant2,quant2,1,0,0,0,1

@@ -1,0 +1,32 @@
+case,lesion,diagnosis,sol,astra,pattern
+L067,L067_1,Hemangioma,1,1,both
+L067,L067_2,Hemangioma,0,0,neither
+L067,L067_3,Post op/Post RFA defect,0,0,neither
+L067,L067_4,Benign cyst,0,0,neither
+L067,L067_5,Benign cyst,0,0,neither
+L096,L096_1,Cancer (metastasis),1,1,both
+L096,L096_2,Cancer (metastasis),0,0,neither
+L096,L096_3,Hemangioma,0,0,neither
+L096,L096_4,Cancer (metastasis),0,0,neither
+L096,L096_5,Vascular - Perfusion defect,0,0,neither
+L143,L143_1,Cancer (metastasis),1,1,both
+L143,L143_2,Benign cyst,0,0,neither
+L143,L143_3,Cancer (metastasis),1,1,both
+L143,L143_4,Cancer (metastasis),0,0,neither
+L192,L192_1,Cancer (metastasis),0,0,neither
+L192,L192_2,Cancer (metastasis),0,0,neither
+L192,L192_3,Cancer (metastasis),0,0,neither
+L192,L192_4,Cancer (metastasis),0,1,astra_only
+L192,L192_5,Cancer (metastasis),0,0,neither
+L286,L286_1,Cancer (metastasis),0,1,astra_only
+L291,L291_1,Cancer (metastasis),0,0,neither
+L291,L291_2,Cancer (metastasis),0,0,neither
+L291,L291_3,Cancer (metastasis),0,0,neither
+L291,L291_4,Cancer (metastasis),0,0,neither
+L291,L291_5,Cancer (metastasis),0,0,neither
+L291,L291_6,Focal fat/focal fatty sparing,0,0,neither
+L291,L291_7,Focal fat/focal fatty sparing,0,0,neither
+L291,L291_8,Focal fat/focal fatty sparing,0,0,neither
+L310,L310_1,Cancer (metastasis),1,1,both
+L506,L506_1,Cancer (metastasis),1,1,both
+L506,L506_2,Cancer (metastasis),0,0,neither
