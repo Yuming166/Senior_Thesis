@@ -1,0 +1,8024 @@
+[
+  {
+    "case": "L057",
+    "lesion": "L057_2",
+    "role": "K",
+    "x": 217.77165027771377,
+    "y": 184.25098907974757,
+    "z": 105.0,
+    "radius_pixels": 25.224,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.9999998807907104,
+    "founddiff_native_peak": 0.9999998807907104,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        184,
+        252
+      ],
+      [
+        150,
+        218
+      ],
+      [
+        103,
+        108
+      ]
+    ],
+    "edit_xyz": [
+      [
+        196,
+        240
+      ],
+      [
+        162,
+        206
+      ],
+      [
+        104,
+        107
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057_2.npz",
+    "sha256": "421df8fa18b46d0801d20ce86143df6d19908af7e88945cde85bdc7f9d9238b6",
+    "paired_only": false
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-parenchyma-1",
+    "role": "parenchyma",
+    "x": 121,
+    "y": 232,
+    "z": 120,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        87,
+        155
+      ],
+      [
+        198,
+        266
+      ],
+      [
+        118,
+        123
+      ]
+    ],
+    "edit_xyz": [
+      [
+        99,
+        143
+      ],
+      [
+        210,
+        254
+      ],
+      [
+        119,
+        122
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-parenchyma-1.npz",
+    "sha256": "9ded24c435b3837f557b52c4115fdeab613824e9f7fecdec9ef72c3cbe32bc9e",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-parenchyma-2",
+    "role": "parenchyma",
+    "x": 119,
+    "y": 216,
+    "z": 92,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        85,
+        153
+      ],
+      [
+        182,
+        250
+      ],
+      [
+        90,
+        95
+      ]
+    ],
+    "edit_xyz": [
+      [
+        97,
+        141
+      ],
+      [
+        194,
+        238
+      ],
+      [
+        91,
+        94
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-parenchyma-2.npz",
+    "sha256": "5eb25da89ad99e621af6789198f28d485a7850998699192309942870c4e15eb7",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-parenchyma-3",
+    "role": "parenchyma",
+    "x": 97,
+    "y": 242,
+    "z": 85,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        63,
+        131
+      ],
+      [
+        208,
+        276
+      ],
+      [
+        83,
+        88
+      ]
+    ],
+    "edit_xyz": [
+      [
+        75,
+        119
+      ],
+      [
+        220,
+        264
+      ],
+      [
+        84,
+        87
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-parenchyma-3.npz",
+    "sha256": "67ae8808d0975daa3649e756c09c5cc5b66f3a638db25ce6df6db313e40c3102",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-parenchyma-4",
+    "role": "parenchyma",
+    "x": 143,
+    "y": 175,
+    "z": 127,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        109,
+        177
+      ],
+      [
+        141,
+        209
+      ],
+      [
+        125,
+        130
+      ]
+    ],
+    "edit_xyz": [
+      [
+        121,
+        165
+      ],
+      [
+        153,
+        197
+      ],
+      [
+        126,
+        129
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-parenchyma-4.npz",
+    "sha256": "dc18786808f90faaa1539c3cb0d5d6a1906753b9eb260432c9125165fd1ea966",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-edge-1",
+    "role": "edge",
+    "x": 78,
+    "y": 281,
+    "z": 95,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        44,
+        112
+      ],
+      [
+        247,
+        315
+      ],
+      [
+        93,
+        98
+      ]
+    ],
+    "edit_xyz": [
+      [
+        56,
+        100
+      ],
+      [
+        259,
+        303
+      ],
+      [
+        94,
+        97
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-edge-1.npz",
+    "sha256": "008c8e58cd151a84833ac3823052af04a561837e6c7f324db0d9dc2120c4dfe6",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-edge-2",
+    "role": "edge",
+    "x": 129,
+    "y": 330,
+    "z": 130,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        95,
+        163
+      ],
+      [
+        296,
+        364
+      ],
+      [
+        128,
+        133
+      ]
+    ],
+    "edit_xyz": [
+      [
+        107,
+        151
+      ],
+      [
+        308,
+        352
+      ],
+      [
+        129,
+        132
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-edge-2.npz",
+    "sha256": "a110155f547fe86d3aa534249d0813fa1b42af2d36bdce986a5fb36121b59424",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-edge-3",
+    "role": "edge",
+    "x": 152,
+    "y": 238,
+    "z": 106,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        118,
+        186
+      ],
+      [
+        204,
+        272
+      ],
+      [
+        104,
+        109
+      ]
+    ],
+    "edit_xyz": [
+      [
+        130,
+        174
+      ],
+      [
+        216,
+        260
+      ],
+      [
+        105,
+        108
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-edge-3.npz",
+    "sha256": "6d7328d4cdaf4b79da6b7f4aa0977dbd3709e1a9ab504bafb8cfcf180e7590f7",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-edge-4",
+    "role": "edge",
+    "x": 152,
+    "y": 153,
+    "z": 123,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        118,
+        186
+      ],
+      [
+        119,
+        187
+      ],
+      [
+        121,
+        126
+      ]
+    ],
+    "edit_xyz": [
+      [
+        130,
+        174
+      ],
+      [
+        131,
+        175
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-edge-4.npz",
+    "sha256": "ad67e8be2b4806dbc58b18544ce9d1e1962534061f9ceeff0d210a53a467a38b",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-vessel_like-1",
+    "role": "vessel_like",
+    "x": 96,
+    "y": 250,
+    "z": 88,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        62,
+        130
+      ],
+      [
+        216,
+        284
+      ],
+      [
+        86,
+        91
+      ]
+    ],
+    "edit_xyz": [
+      [
+        74,
+        118
+      ],
+      [
+        228,
+        272
+      ],
+      [
+        87,
+        90
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-vessel_like-1.npz",
+    "sha256": "c0c7917b5ba5f418cc2dace846e1dd410e5f3a5824362d8fcdf47c6730a14209",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-vessel_like-2",
+    "role": "vessel_like",
+    "x": 174,
+    "y": 219,
+    "z": 130,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        140,
+        208
+      ],
+      [
+        185,
+        253
+      ],
+      [
+        128,
+        133
+      ]
+    ],
+    "edit_xyz": [
+      [
+        152,
+        196
+      ],
+      [
+        197,
+        241
+      ],
+      [
+        129,
+        132
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-vessel_like-2.npz",
+    "sha256": "22633d71d7f4745f99e4ca0cb1b497c8157590b137c691148762ae820bd03a9c",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-vessel_like-3",
+    "role": "vessel_like",
+    "x": 126,
+    "y": 277,
+    "z": 106,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        92,
+        160
+      ],
+      [
+        243,
+        311
+      ],
+      [
+        104,
+        109
+      ]
+    ],
+    "edit_xyz": [
+      [
+        104,
+        148
+      ],
+      [
+        255,
+        299
+      ],
+      [
+        105,
+        108
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-vessel_like-3.npz",
+    "sha256": "e21a149de57f629225372d6959346bcbabffee0d8fa08c096ac3a196d778a3c8",
+    "paired_only": true
+  },
+  {
+    "case": "L057",
+    "lesion": "L057-vessel_like-4",
+    "role": "vessel_like",
+    "x": 188,
+    "y": 234,
+    "z": 123,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        154,
+        222
+      ],
+      [
+        200,
+        268
+      ],
+      [
+        121,
+        126
+      ]
+    ],
+    "edit_xyz": [
+      [
+        166,
+        210
+      ],
+      [
+        212,
+        256
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "spacing_z": 2.9997551441192627,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L057-vessel_like-4.npz",
+    "sha256": "a3ade9ecbd34bba34d0368809ceaae05b0f5286829c5cca269433e7bf184c7b2",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071_1",
+    "role": "K",
+    "x": 158.1617050259458,
+    "y": 243.3256433588765,
+    "z": 69.0,
+    "radius_pixels": 8.20061,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 3,
+    "founddiff_candidate_score": 0.8747207522392273,
+    "founddiff_native_peak": 0.8747207522392273,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        126,
+        190
+      ],
+      [
+        211,
+        275
+      ],
+      [
+        67,
+        72
+      ]
+    ],
+    "edit_xyz": [
+      [
+        138,
+        178
+      ],
+      [
+        223,
+        263
+      ],
+      [
+        68,
+        71
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071_1.npz",
+    "sha256": "3ede9e0714b3dfd7a2d40034632b8088b114674c05a74f9a09baa8569d177d41",
+    "paired_only": false
+  },
+  {
+    "case": "L071",
+    "lesion": "L071_2",
+    "role": "K",
+    "x": 231.55053798543858,
+    "y": 120.91946866424263,
+    "z": 73.0,
+    "radius_pixels": 6.5192,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 0.9979652166366577,
+    "founddiff_native_peak": 0.9979652166366577,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        200,
+        264
+      ],
+      [
+        89,
+        153
+      ],
+      [
+        71,
+        76
+      ]
+    ],
+    "edit_xyz": [
+      [
+        212,
+        252
+      ],
+      [
+        101,
+        141
+      ],
+      [
+        72,
+        75
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071_2.npz",
+    "sha256": "07ffd9af9360ca1641f9af43f98244f42501c73548960471f08f5ac2072fb607",
+    "paired_only": false
+  },
+  {
+    "case": "L071",
+    "lesion": "L071_3",
+    "role": "other",
+    "x": 115.20874599623758,
+    "y": 231.94029875650557,
+    "z": 65.0,
+    "radius_pixels": 5.40833,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 11,
+    "founddiff_candidate_score": 0.03514484688639641,
+    "founddiff_native_peak": 0.03514484688639641,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        83,
+        147
+      ],
+      [
+        200,
+        264
+      ],
+      [
+        63,
+        68
+      ]
+    ],
+    "edit_xyz": [
+      [
+        95,
+        135
+      ],
+      [
+        212,
+        252
+      ],
+      [
+        64,
+        67
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071_3.npz",
+    "sha256": "fde6014a33b951cdd3046d9de9a16dfaedf82bd613232d6189810e6e0d346514",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071_4",
+    "role": "other",
+    "x": 140.8700326642297,
+    "y": 233.16178302459952,
+    "z": 64.0,
+    "radius_pixels": 4.24264,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": "",
+    "founddiff_candidate_score": "",
+    "founddiff_native_peak": 0.00024346048303414136,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        109,
+        173
+      ],
+      [
+        201,
+        265
+      ],
+      [
+        62,
+        67
+      ]
+    ],
+    "edit_xyz": [
+      [
+        121,
+        161
+      ],
+      [
+        213,
+        253
+      ],
+      [
+        63,
+        66
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071_4.npz",
+    "sha256": "4255975fa1189570897c71c06fe3817695684b3231026719e1583490bba978f2",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071_6",
+    "role": "other",
+    "x": 172.26410618861075,
+    "y": 133.72274616838592,
+    "z": 70.0,
+    "radius_pixels": 5.70088,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": "",
+    "founddiff_candidate_score": "",
+    "founddiff_native_peak": 6.553815910592675e-05,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        140,
+        204
+      ],
+      [
+        102,
+        166
+      ],
+      [
+        68,
+        73
+      ]
+    ],
+    "edit_xyz": [
+      [
+        152,
+        192
+      ],
+      [
+        114,
+        154
+      ],
+      [
+        69,
+        72
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071_6.npz",
+    "sha256": "282e73728f452adc820ada126f3b2900f365aaa37378dff0ff6b2c3e5da2938a",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-parenchyma-1",
+    "role": "parenchyma",
+    "x": 220,
+    "y": 236,
+    "z": 75,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        188,
+        252
+      ],
+      [
+        204,
+        268
+      ],
+      [
+        73,
+        78
+      ]
+    ],
+    "edit_xyz": [
+      [
+        200,
+        240
+      ],
+      [
+        216,
+        256
+      ],
+      [
+        74,
+        77
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-parenchyma-1.npz",
+    "sha256": "a95211cbe624c53c94d429e079cfe83cc80dabd3100e65af2826d963b670e7ab",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-parenchyma-2",
+    "role": "parenchyma",
+    "x": 165,
+    "y": 223,
+    "z": 87,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        133,
+        197
+      ],
+      [
+        191,
+        255
+      ],
+      [
+        85,
+        90
+      ]
+    ],
+    "edit_xyz": [
+      [
+        145,
+        185
+      ],
+      [
+        203,
+        243
+      ],
+      [
+        86,
+        89
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-parenchyma-2.npz",
+    "sha256": "31990e6b0dd0adf1056a80c5c1157a292ff47b5b8f47f0798a0fd14c52f12c1a",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-parenchyma-3",
+    "role": "parenchyma",
+    "x": 218,
+    "y": 150,
+    "z": 68,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        186,
+        250
+      ],
+      [
+        118,
+        182
+      ],
+      [
+        66,
+        71
+      ]
+    ],
+    "edit_xyz": [
+      [
+        198,
+        238
+      ],
+      [
+        130,
+        170
+      ],
+      [
+        67,
+        70
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-parenchyma-3.npz",
+    "sha256": "76828abe64abab91f380709a47f2dfb2139cf2c6160919f50d49954783ea4eb6",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-parenchyma-4",
+    "role": "parenchyma",
+    "x": 142,
+    "y": 167,
+    "z": 42,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        110,
+        174
+      ],
+      [
+        135,
+        199
+      ],
+      [
+        40,
+        45
+      ]
+    ],
+    "edit_xyz": [
+      [
+        122,
+        162
+      ],
+      [
+        147,
+        187
+      ],
+      [
+        41,
+        44
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-parenchyma-4.npz",
+    "sha256": "9229d165548ca685a4266023bee7c9bf1b31f2a13a43b2236f7796a5a50fb36a",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-edge-1",
+    "role": "edge",
+    "x": 164,
+    "y": 322,
+    "z": 64,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        132,
+        196
+      ],
+      [
+        290,
+        354
+      ],
+      [
+        62,
+        67
+      ]
+    ],
+    "edit_xyz": [
+      [
+        144,
+        184
+      ],
+      [
+        302,
+        342
+      ],
+      [
+        63,
+        66
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-edge-1.npz",
+    "sha256": "c419079c8a18bc9f3a0c2ffe932bde989dd28b4c82982f83ad34417246bebb63",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-edge-2",
+    "role": "edge",
+    "x": 97,
+    "y": 280,
+    "z": 53,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        65,
+        129
+      ],
+      [
+        248,
+        312
+      ],
+      [
+        51,
+        56
+      ]
+    ],
+    "edit_xyz": [
+      [
+        77,
+        117
+      ],
+      [
+        260,
+        300
+      ],
+      [
+        52,
+        55
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-edge-2.npz",
+    "sha256": "4bdccb460b10cdffb787109e3d206ed0a9c12d6e77b43a0fe49880ce18bf81d6",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-edge-3",
+    "role": "edge",
+    "x": 189,
+    "y": 209,
+    "z": 87,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        157,
+        221
+      ],
+      [
+        177,
+        241
+      ],
+      [
+        85,
+        90
+      ]
+    ],
+    "edit_xyz": [
+      [
+        169,
+        209
+      ],
+      [
+        189,
+        229
+      ],
+      [
+        86,
+        89
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-edge-3.npz",
+    "sha256": "22ec608a3587a57e533f1d59011e5045fbdf6030cd7f14c6138e816ca53d7228",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-edge-4",
+    "role": "edge",
+    "x": 194,
+    "y": 165,
+    "z": 57,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        162,
+        226
+      ],
+      [
+        133,
+        197
+      ],
+      [
+        55,
+        60
+      ]
+    ],
+    "edit_xyz": [
+      [
+        174,
+        214
+      ],
+      [
+        145,
+        185
+      ],
+      [
+        56,
+        59
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-edge-4.npz",
+    "sha256": "00740e7f5b3d5875d35bbdd3f2535c78e5b04a05cfa7cc25e6c796541082d657",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-vessel_like-1",
+    "role": "vessel_like",
+    "x": 140,
+    "y": 245,
+    "z": 57,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        108,
+        172
+      ],
+      [
+        213,
+        277
+      ],
+      [
+        55,
+        60
+      ]
+    ],
+    "edit_xyz": [
+      [
+        120,
+        160
+      ],
+      [
+        225,
+        265
+      ],
+      [
+        56,
+        59
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-vessel_like-1.npz",
+    "sha256": "8c71041ba9c2cc643c136a8e71d4a016c5a161ac4f36774fa064d01cc6c5b07e",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-vessel_like-2",
+    "role": "vessel_like",
+    "x": 143,
+    "y": 228,
+    "z": 53,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        111,
+        175
+      ],
+      [
+        196,
+        260
+      ],
+      [
+        51,
+        56
+      ]
+    ],
+    "edit_xyz": [
+      [
+        123,
+        163
+      ],
+      [
+        208,
+        248
+      ],
+      [
+        52,
+        55
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-vessel_like-2.npz",
+    "sha256": "605d76ec131758038d0e8f566a31755cb62c5ef08b8cf6a5ce18cbf3825a5e09",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-vessel_like-3",
+    "role": "vessel_like",
+    "x": 133,
+    "y": 219,
+    "z": 49,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        101,
+        165
+      ],
+      [
+        187,
+        251
+      ],
+      [
+        47,
+        52
+      ]
+    ],
+    "edit_xyz": [
+      [
+        113,
+        153
+      ],
+      [
+        199,
+        239
+      ],
+      [
+        48,
+        51
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-vessel_like-3.npz",
+    "sha256": "4eab91f4d0239514350fb53c35f3e40fb36c85dc88d0ebdede62e2fb3443fa2d",
+    "paired_only": true
+  },
+  {
+    "case": "L071",
+    "lesion": "L071-vessel_like-4",
+    "role": "vessel_like",
+    "x": 146,
+    "y": 290,
+    "z": 64,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        114,
+        178
+      ],
+      [
+        258,
+        322
+      ],
+      [
+        62,
+        67
+      ]
+    ],
+    "edit_xyz": [
+      [
+        126,
+        166
+      ],
+      [
+        270,
+        310
+      ],
+      [
+        63,
+        66
+      ]
+    ],
+    "spacing_z": 2.999951124191284,
+    "shape": [
+      512,
+      512,
+      154
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L071-vessel_like-4.npz",
+    "sha256": "15653ccf7a03777e02685fa89bdb96bf965333278ef428d6709925b92dad2f43",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077_1",
+    "role": "K",
+    "x": 96.15782279274538,
+    "y": 270.46335025456665,
+    "z": 130.0,
+    "radius_pixels": 13.8293,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        64,
+        128
+      ],
+      [
+        238,
+        302
+      ],
+      [
+        128,
+        133
+      ]
+    ],
+    "edit_xyz": [
+      [
+        76,
+        116
+      ],
+      [
+        250,
+        290
+      ],
+      [
+        129,
+        132
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077_1.npz",
+    "sha256": "d7736e9a18bf48ed7819732227161309c0da4a29376d049f922a18902cf3108f",
+    "paired_only": false
+  },
+  {
+    "case": "L077",
+    "lesion": "L077_2",
+    "role": "other",
+    "x": 101.92626180254797,
+    "y": 190.4039860002831,
+    "z": 123.0,
+    "radius_pixels": 4.60977,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 6,
+    "founddiff_candidate_score": 0.31362995505332947,
+    "founddiff_native_peak": 0.31362995505332947,
+    "routine_top50": 1,
+    "scope_top50": 0,
+    "scope_rank": 6,
+    "scope_candidate_score": 0.3515336513519287,
+    "training_reason": "local_reference_not_actionable_or_unchecked",
+    "context_xyz": [
+      [
+        70,
+        134
+      ],
+      [
+        158,
+        222
+      ],
+      [
+        121,
+        126
+      ]
+    ],
+    "edit_xyz": [
+      [
+        82,
+        122
+      ],
+      [
+        170,
+        210
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077_2.npz",
+    "sha256": "62149b3e243445f278863d399b5580e8789ca3eb4b21594db6d4389771a2ebd7",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077_4",
+    "role": "R",
+    "x": 103.5437181714567,
+    "y": 274.93992957883825,
+    "z": 137.0,
+    "radius_pixels": 8.32166,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": "",
+    "founddiff_candidate_score": "",
+    "founddiff_native_peak": 5.391084050643258e-05,
+    "routine_top50": 1,
+    "scope_top50": 1,
+    "scope_rank": 4,
+    "scope_candidate_score": 0.8423450589179993,
+    "training_reason": "matched_same_scope_threshold_crossing",
+    "context_xyz": [
+      [
+        72,
+        136
+      ],
+      [
+        243,
+        307
+      ],
+      [
+        135,
+        140
+      ]
+    ],
+    "edit_xyz": [
+      [
+        84,
+        124
+      ],
+      [
+        255,
+        295
+      ],
+      [
+        136,
+        139
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077_4.npz",
+    "sha256": "8112f48fa100aaed529dec427117cb9e9850b8fb06bc3e4b0513134e6cd8c0db",
+    "paired_only": false
+  },
+  {
+    "case": "L077",
+    "lesion": "L077_5",
+    "role": "other",
+    "x": 318.627082617915,
+    "y": 214.43765161914968,
+    "z": 134.0,
+    "radius_pixels": 9.61769,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 13,
+    "founddiff_candidate_score": 0.024798160418868065,
+    "founddiff_native_peak": 0.024798160418868065,
+    "routine_top50": 1,
+    "scope_top50": 0,
+    "scope_rank": 7,
+    "scope_candidate_score": 0.2512800693511963,
+    "training_reason": "local_reference_not_actionable_or_unchecked",
+    "context_xyz": [
+      [
+        287,
+        351
+      ],
+      [
+        182,
+        246
+      ],
+      [
+        132,
+        137
+      ]
+    ],
+    "edit_xyz": [
+      [
+        299,
+        339
+      ],
+      [
+        194,
+        234
+      ],
+      [
+        133,
+        136
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077_5.npz",
+    "sha256": "39bb002ae02123012334767e2138313d08a7f1a5f2f843f4bf9fb3b38acbcd03",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077_6",
+    "role": "K",
+    "x": 111.62564742365163,
+    "y": 185.46784665939535,
+    "z": 133.0,
+    "radius_pixels": 10.7935,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        80,
+        144
+      ],
+      [
+        153,
+        217
+      ],
+      [
+        131,
+        136
+      ]
+    ],
+    "edit_xyz": [
+      [
+        92,
+        132
+      ],
+      [
+        165,
+        205
+      ],
+      [
+        132,
+        135
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077_6.npz",
+    "sha256": "164197547e6882d20a235bb7d3b66109761fa91d93b62a027afc7f5d1193bb5f",
+    "paired_only": false
+  },
+  {
+    "case": "L077",
+    "lesion": "L077_7",
+    "role": "other",
+    "x": 225.6270996963355,
+    "y": 141.56729916440594,
+    "z": 133.0,
+    "radius_pixels": 4.74342,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": "",
+    "founddiff_candidate_score": "",
+    "founddiff_native_peak": 0.00021995337738189846,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        194,
+        258
+      ],
+      [
+        110,
+        174
+      ],
+      [
+        131,
+        136
+      ]
+    ],
+    "edit_xyz": [
+      [
+        206,
+        246
+      ],
+      [
+        122,
+        162
+      ],
+      [
+        132,
+        135
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077_7.npz",
+    "sha256": "78f66dd4fbffb8bb2e9e4274b0146dad2c82adb4456af706c11fea9300c5d109",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-parenchyma-1",
+    "role": "parenchyma",
+    "x": 158,
+    "y": 216,
+    "z": 150,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        126,
+        190
+      ],
+      [
+        184,
+        248
+      ],
+      [
+        148,
+        153
+      ]
+    ],
+    "edit_xyz": [
+      [
+        138,
+        178
+      ],
+      [
+        196,
+        236
+      ],
+      [
+        149,
+        152
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-parenchyma-1.npz",
+    "sha256": "802be98eb21e74346e3558829d0f53b15a9298a23571b9d844e32c24411ac4e9",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-parenchyma-2",
+    "role": "parenchyma",
+    "x": 204,
+    "y": 218,
+    "z": 143,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        172,
+        236
+      ],
+      [
+        186,
+        250
+      ],
+      [
+        141,
+        146
+      ]
+    ],
+    "edit_xyz": [
+      [
+        184,
+        224
+      ],
+      [
+        198,
+        238
+      ],
+      [
+        142,
+        145
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-parenchyma-2.npz",
+    "sha256": "8000ab7789f44e71d7a288e5e7c5c0799dca4a6e55d9427375a81233ba16e9b8",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-parenchyma-3",
+    "role": "parenchyma",
+    "x": 168,
+    "y": 226,
+    "z": 139,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        136,
+        200
+      ],
+      [
+        194,
+        258
+      ],
+      [
+        137,
+        142
+      ]
+    ],
+    "edit_xyz": [
+      [
+        148,
+        188
+      ],
+      [
+        206,
+        246
+      ],
+      [
+        138,
+        141
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-parenchyma-3.npz",
+    "sha256": "581194724ab3131b77daedffd069cbe022347171524774165885ba9469bd3f6e",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-parenchyma-4",
+    "role": "parenchyma",
+    "x": 178,
+    "y": 189,
+    "z": 123,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        146,
+        210
+      ],
+      [
+        157,
+        221
+      ],
+      [
+        121,
+        126
+      ]
+    ],
+    "edit_xyz": [
+      [
+        158,
+        198
+      ],
+      [
+        169,
+        209
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-parenchyma-4.npz",
+    "sha256": "c20a73a5e57bfeac22097b6f85346b3ef9b6fb034357d868c6d79335eb4ee791",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-edge-1",
+    "role": "edge",
+    "x": 138,
+    "y": 126,
+    "z": 129,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        106,
+        170
+      ],
+      [
+        94,
+        158
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        118,
+        158
+      ],
+      [
+        106,
+        146
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-edge-1.npz",
+    "sha256": "84430ba29c7e2702690096a691ff54061d6fccebc3b1c949d4007ec4504105f1",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-edge-2",
+    "role": "edge",
+    "x": 204,
+    "y": 101,
+    "z": 123,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        172,
+        236
+      ],
+      [
+        69,
+        133
+      ],
+      [
+        121,
+        126
+      ]
+    ],
+    "edit_xyz": [
+      [
+        184,
+        224
+      ],
+      [
+        81,
+        121
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-edge-2.npz",
+    "sha256": "54f11d8cc27b1de130f1f1b2a8124bd7013af1b3ac0476eb395aaca8fad511e6",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-edge-3",
+    "role": "edge",
+    "x": 297,
+    "y": 124,
+    "z": 119,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        265,
+        329
+      ],
+      [
+        92,
+        156
+      ],
+      [
+        117,
+        122
+      ]
+    ],
+    "edit_xyz": [
+      [
+        277,
+        317
+      ],
+      [
+        104,
+        144
+      ],
+      [
+        118,
+        121
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-edge-3.npz",
+    "sha256": "e47280611c76de73ce2ba6b5cc2a22735a7e7053b860e8b2926a7acd752cebd1",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-edge-4",
+    "role": "edge",
+    "x": 233,
+    "y": 196,
+    "z": 126,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        201,
+        265
+      ],
+      [
+        164,
+        228
+      ],
+      [
+        124,
+        129
+      ]
+    ],
+    "edit_xyz": [
+      [
+        213,
+        253
+      ],
+      [
+        176,
+        216
+      ],
+      [
+        125,
+        128
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-edge-4.npz",
+    "sha256": "bdd3f74bdce065a0ab4dcb9dbce99055db54600994e77d3621266eb2621940f5",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-vessel_like-1",
+    "role": "vessel_like",
+    "x": 168,
+    "y": 198,
+    "z": 150,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        136,
+        200
+      ],
+      [
+        166,
+        230
+      ],
+      [
+        148,
+        153
+      ]
+    ],
+    "edit_xyz": [
+      [
+        148,
+        188
+      ],
+      [
+        178,
+        218
+      ],
+      [
+        149,
+        152
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-vessel_like-1.npz",
+    "sha256": "0ecae3b25f8668b180796626ab49203e4e5380b39ce35e1d5254b3c24e9bc439",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-vessel_like-2",
+    "role": "vessel_like",
+    "x": 167,
+    "y": 213,
+    "z": 143,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        135,
+        199
+      ],
+      [
+        181,
+        245
+      ],
+      [
+        141,
+        146
+      ]
+    ],
+    "edit_xyz": [
+      [
+        147,
+        187
+      ],
+      [
+        193,
+        233
+      ],
+      [
+        142,
+        145
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-vessel_like-2.npz",
+    "sha256": "4be3e43cc26161913db6a7d80f01dca51fa0da66b29a84a83693c762477c1edb",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-vessel_like-3",
+    "role": "vessel_like",
+    "x": 306,
+    "y": 149,
+    "z": 133,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        274,
+        338
+      ],
+      [
+        117,
+        181
+      ],
+      [
+        131,
+        136
+      ]
+    ],
+    "edit_xyz": [
+      [
+        286,
+        326
+      ],
+      [
+        129,
+        169
+      ],
+      [
+        132,
+        135
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-vessel_like-3.npz",
+    "sha256": "9ca2a14ef4dc2c9ff8d90c987e57ab37aa675a3ff4da5fc4c1bc70e27d9bd19e",
+    "paired_only": true
+  },
+  {
+    "case": "L077",
+    "lesion": "L077-vessel_like-4",
+    "role": "vessel_like",
+    "x": 237,
+    "y": 161,
+    "z": 129,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        205,
+        269
+      ],
+      [
+        129,
+        193
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        217,
+        257
+      ],
+      [
+        141,
+        181
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      161
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L077-vessel_like-4.npz",
+    "sha256": "81ec9e61e95630cb7e98db60c4f4da38de8c96e8bdae5f5fda5f01ec4763d64d",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150_1",
+    "role": "K",
+    "x": 197.35134362237747,
+    "y": 289.1725968100974,
+    "z": 136.0,
+    "radius_pixels": 6.08276,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.9999932050704956,
+    "founddiff_native_peak": 0.9999932050704956,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        165,
+        229
+      ],
+      [
+        257,
+        321
+      ],
+      [
+        134,
+        139
+      ]
+    ],
+    "edit_xyz": [
+      [
+        177,
+        217
+      ],
+      [
+        269,
+        309
+      ],
+      [
+        135,
+        138
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150_1.npz",
+    "sha256": "1ef1675558a5207fb510790372679a7ae570002695f7fec6d3d33c47cf975aab",
+    "paired_only": false
+  },
+  {
+    "case": "L150",
+    "lesion": "L150_2",
+    "role": "other",
+    "x": 284.835719128416,
+    "y": 217.78858975298678,
+    "z": 144.0,
+    "radius_pixels": 7.10634,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 40,
+    "founddiff_candidate_score": 0.00220838887616992,
+    "founddiff_native_peak": 0.00220838887616992,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "local_reference_not_actionable_or_unchecked",
+    "context_xyz": [
+      [
+        253,
+        317
+      ],
+      [
+        186,
+        250
+      ],
+      [
+        142,
+        147
+      ]
+    ],
+    "edit_xyz": [
+      [
+        265,
+        305
+      ],
+      [
+        198,
+        238
+      ],
+      [
+        143,
+        146
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150_2.npz",
+    "sha256": "9cc0776c9cb057dc3e705b38a7350deb507bd2981af5925ae2bd6899fd126835",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150_3",
+    "role": "K",
+    "x": 103.33725082416174,
+    "y": 322.70116016901534,
+    "z": 140.0,
+    "radius_pixels": 14.5,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        71,
+        135
+      ],
+      [
+        291,
+        355
+      ],
+      [
+        138,
+        143
+      ]
+    ],
+    "edit_xyz": [
+      [
+        83,
+        123
+      ],
+      [
+        303,
+        343
+      ],
+      [
+        139,
+        142
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150_3.npz",
+    "sha256": "c48562af736a72e7aa15beb3ff707b44fbdcd4c9f4d5679731549ccb4f7c8148",
+    "paired_only": false
+  },
+  {
+    "case": "L150",
+    "lesion": "L150_4",
+    "role": "K",
+    "x": 160.07232210480092,
+    "y": 254.75205496036784,
+    "z": 153.0,
+    "radius_pixels": 5.59017,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 1,
+    "founddiff_rank": 8,
+    "founddiff_candidate_score": 0.7725306749343872,
+    "founddiff_native_peak": 0.7725306749343872,
+    "routine_top50": 1,
+    "scope_top50": 1,
+    "scope_rank": 4,
+    "scope_candidate_score": 0.9991169571876526,
+    "training_reason": "above_threshold_but_not_top5",
+    "context_xyz": [
+      [
+        128,
+        192
+      ],
+      [
+        223,
+        287
+      ],
+      [
+        151,
+        156
+      ]
+    ],
+    "edit_xyz": [
+      [
+        140,
+        180
+      ],
+      [
+        235,
+        275
+      ],
+      [
+        152,
+        155
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150_4.npz",
+    "sha256": "bc9d0a0d5a6fdac3a2821744eea8c9a25b5eb8404e7d97f4db78a469e9a1fce4",
+    "paired_only": false
+  },
+  {
+    "case": "L150",
+    "lesion": "L150_5",
+    "role": "K",
+    "x": 141.26469119149948,
+    "y": 299.3136360591212,
+    "z": 152.0,
+    "radius_pixels": 7.2111,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 1,
+    "founddiff_rank": 7,
+    "founddiff_candidate_score": 0.814495861530304,
+    "founddiff_native_peak": 0.7051762938499451,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "above_threshold_but_not_top5",
+    "context_xyz": [
+      [
+        109,
+        173
+      ],
+      [
+        267,
+        331
+      ],
+      [
+        150,
+        155
+      ]
+    ],
+    "edit_xyz": [
+      [
+        121,
+        161
+      ],
+      [
+        279,
+        319
+      ],
+      [
+        151,
+        154
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150_5.npz",
+    "sha256": "d04f00e3ba12a45745eca3967ec2883e01c314b4cbfa7cc0da45e9cff6925ce8",
+    "paired_only": false
+  },
+  {
+    "case": "L150",
+    "lesion": "L150_6",
+    "role": "K",
+    "x": 140.41612428449895,
+    "y": 278.54188006838837,
+    "z": 160.0,
+    "radius_pixels": 16.27,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 3,
+    "founddiff_candidate_score": 0.9999864101409912,
+    "founddiff_native_peak": 0.9999759197235107,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        108,
+        172
+      ],
+      [
+        247,
+        311
+      ],
+      [
+        158,
+        163
+      ]
+    ],
+    "edit_xyz": [
+      [
+        120,
+        160
+      ],
+      [
+        259,
+        299
+      ],
+      [
+        159,
+        162
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150_6.npz",
+    "sha256": "63ba1f3ae964ea996ba5761f5fb4ee4f772724cf696094ebe9c2fc9ca149bae0",
+    "paired_only": false
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-parenchyma-1",
+    "role": "parenchyma",
+    "x": 183,
+    "y": 281,
+    "z": 159,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        151,
+        215
+      ],
+      [
+        249,
+        313
+      ],
+      [
+        157,
+        162
+      ]
+    ],
+    "edit_xyz": [
+      [
+        163,
+        203
+      ],
+      [
+        261,
+        301
+      ],
+      [
+        158,
+        161
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-parenchyma-1.npz",
+    "sha256": "3572aa452dd9f57dab033152c7360fe7611d51fbe4fca99d1d2524cf05f92f19",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-parenchyma-2",
+    "role": "parenchyma",
+    "x": 216,
+    "y": 265,
+    "z": 140,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        184,
+        248
+      ],
+      [
+        233,
+        297
+      ],
+      [
+        138,
+        143
+      ]
+    ],
+    "edit_xyz": [
+      [
+        196,
+        236
+      ],
+      [
+        245,
+        285
+      ],
+      [
+        139,
+        142
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-parenchyma-2.npz",
+    "sha256": "ffd20e52380ffba9f9891efd804314b4e791b1b89f11738b8a7ef3151ede8e33",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-parenchyma-3",
+    "role": "parenchyma",
+    "x": 87,
+    "y": 294,
+    "z": 111,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        55,
+        119
+      ],
+      [
+        262,
+        326
+      ],
+      [
+        109,
+        114
+      ]
+    ],
+    "edit_xyz": [
+      [
+        67,
+        107
+      ],
+      [
+        274,
+        314
+      ],
+      [
+        110,
+        113
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-parenchyma-3.npz",
+    "sha256": "be9939228f4f4debf7d2be2fde24289c4ba925474c5c17a0032abb13a84c0392",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-parenchyma-4",
+    "role": "parenchyma",
+    "x": 72,
+    "y": 285,
+    "z": 122,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        40,
+        104
+      ],
+      [
+        253,
+        317
+      ],
+      [
+        120,
+        125
+      ]
+    ],
+    "edit_xyz": [
+      [
+        52,
+        92
+      ],
+      [
+        265,
+        305
+      ],
+      [
+        121,
+        124
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-parenchyma-4.npz",
+    "sha256": "38e4324b354d11f8365ca86dcc935b44b26fc0d79d41f94fcb28709c5c015385",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-edge-1",
+    "role": "edge",
+    "x": 256,
+    "y": 277,
+    "z": 140,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        224,
+        288
+      ],
+      [
+        245,
+        309
+      ],
+      [
+        138,
+        143
+      ]
+    ],
+    "edit_xyz": [
+      [
+        236,
+        276
+      ],
+      [
+        257,
+        297
+      ],
+      [
+        139,
+        142
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-edge-1.npz",
+    "sha256": "b313c0dc238aa6b3cc72925fe1706223eb8fb562a39ccaf070ba43a104c167b0",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-edge-2",
+    "role": "edge",
+    "x": 201,
+    "y": 212,
+    "z": 148,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        169,
+        233
+      ],
+      [
+        180,
+        244
+      ],
+      [
+        146,
+        151
+      ]
+    ],
+    "edit_xyz": [
+      [
+        181,
+        221
+      ],
+      [
+        192,
+        232
+      ],
+      [
+        147,
+        150
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-edge-2.npz",
+    "sha256": "b873c87e1ce5b53fd5550db63bebbdcbe95b2d5daaa182f5f1451bb473268d9a",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-edge-3",
+    "role": "edge",
+    "x": 78,
+    "y": 232,
+    "z": 122,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        46,
+        110
+      ],
+      [
+        200,
+        264
+      ],
+      [
+        120,
+        125
+      ]
+    ],
+    "edit_xyz": [
+      [
+        58,
+        98
+      ],
+      [
+        212,
+        252
+      ],
+      [
+        121,
+        124
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-edge-3.npz",
+    "sha256": "410b9cc6d35f95e038346518d3e51ad129359f7aa1ce987038202d0b95f2ec7a",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-edge-4",
+    "role": "edge",
+    "x": 137,
+    "y": 322,
+    "z": 159,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        105,
+        169
+      ],
+      [
+        290,
+        354
+      ],
+      [
+        157,
+        162
+      ]
+    ],
+    "edit_xyz": [
+      [
+        117,
+        157
+      ],
+      [
+        302,
+        342
+      ],
+      [
+        158,
+        161
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-edge-4.npz",
+    "sha256": "14c8414a262e4cfdc3df4a90dbd0880bf8eb4ab670c92442d70f8aa6dcbf3a27",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-vessel_like-1",
+    "role": "vessel_like",
+    "x": 86,
+    "y": 286,
+    "z": 151,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        54,
+        118
+      ],
+      [
+        254,
+        318
+      ],
+      [
+        149,
+        154
+      ]
+    ],
+    "edit_xyz": [
+      [
+        66,
+        106
+      ],
+      [
+        266,
+        306
+      ],
+      [
+        150,
+        153
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-vessel_like-1.npz",
+    "sha256": "0185bfbe1e021219e47f8674837cf4ccf392e0cb4d0e2a69900c8a4f3d7e5332",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-vessel_like-2",
+    "role": "vessel_like",
+    "x": 115,
+    "y": 303,
+    "z": 111,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        83,
+        147
+      ],
+      [
+        271,
+        335
+      ],
+      [
+        109,
+        114
+      ]
+    ],
+    "edit_xyz": [
+      [
+        95,
+        135
+      ],
+      [
+        283,
+        323
+      ],
+      [
+        110,
+        113
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-vessel_like-2.npz",
+    "sha256": "2ff296715b44c78a8139a806f206f7786b627f5db13736894f69d937ed70396b",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-vessel_like-3",
+    "role": "vessel_like",
+    "x": 94,
+    "y": 288,
+    "z": 107,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        62,
+        126
+      ],
+      [
+        256,
+        320
+      ],
+      [
+        105,
+        110
+      ]
+    ],
+    "edit_xyz": [
+      [
+        74,
+        114
+      ],
+      [
+        268,
+        308
+      ],
+      [
+        106,
+        109
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-vessel_like-3.npz",
+    "sha256": "9840e8763e543e009153cb0f19d71554494ab7969b9bab746da9fed783f0d387",
+    "paired_only": true
+  },
+  {
+    "case": "L150",
+    "lesion": "L150-vessel_like-4",
+    "role": "vessel_like",
+    "x": 149,
+    "y": 238,
+    "z": 159,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        117,
+        181
+      ],
+      [
+        206,
+        270
+      ],
+      [
+        157,
+        162
+      ]
+    ],
+    "edit_xyz": [
+      [
+        129,
+        169
+      ],
+      [
+        218,
+        258
+      ],
+      [
+        158,
+        161
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      221
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L150-vessel_like-4.npz",
+    "sha256": "e2182304878039834738f8765d83d2527233b110fe15c074225591786e69efa0",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175_1",
+    "role": "K",
+    "x": 95.80694848937303,
+    "y": 216.92839437902293,
+    "z": 132.0,
+    "radius_pixels": 6.5192,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        64,
+        128
+      ],
+      [
+        185,
+        249
+      ],
+      [
+        130,
+        135
+      ]
+    ],
+    "edit_xyz": [
+      [
+        76,
+        116
+      ],
+      [
+        197,
+        237
+      ],
+      [
+        131,
+        134
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175_1.npz",
+    "sha256": "3d8c98460b3b2e94406afdb2290eef99c1fd0621c3e7877cade3709aeb3f52b4",
+    "paired_only": false
+  },
+  {
+    "case": "L175",
+    "lesion": "L175_2",
+    "role": "other",
+    "x": 253.5118647107774,
+    "y": 192.30215814774652,
+    "z": 114.0,
+    "radius_pixels": 6.32456,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 15,
+    "founddiff_candidate_score": 0.3885020315647125,
+    "founddiff_native_peak": 0.9999997615814209,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        222,
+        286
+      ],
+      [
+        160,
+        224
+      ],
+      [
+        112,
+        117
+      ]
+    ],
+    "edit_xyz": [
+      [
+        234,
+        274
+      ],
+      [
+        172,
+        212
+      ],
+      [
+        113,
+        116
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175_2.npz",
+    "sha256": "eb227dad106ae1c68d15f6ed105234d8864c137d720d376f0e4f10a50dbe568b",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175_3",
+    "role": "K",
+    "x": 143.88619019901046,
+    "y": 174.0492166232558,
+    "z": 109.0,
+    "radius_pixels": 4.24264,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 3,
+    "founddiff_candidate_score": 0.9977481961250305,
+    "founddiff_native_peak": 0.9977481961250305,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        112,
+        176
+      ],
+      [
+        142,
+        206
+      ],
+      [
+        107,
+        112
+      ]
+    ],
+    "edit_xyz": [
+      [
+        124,
+        164
+      ],
+      [
+        154,
+        194
+      ],
+      [
+        108,
+        111
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175_3.npz",
+    "sha256": "ed9432a42d8278e04e5afab561e0934b198c2f20a4d094149ce9cb4a1edb96f2",
+    "paired_only": false
+  },
+  {
+    "case": "L175",
+    "lesion": "L175_4",
+    "role": "R",
+    "x": 170.109006153895,
+    "y": 277.42175580699234,
+    "z": 118.0,
+    "radius_pixels": 3.3541,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 16,
+    "founddiff_candidate_score": 0.15102779865264893,
+    "founddiff_native_peak": 0.15102779865264893,
+    "routine_top50": 1,
+    "scope_top50": 1,
+    "scope_rank": 9,
+    "scope_candidate_score": 0.7956580519676208,
+    "training_reason": "matched_same_scope_threshold_crossing",
+    "context_xyz": [
+      [
+        138,
+        202
+      ],
+      [
+        245,
+        309
+      ],
+      [
+        116,
+        121
+      ]
+    ],
+    "edit_xyz": [
+      [
+        150,
+        190
+      ],
+      [
+        257,
+        297
+      ],
+      [
+        117,
+        120
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175_4.npz",
+    "sha256": "35891bd6ef19bb1d6ea5343b78f5932c8e3b9724e9f24f25fb6f5b75e908bc14",
+    "paired_only": false
+  },
+  {
+    "case": "L175",
+    "lesion": "L175_5",
+    "role": "K",
+    "x": 234.96422999838293,
+    "y": 190.76597254008382,
+    "z": 112.0,
+    "radius_pixels": 10.6066,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.9999997615814209,
+    "founddiff_native_peak": 0.9999927282333374,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        203,
+        267
+      ],
+      [
+        159,
+        223
+      ],
+      [
+        110,
+        115
+      ]
+    ],
+    "edit_xyz": [
+      [
+        215,
+        255
+      ],
+      [
+        171,
+        211
+      ],
+      [
+        111,
+        114
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175_5.npz",
+    "sha256": "b987fbff32224445c2d71e4bff70fbd42103428565e603b5d70b1af5fa73780d",
+    "paired_only": false
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-parenchyma-1",
+    "role": "parenchyma",
+    "x": 131,
+    "y": 210,
+    "z": 120,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        99,
+        163
+      ],
+      [
+        178,
+        242
+      ],
+      [
+        118,
+        123
+      ]
+    ],
+    "edit_xyz": [
+      [
+        111,
+        151
+      ],
+      [
+        190,
+        230
+      ],
+      [
+        119,
+        122
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-parenchyma-1.npz",
+    "sha256": "e63ccf3e2c7618c859e624efa49cb43d8d8989c0e0cc9730aef7e5cb4bc5b318",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-parenchyma-2",
+    "role": "parenchyma",
+    "x": 156,
+    "y": 225,
+    "z": 138,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        124,
+        188
+      ],
+      [
+        193,
+        257
+      ],
+      [
+        136,
+        141
+      ]
+    ],
+    "edit_xyz": [
+      [
+        136,
+        176
+      ],
+      [
+        205,
+        245
+      ],
+      [
+        137,
+        140
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-parenchyma-2.npz",
+    "sha256": "f96dd45d6aec73bf4494393419c09930e04dc26e775e97ee1b14e3b3f33a19d6",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-parenchyma-3",
+    "role": "parenchyma",
+    "x": 97,
+    "y": 253,
+    "z": 81,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        65,
+        129
+      ],
+      [
+        221,
+        285
+      ],
+      [
+        79,
+        84
+      ]
+    ],
+    "edit_xyz": [
+      [
+        77,
+        117
+      ],
+      [
+        233,
+        273
+      ],
+      [
+        80,
+        83
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-parenchyma-3.npz",
+    "sha256": "0013883a7501bd7d9f053a06dcbf3dbb9f8360a57531ba618c3c8d8c1dad857d",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-parenchyma-4",
+    "role": "parenchyma",
+    "x": 111,
+    "y": 272,
+    "z": 91,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        79,
+        143
+      ],
+      [
+        240,
+        304
+      ],
+      [
+        89,
+        94
+      ]
+    ],
+    "edit_xyz": [
+      [
+        91,
+        131
+      ],
+      [
+        252,
+        292
+      ],
+      [
+        90,
+        93
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-parenchyma-4.npz",
+    "sha256": "051a9042879266e8580186a6493907c655ff696bae917d0b0b6fc051afff549a",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-edge-1",
+    "role": "edge",
+    "x": 276,
+    "y": 150,
+    "z": 105,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        244,
+        308
+      ],
+      [
+        118,
+        182
+      ],
+      [
+        103,
+        108
+      ]
+    ],
+    "edit_xyz": [
+      [
+        256,
+        296
+      ],
+      [
+        130,
+        170
+      ],
+      [
+        104,
+        107
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-edge-1.npz",
+    "sha256": "18a9b0bea119d255c065150019846aa928501de6b72622dc73291cf70da5f37e",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-edge-2",
+    "role": "edge",
+    "x": 86,
+    "y": 184,
+    "z": 113,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        54,
+        118
+      ],
+      [
+        152,
+        216
+      ],
+      [
+        111,
+        116
+      ]
+    ],
+    "edit_xyz": [
+      [
+        66,
+        106
+      ],
+      [
+        164,
+        204
+      ],
+      [
+        112,
+        115
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-edge-2.npz",
+    "sha256": "72484f330edbad9a3f0bf0f012f9898e59058061e2e75248609096bec218f829",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-edge-3",
+    "role": "edge",
+    "x": 108,
+    "y": 204,
+    "z": 88,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        76,
+        140
+      ],
+      [
+        172,
+        236
+      ],
+      [
+        86,
+        91
+      ]
+    ],
+    "edit_xyz": [
+      [
+        88,
+        128
+      ],
+      [
+        184,
+        224
+      ],
+      [
+        87,
+        90
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-edge-3.npz",
+    "sha256": "78e12523af9c804af3739bf5ee80dff9cfbf361a0e7d6388dd7c2d90bca4cd7f",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-edge-4",
+    "role": "edge",
+    "x": 71,
+    "y": 235,
+    "z": 102,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        39,
+        103
+      ],
+      [
+        203,
+        267
+      ],
+      [
+        100,
+        105
+      ]
+    ],
+    "edit_xyz": [
+      [
+        51,
+        91
+      ],
+      [
+        215,
+        255
+      ],
+      [
+        101,
+        104
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-edge-4.npz",
+    "sha256": "eb063615c964065bd546033e2c1a23882e89aa879f9929767c15ded634c3454a",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-vessel_like-1",
+    "role": "vessel_like",
+    "x": 151,
+    "y": 261,
+    "z": 109,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        119,
+        183
+      ],
+      [
+        229,
+        293
+      ],
+      [
+        107,
+        112
+      ]
+    ],
+    "edit_xyz": [
+      [
+        131,
+        171
+      ],
+      [
+        241,
+        281
+      ],
+      [
+        108,
+        111
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-vessel_like-1.npz",
+    "sha256": "00f522c632146a778bcb5e9babd7c2fd872a4b1ee8a085387c35a1397387175a",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-vessel_like-2",
+    "role": "vessel_like",
+    "x": 135,
+    "y": 270,
+    "z": 130,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        103,
+        167
+      ],
+      [
+        238,
+        302
+      ],
+      [
+        128,
+        133
+      ]
+    ],
+    "edit_xyz": [
+      [
+        115,
+        155
+      ],
+      [
+        250,
+        290
+      ],
+      [
+        129,
+        132
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-vessel_like-2.npz",
+    "sha256": "967628885939c21344117e9b85b87e8c8b6f32566025a0a9f2dcbdde91e1c34f",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-vessel_like-3",
+    "role": "vessel_like",
+    "x": 106,
+    "y": 271,
+    "z": 88,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        74,
+        138
+      ],
+      [
+        239,
+        303
+      ],
+      [
+        86,
+        91
+      ]
+    ],
+    "edit_xyz": [
+      [
+        86,
+        126
+      ],
+      [
+        251,
+        291
+      ],
+      [
+        87,
+        90
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-vessel_like-3.npz",
+    "sha256": "7470f3135b2e4a5627dcf1b509b207dd52b537f073240e166b95caebbb85af5b",
+    "paired_only": true
+  },
+  {
+    "case": "L175",
+    "lesion": "L175-vessel_like-4",
+    "role": "vessel_like",
+    "x": 159,
+    "y": 229,
+    "z": 138,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.78125,
+    "spacing_y": 0.78125,
+    "context_xyz": [
+      [
+        127,
+        191
+      ],
+      [
+        197,
+        261
+      ],
+      [
+        136,
+        141
+      ]
+    ],
+    "edit_xyz": [
+      [
+        139,
+        179
+      ],
+      [
+        209,
+        249
+      ],
+      [
+        137,
+        140
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      153
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L175-vessel_like-4.npz",
+    "sha256": "2d2c47c1d8a641a35565fc87ea7cfbc74fc439ad422292758d7b707b1750d275",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203_1",
+    "role": "K",
+    "x": 105.77935817460117,
+    "y": 272.4357805926361,
+    "z": 129.0,
+    "radius_pixels": 5.91,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 4,
+    "founddiff_candidate_score": 0.9990637898445129,
+    "founddiff_native_peak": 0.9990637898445129,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        72,
+        140
+      ],
+      [
+        238,
+        306
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        84,
+        128
+      ],
+      [
+        250,
+        294
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203_1.npz",
+    "sha256": "6e54c462b0b45b29463e97734be79cca1f0b3cabb8f176f8dc360fe0cf1ee407",
+    "paired_only": false
+  },
+  {
+    "case": "L203",
+    "lesion": "L203_2",
+    "role": "K",
+    "x": 152.6360873420605,
+    "y": 342.17983048517965,
+    "z": 129.0,
+    "radius_pixels": 15.97,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 3,
+    "founddiff_candidate_score": 0.9990818500518799,
+    "founddiff_native_peak": 0.9987356066703796,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        119,
+        187
+      ],
+      [
+        308,
+        376
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        131,
+        175
+      ],
+      [
+        320,
+        364
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203_2.npz",
+    "sha256": "e524bfae0d5b0d9795c12804a23fb2cdb7feade1ed96e94f54d37ad936307a19",
+    "paired_only": false
+  },
+  {
+    "case": "L203",
+    "lesion": "L203_3",
+    "role": "K",
+    "x": 105.38899045009863,
+    "y": 380.3691320644311,
+    "z": 113.0,
+    "radius_pixels": 7.01783,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.999981164932251,
+    "founddiff_native_peak": 0.999981164932251,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        71,
+        139
+      ],
+      [
+        346,
+        414
+      ],
+      [
+        111,
+        116
+      ]
+    ],
+    "edit_xyz": [
+      [
+        83,
+        127
+      ],
+      [
+        358,
+        402
+      ],
+      [
+        112,
+        115
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203_3.npz",
+    "sha256": "df48e97ebe04f96a65755b7a92b507906ea478232f08061b97c2bb9d5faf3a4c",
+    "paired_only": false
+  },
+  {
+    "case": "L203",
+    "lesion": "L203_4",
+    "role": "K",
+    "x": 267.7090160735082,
+    "y": 219.33388659542453,
+    "z": 129.0,
+    "radius_pixels": 4.60977,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        234,
+        302
+      ],
+      [
+        185,
+        253
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        246,
+        290
+      ],
+      [
+        197,
+        241
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203_4.npz",
+    "sha256": "c9a5f4971f664d4e528488b89dc33ff91da0950c5c4a4e9eff77c080572e939b",
+    "paired_only": false
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-parenchyma-1",
+    "role": "parenchyma",
+    "x": 113,
+    "y": 249,
+    "z": 99,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        79,
+        147
+      ],
+      [
+        215,
+        283
+      ],
+      [
+        97,
+        102
+      ]
+    ],
+    "edit_xyz": [
+      [
+        91,
+        135
+      ],
+      [
+        227,
+        271
+      ],
+      [
+        98,
+        101
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-parenchyma-1.npz",
+    "sha256": "085878cf2195f66a4058527e24a75d11097cb2093f9cc366c1278ed30bedc32b",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-parenchyma-2",
+    "role": "parenchyma",
+    "x": 99,
+    "y": 312,
+    "z": 89,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        65,
+        133
+      ],
+      [
+        278,
+        346
+      ],
+      [
+        87,
+        92
+      ]
+    ],
+    "edit_xyz": [
+      [
+        77,
+        121
+      ],
+      [
+        290,
+        334
+      ],
+      [
+        88,
+        91
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-parenchyma-2.npz",
+    "sha256": "ff6e48d8715398ebbec57533234f459c86215877cf8e0f3f8bd4ca7a00dcda72",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-parenchyma-3",
+    "role": "parenchyma",
+    "x": 128,
+    "y": 341,
+    "z": 116,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        94,
+        162
+      ],
+      [
+        307,
+        375
+      ],
+      [
+        114,
+        119
+      ]
+    ],
+    "edit_xyz": [
+      [
+        106,
+        150
+      ],
+      [
+        319,
+        363
+      ],
+      [
+        115,
+        118
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-parenchyma-3.npz",
+    "sha256": "16b3cae67a3e1a94db808917047d29888f8b538534ed353f68927faf00e5a9e7",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-parenchyma-4",
+    "role": "parenchyma",
+    "x": 99,
+    "y": 294,
+    "z": 86,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        65,
+        133
+      ],
+      [
+        260,
+        328
+      ],
+      [
+        84,
+        89
+      ]
+    ],
+    "edit_xyz": [
+      [
+        77,
+        121
+      ],
+      [
+        272,
+        316
+      ],
+      [
+        85,
+        88
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-parenchyma-4.npz",
+    "sha256": "f17108cbc001b16ccf219dbf9046ec6f1f170b111920fa4f6f7d5ae31b1962aa",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-edge-1",
+    "role": "edge",
+    "x": 61,
+    "y": 345,
+    "z": 110,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        27,
+        95
+      ],
+      [
+        311,
+        379
+      ],
+      [
+        108,
+        113
+      ]
+    ],
+    "edit_xyz": [
+      [
+        39,
+        83
+      ],
+      [
+        323,
+        367
+      ],
+      [
+        109,
+        112
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-edge-1.npz",
+    "sha256": "fa8ff9bfeb3188edfbd353cfca36d6d82d7b50ccb92991a4dc22c4cc4e31fe43",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-edge-2",
+    "role": "edge",
+    "x": 222,
+    "y": 257,
+    "z": 120,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        188,
+        256
+      ],
+      [
+        223,
+        291
+      ],
+      [
+        118,
+        123
+      ]
+    ],
+    "edit_xyz": [
+      [
+        200,
+        244
+      ],
+      [
+        235,
+        279
+      ],
+      [
+        119,
+        122
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-edge-2.npz",
+    "sha256": "e2b240410923f0d186a0eafa49c1f1ffc0147f39358638657ae69dfe32870c0d",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-edge-3",
+    "role": "edge",
+    "x": 109,
+    "y": 283,
+    "z": 86,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        75,
+        143
+      ],
+      [
+        249,
+        317
+      ],
+      [
+        84,
+        89
+      ]
+    ],
+    "edit_xyz": [
+      [
+        87,
+        131
+      ],
+      [
+        261,
+        305
+      ],
+      [
+        85,
+        88
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-edge-3.npz",
+    "sha256": "21eb2d0c4745ea1273467b09db8d9f6382310182922f1a08d29be252e79d422b",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-edge-4",
+    "role": "edge",
+    "x": 148,
+    "y": 260,
+    "z": 137,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        114,
+        182
+      ],
+      [
+        226,
+        294
+      ],
+      [
+        135,
+        140
+      ]
+    ],
+    "edit_xyz": [
+      [
+        126,
+        170
+      ],
+      [
+        238,
+        282
+      ],
+      [
+        136,
+        139
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-edge-4.npz",
+    "sha256": "68f0b5ff9ca963e9c7725237a5e569d07873c3aec1d58109f9f99de774f5b29e",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-vessel_like-1",
+    "role": "vessel_like",
+    "x": 99,
+    "y": 273,
+    "z": 86,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        65,
+        133
+      ],
+      [
+        239,
+        307
+      ],
+      [
+        84,
+        89
+      ]
+    ],
+    "edit_xyz": [
+      [
+        77,
+        121
+      ],
+      [
+        251,
+        295
+      ],
+      [
+        85,
+        88
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-vessel_like-1.npz",
+    "sha256": "a95666ac6ff1d143c6d70419bc5469db468ac8f4af31912ebf198cd77f1c3c59",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-vessel_like-2",
+    "role": "vessel_like",
+    "x": 216,
+    "y": 235,
+    "z": 126,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        182,
+        250
+      ],
+      [
+        201,
+        269
+      ],
+      [
+        124,
+        129
+      ]
+    ],
+    "edit_xyz": [
+      [
+        194,
+        238
+      ],
+      [
+        213,
+        257
+      ],
+      [
+        125,
+        128
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-vessel_like-2.npz",
+    "sha256": "b1e0f559e1e8718714137402470da642a90a4656a598e1f162cb133ce5a82e30",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-vessel_like-3",
+    "role": "vessel_like",
+    "x": 154,
+    "y": 279,
+    "z": 113,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        120,
+        188
+      ],
+      [
+        245,
+        313
+      ],
+      [
+        111,
+        116
+      ]
+    ],
+    "edit_xyz": [
+      [
+        132,
+        176
+      ],
+      [
+        257,
+        301
+      ],
+      [
+        112,
+        115
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-vessel_like-3.npz",
+    "sha256": "8b726e217c1509990ce06cffd59c0f13683f7a8400cfa74ffa98291253d733e5",
+    "paired_only": true
+  },
+  {
+    "case": "L203",
+    "lesion": "L203-vessel_like-4",
+    "role": "vessel_like",
+    "x": 225,
+    "y": 254,
+    "z": 133,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        191,
+        259
+      ],
+      [
+        220,
+        288
+      ],
+      [
+        131,
+        136
+      ]
+    ],
+    "edit_xyz": [
+      [
+        203,
+        247
+      ],
+      [
+        232,
+        276
+      ],
+      [
+        132,
+        135
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      223
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L203-vessel_like-4.npz",
+    "sha256": "de1aec6a67cf8c9554c5b899ea133b88ee961b3c089f270940f4df27b49328da",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210_1",
+    "role": "K",
+    "x": 207.5829273068733,
+    "y": 286.8176384143858,
+    "z": 126.0,
+    "radius_pixels": 11.3358,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.9999825954437256,
+    "founddiff_native_peak": 0.9999825954437256,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        170,
+        246
+      ],
+      [
+        249,
+        325
+      ],
+      [
+        124,
+        129
+      ]
+    ],
+    "edit_xyz": [
+      [
+        182,
+        234
+      ],
+      [
+        261,
+        313
+      ],
+      [
+        125,
+        128
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210_1.npz",
+    "sha256": "96bfd1298ec88bcb2be871895c3cb0115dc6d0c207a28e4afe853ab819473b59",
+    "paired_only": false
+  },
+  {
+    "case": "L210",
+    "lesion": "L210_2",
+    "role": "K",
+    "x": 93.0733429332268,
+    "y": 304.0935857708725,
+    "z": 129.0,
+    "radius_pixels": 6.94622,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 3,
+    "founddiff_candidate_score": 0.9998984336853027,
+    "founddiff_native_peak": 0.9998984336853027,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        55,
+        131
+      ],
+      [
+        266,
+        342
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        67,
+        119
+      ],
+      [
+        278,
+        330
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210_2.npz",
+    "sha256": "f3c8ca7a27f5381ee3189fd0e096dbcf8204435bf44f27c3409e0e1251255769",
+    "paired_only": false
+  },
+  {
+    "case": "L210",
+    "lesion": "L210_3",
+    "role": "other",
+    "x": 162.509416241227,
+    "y": 140.23732235531162,
+    "z": 130.0,
+    "radius_pixels": 10.2956,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": "",
+    "founddiff_candidate_score": "",
+    "founddiff_native_peak": 3.426849070820026e-05,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        125,
+        201
+      ],
+      [
+        102,
+        178
+      ],
+      [
+        128,
+        133
+      ]
+    ],
+    "edit_xyz": [
+      [
+        137,
+        189
+      ],
+      [
+        114,
+        166
+      ],
+      [
+        129,
+        132
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210_3.npz",
+    "sha256": "d54fa3ac4cb2e01b3fb4d9da4c5e7a00fe97447d452742760f1abade1a7401a3",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210_4",
+    "role": "K",
+    "x": 233.83939234881453,
+    "y": 138.04768881254356,
+    "z": 126.0,
+    "radius_pixels": 13.2098,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        196,
+        272
+      ],
+      [
+        100,
+        176
+      ],
+      [
+        124,
+        129
+      ]
+    ],
+    "edit_xyz": [
+      [
+        208,
+        260
+      ],
+      [
+        112,
+        164
+      ],
+      [
+        125,
+        128
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210_4.npz",
+    "sha256": "f29f54dc22139114aead3cf5f22c579eeba21734d0fafe969eca72fc66e96691",
+    "paired_only": false
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-parenchyma-1",
+    "role": "parenchyma",
+    "x": 196,
+    "y": 141,
+    "z": 117,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        158,
+        234
+      ],
+      [
+        103,
+        179
+      ],
+      [
+        115,
+        120
+      ]
+    ],
+    "edit_xyz": [
+      [
+        170,
+        222
+      ],
+      [
+        115,
+        167
+      ],
+      [
+        116,
+        119
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-parenchyma-1.npz",
+    "sha256": "8e1b1e510a59f86ec7d7bd539216aed89ce187fcf55a7a6c09832d8cb1030a84",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-parenchyma-2",
+    "role": "parenchyma",
+    "x": 79,
+    "y": 228,
+    "z": 95,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        41,
+        117
+      ],
+      [
+        190,
+        266
+      ],
+      [
+        93,
+        98
+      ]
+    ],
+    "edit_xyz": [
+      [
+        53,
+        105
+      ],
+      [
+        202,
+        254
+      ],
+      [
+        94,
+        97
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-parenchyma-2.npz",
+    "sha256": "8bcc2fb9937038b91986df084c2d8749b58076f15114e8aa8992b9951ffbff9a",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-parenchyma-3",
+    "role": "parenchyma",
+    "x": 218,
+    "y": 238,
+    "z": 129,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        180,
+        256
+      ],
+      [
+        200,
+        276
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        192,
+        244
+      ],
+      [
+        212,
+        264
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-parenchyma-3.npz",
+    "sha256": "418f1ad93ae4e9cfcad10f6875d3d59bee7f9ce8cce64a3642b5beb2b83aa4e0",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-parenchyma-4",
+    "role": "parenchyma",
+    "x": 158,
+    "y": 219,
+    "z": 139,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        120,
+        196
+      ],
+      [
+        181,
+        257
+      ],
+      [
+        137,
+        142
+      ]
+    ],
+    "edit_xyz": [
+      [
+        132,
+        184
+      ],
+      [
+        193,
+        245
+      ],
+      [
+        138,
+        141
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-parenchyma-4.npz",
+    "sha256": "e8e7d2f626e2a4c0930625c9b960c0198af7c2266774e6669aac7517bff98454",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-edge-1",
+    "role": "edge",
+    "x": 103,
+    "y": 134,
+    "z": 110,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        65,
+        141
+      ],
+      [
+        96,
+        172
+      ],
+      [
+        108,
+        113
+      ]
+    ],
+    "edit_xyz": [
+      [
+        77,
+        129
+      ],
+      [
+        108,
+        160
+      ],
+      [
+        109,
+        112
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-edge-1.npz",
+    "sha256": "704e716e552126138d31ccbec8cc9a1a2b39252887aa9dacc3aff2b5bf58bba4",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-edge-2",
+    "role": "edge",
+    "x": 67,
+    "y": 257,
+    "z": 98,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        29,
+        105
+      ],
+      [
+        219,
+        295
+      ],
+      [
+        96,
+        101
+      ]
+    ],
+    "edit_xyz": [
+      [
+        41,
+        93
+      ],
+      [
+        231,
+        283
+      ],
+      [
+        97,
+        100
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-edge-2.npz",
+    "sha256": "7c9a46630a12233fc3eb8461c04f4ce20351758219b7189c41eebc1cc88b0d11",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-edge-3",
+    "role": "edge",
+    "x": 172,
+    "y": 160,
+    "z": 114,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        134,
+        210
+      ],
+      [
+        122,
+        198
+      ],
+      [
+        112,
+        117
+      ]
+    ],
+    "edit_xyz": [
+      [
+        146,
+        198
+      ],
+      [
+        134,
+        186
+      ],
+      [
+        113,
+        116
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-edge-3.npz",
+    "sha256": "8ce737a3bb1086d54d6ed4350b953facd818ca1b9984369f2aa45c0272dafe87",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-edge-4",
+    "role": "edge",
+    "x": 115,
+    "y": 326,
+    "z": 107,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        77,
+        153
+      ],
+      [
+        288,
+        364
+      ],
+      [
+        105,
+        110
+      ]
+    ],
+    "edit_xyz": [
+      [
+        89,
+        141
+      ],
+      [
+        300,
+        352
+      ],
+      [
+        106,
+        109
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-edge-4.npz",
+    "sha256": "14fccbeae84bb8e8c3f8d08bac6c8b432273b834f3552f5f301d845512c5ef35",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-vessel_like-1",
+    "role": "vessel_like",
+    "x": 148,
+    "y": 281,
+    "z": 117,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        110,
+        186
+      ],
+      [
+        243,
+        319
+      ],
+      [
+        115,
+        120
+      ]
+    ],
+    "edit_xyz": [
+      [
+        122,
+        174
+      ],
+      [
+        255,
+        307
+      ],
+      [
+        116,
+        119
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-vessel_like-1.npz",
+    "sha256": "31bee7847263584ab211346bdb4e0621b684749f2f3c1e44ab82d70b56f434e2",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-vessel_like-2",
+    "role": "vessel_like",
+    "x": 173,
+    "y": 234,
+    "z": 120,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        135,
+        211
+      ],
+      [
+        196,
+        272
+      ],
+      [
+        118,
+        123
+      ]
+    ],
+    "edit_xyz": [
+      [
+        147,
+        199
+      ],
+      [
+        208,
+        260
+      ],
+      [
+        119,
+        122
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-vessel_like-2.npz",
+    "sha256": "26f999cbc20c58d2f5ccf1949144047139dad1d418bcf9d7caa029425d4f9804",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-vessel_like-3",
+    "role": "vessel_like",
+    "x": 76,
+    "y": 229,
+    "z": 92,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        38,
+        114
+      ],
+      [
+        191,
+        267
+      ],
+      [
+        90,
+        95
+      ]
+    ],
+    "edit_xyz": [
+      [
+        50,
+        102
+      ],
+      [
+        203,
+        255
+      ],
+      [
+        91,
+        94
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-vessel_like-3.npz",
+    "sha256": "70a919cd859313c7772701a32175a485fdae1117e89c7ea093fb3662a37418d4",
+    "paired_only": true
+  },
+  {
+    "case": "L210",
+    "lesion": "L210-vessel_like-4",
+    "role": "vessel_like",
+    "x": 163,
+    "y": 148,
+    "z": 123,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        125,
+        201
+      ],
+      [
+        110,
+        186
+      ],
+      [
+        121,
+        126
+      ]
+    ],
+    "edit_xyz": [
+      [
+        137,
+        189
+      ],
+      [
+        122,
+        174
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      149
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L210-vessel_like-4.npz",
+    "sha256": "86347378d1f8f5b307886e3d94271b2c5f4e67c5cb725c125ea242753bd91824",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229_1",
+    "role": "R",
+    "x": 158.38302195553382,
+    "y": 317.18078706416844,
+    "z": 115.0,
+    "radius_pixels": 10.8,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 5,
+    "founddiff_candidate_score": 0.17426970601081848,
+    "founddiff_native_peak": 0.17426970601081848,
+    "routine_top50": 1,
+    "scope_top50": 1,
+    "scope_rank": 4,
+    "scope_candidate_score": 0.995685338973999,
+    "training_reason": "matched_same_scope_threshold_crossing",
+    "context_xyz": [
+      [
+        120,
+        196
+      ],
+      [
+        279,
+        355
+      ],
+      [
+        113,
+        118
+      ]
+    ],
+    "edit_xyz": [
+      [
+        132,
+        184
+      ],
+      [
+        291,
+        343
+      ],
+      [
+        114,
+        117
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229_1.npz",
+    "sha256": "c96707ecb9ee9bc3d3cee2acc69e72daa61b440be317231b96ec93a2dcccc19c",
+    "paired_only": false
+  },
+  {
+    "case": "L229",
+    "lesion": "L229_2",
+    "role": "K",
+    "x": 268.4129480845252,
+    "y": 136.41164054671628,
+    "z": 106.0,
+    "radius_pixels": 6.80074,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.9999496936798096,
+    "founddiff_native_peak": 0.9999496936798096,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        230,
+        306
+      ],
+      [
+        98,
+        174
+      ],
+      [
+        104,
+        109
+      ]
+    ],
+    "edit_xyz": [
+      [
+        242,
+        294
+      ],
+      [
+        110,
+        162
+      ],
+      [
+        105,
+        108
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229_2.npz",
+    "sha256": "1814580aa5bef1eb02a89fb14016a041cb4a953c14323def4f0f47fe9523f627",
+    "paired_only": false
+  },
+  {
+    "case": "L229",
+    "lesion": "L229_3",
+    "role": "R",
+    "x": 237.15588784438702,
+    "y": 173.9102523268232,
+    "z": 102.0,
+    "radius_pixels": 5.5,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 6,
+    "founddiff_candidate_score": 0.05707139894366264,
+    "founddiff_native_peak": 0.05707139894366264,
+    "routine_top50": 1,
+    "scope_top50": 1,
+    "scope_rank": 3,
+    "scope_candidate_score": 0.9993013143539429,
+    "training_reason": "matched_same_scope_threshold_crossing",
+    "context_xyz": [
+      [
+        199,
+        275
+      ],
+      [
+        136,
+        212
+      ],
+      [
+        100,
+        105
+      ]
+    ],
+    "edit_xyz": [
+      [
+        211,
+        263
+      ],
+      [
+        148,
+        200
+      ],
+      [
+        101,
+        104
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229_3.npz",
+    "sha256": "cbdf9d6eadff352072a975000221fab7be5419c49153aa860b0d7106dde3d049",
+    "paired_only": false
+  },
+  {
+    "case": "L229",
+    "lesion": "L229_4",
+    "role": "other",
+    "x": 155.8935665905367,
+    "y": 165.45480669487347,
+    "z": 96.0,
+    "radius_pixels": 4.272,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 22,
+    "founddiff_candidate_score": 0.0015487611526623368,
+    "founddiff_native_peak": 0.0015487611526623368,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        118,
+        194
+      ],
+      [
+        127,
+        203
+      ],
+      [
+        94,
+        99
+      ]
+    ],
+    "edit_xyz": [
+      [
+        130,
+        182
+      ],
+      [
+        139,
+        191
+      ],
+      [
+        95,
+        98
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229_4.npz",
+    "sha256": "cd6d4ec053fdebda05295c6ae25c0ebf9f87ae8e1005c3a1bdf33301aa9fcb8f",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-parenchyma-1",
+    "role": "parenchyma",
+    "x": 145,
+    "y": 224,
+    "z": 124,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        107,
+        183
+      ],
+      [
+        186,
+        262
+      ],
+      [
+        122,
+        127
+      ]
+    ],
+    "edit_xyz": [
+      [
+        119,
+        171
+      ],
+      [
+        198,
+        250
+      ],
+      [
+        123,
+        126
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-parenchyma-1.npz",
+    "sha256": "ed899fff3d35396b62593fd979f5448e4c6b58edbdf06fb2c63e96d811167fb1",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-parenchyma-2",
+    "role": "parenchyma",
+    "x": 106,
+    "y": 330,
+    "z": 121,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        68,
+        144
+      ],
+      [
+        292,
+        368
+      ],
+      [
+        119,
+        124
+      ]
+    ],
+    "edit_xyz": [
+      [
+        80,
+        132
+      ],
+      [
+        304,
+        356
+      ],
+      [
+        120,
+        123
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-parenchyma-2.npz",
+    "sha256": "d00b41c7675f327845393a2cc8cfb7db794c3266979f113b5f69b2cefac0b6d6",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-parenchyma-3",
+    "role": "parenchyma",
+    "x": 195,
+    "y": 171,
+    "z": 96,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        157,
+        233
+      ],
+      [
+        133,
+        209
+      ],
+      [
+        94,
+        99
+      ]
+    ],
+    "edit_xyz": [
+      [
+        169,
+        221
+      ],
+      [
+        145,
+        197
+      ],
+      [
+        95,
+        98
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-parenchyma-3.npz",
+    "sha256": "51357441e0949f7b3986a933d967d35981d207ab05fe67a17e3c63add997a1aa",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-parenchyma-4",
+    "role": "parenchyma",
+    "x": 293,
+    "y": 158,
+    "z": 114,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        255,
+        331
+      ],
+      [
+        120,
+        196
+      ],
+      [
+        112,
+        117
+      ]
+    ],
+    "edit_xyz": [
+      [
+        267,
+        319
+      ],
+      [
+        132,
+        184
+      ],
+      [
+        113,
+        116
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-parenchyma-4.npz",
+    "sha256": "4e47973713c28b0a075c9bb4f829bd3a212b3b68f6bc0ebc4df825f5253310c4",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-edge-1",
+    "role": "edge",
+    "x": 224,
+    "y": 155,
+    "z": 86,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        186,
+        262
+      ],
+      [
+        117,
+        193
+      ],
+      [
+        84,
+        89
+      ]
+    ],
+    "edit_xyz": [
+      [
+        198,
+        250
+      ],
+      [
+        129,
+        181
+      ],
+      [
+        85,
+        88
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-edge-1.npz",
+    "sha256": "de49ae41aa89c1dff646d8ea050efa2879abeb15193434863bfc801b2df2dd48",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-edge-2",
+    "role": "edge",
+    "x": 90,
+    "y": 183,
+    "z": 98,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        52,
+        128
+      ],
+      [
+        145,
+        221
+      ],
+      [
+        96,
+        101
+      ]
+    ],
+    "edit_xyz": [
+      [
+        64,
+        116
+      ],
+      [
+        157,
+        209
+      ],
+      [
+        97,
+        100
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-edge-2.npz",
+    "sha256": "22d07faff737ccfd30e1f140a84e60ebd7c4ac083bfc2802dc03564b80314ffc",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-edge-3",
+    "role": "edge",
+    "x": 135,
+    "y": 121,
+    "z": 114,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        97,
+        173
+      ],
+      [
+        83,
+        159
+      ],
+      [
+        112,
+        117
+      ]
+    ],
+    "edit_xyz": [
+      [
+        109,
+        161
+      ],
+      [
+        95,
+        147
+      ],
+      [
+        113,
+        116
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-edge-3.npz",
+    "sha256": "a478186ed902e4f9ca1665e9f3f7d9abcdae5aa3e724a85f19e4d4eb567ad6b6",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-edge-4",
+    "role": "edge",
+    "x": 63,
+    "y": 219,
+    "z": 119,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        25,
+        101
+      ],
+      [
+        181,
+        257
+      ],
+      [
+        117,
+        122
+      ]
+    ],
+    "edit_xyz": [
+      [
+        37,
+        89
+      ],
+      [
+        193,
+        245
+      ],
+      [
+        118,
+        121
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-edge-4.npz",
+    "sha256": "8c35b56373947e95e2ca434d8ff1b7857855396054e2c383716904e670926f68",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-vessel_like-1",
+    "role": "vessel_like",
+    "x": 160,
+    "y": 192,
+    "z": 116,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        122,
+        198
+      ],
+      [
+        154,
+        230
+      ],
+      [
+        114,
+        119
+      ]
+    ],
+    "edit_xyz": [
+      [
+        134,
+        186
+      ],
+      [
+        166,
+        218
+      ],
+      [
+        115,
+        118
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-vessel_like-1.npz",
+    "sha256": "a333bb01e78b16b74abd68b184fe9ff400cb7b1539173d837cb5f6710e5615bc",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-vessel_like-2",
+    "role": "vessel_like",
+    "x": 180,
+    "y": 214,
+    "z": 121,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        142,
+        218
+      ],
+      [
+        176,
+        252
+      ],
+      [
+        119,
+        124
+      ]
+    ],
+    "edit_xyz": [
+      [
+        154,
+        206
+      ],
+      [
+        188,
+        240
+      ],
+      [
+        120,
+        123
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-vessel_like-2.npz",
+    "sha256": "a22d5563373329d3b5484dca7de98bd7bf3facb08dc499346ff68eeadd648eec",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-vessel_like-3",
+    "role": "vessel_like",
+    "x": 219,
+    "y": 158,
+    "z": 88,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        181,
+        257
+      ],
+      [
+        120,
+        196
+      ],
+      [
+        86,
+        91
+      ]
+    ],
+    "edit_xyz": [
+      [
+        193,
+        245
+      ],
+      [
+        132,
+        184
+      ],
+      [
+        87,
+        90
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-vessel_like-3.npz",
+    "sha256": "42c2c6208c44986b0cb134ecb97ba10d33f5cbbdeb9d8af18694d67805dbfc2d",
+    "paired_only": true
+  },
+  {
+    "case": "L229",
+    "lesion": "L229-vessel_like-4",
+    "role": "vessel_like",
+    "x": 89,
+    "y": 211,
+    "z": 98,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.625,
+    "spacing_y": 0.625,
+    "context_xyz": [
+      [
+        51,
+        127
+      ],
+      [
+        173,
+        249
+      ],
+      [
+        96,
+        101
+      ]
+    ],
+    "edit_xyz": [
+      [
+        63,
+        115
+      ],
+      [
+        185,
+        237
+      ],
+      [
+        97,
+        100
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      136
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L229-vessel_like-4.npz",
+    "sha256": "4b48218aca3b239190d11262c5ea380b2830006622fa5869f55cfb67ee6d7619",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273_1",
+    "role": "K",
+    "x": 152.3748233429211,
+    "y": 384.2150707039254,
+    "z": 130.0,
+    "radius_pixels": 6.27,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 2,
+    "founddiff_candidate_score": 0.9999988079071045,
+    "founddiff_native_peak": 0.9999988079071045,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        118,
+        186
+      ],
+      [
+        350,
+        418
+      ],
+      [
+        128,
+        133
+      ]
+    ],
+    "edit_xyz": [
+      [
+        130,
+        174
+      ],
+      [
+        362,
+        406
+      ],
+      [
+        129,
+        132
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273_1.npz",
+    "sha256": "e50fbb4beef58e3bfe0dc71e44ecfb86b6f4822d73944f4a4d1cf1ffcd11ec5b",
+    "paired_only": false
+  },
+  {
+    "case": "L273",
+    "lesion": "L273_2",
+    "role": "K",
+    "x": 156.8576795321391,
+    "y": 225.29493159867613,
+    "z": 124.0,
+    "radius_pixels": 7.2111,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        123,
+        191
+      ],
+      [
+        191,
+        259
+      ],
+      [
+        122,
+        127
+      ]
+    ],
+    "edit_xyz": [
+      [
+        135,
+        179
+      ],
+      [
+        203,
+        247
+      ],
+      [
+        123,
+        126
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273_2.npz",
+    "sha256": "c1fa97ef21096a5d587bc4a307e5ab9b30db59548b53f98c96453afd8c285446",
+    "paired_only": false
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-parenchyma-1",
+    "role": "parenchyma",
+    "x": 117,
+    "y": 296,
+    "z": 109,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        83,
+        151
+      ],
+      [
+        262,
+        330
+      ],
+      [
+        107,
+        112
+      ]
+    ],
+    "edit_xyz": [
+      [
+        95,
+        139
+      ],
+      [
+        274,
+        318
+      ],
+      [
+        108,
+        111
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-parenchyma-1.npz",
+    "sha256": "f34df33156f1c4fcadc83237ded8db13d5953734a91fe0becc70880256d54d0c",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-parenchyma-2",
+    "role": "parenchyma",
+    "x": 158,
+    "y": 264,
+    "z": 122,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        124,
+        192
+      ],
+      [
+        230,
+        298
+      ],
+      [
+        120,
+        125
+      ]
+    ],
+    "edit_xyz": [
+      [
+        136,
+        180
+      ],
+      [
+        242,
+        286
+      ],
+      [
+        121,
+        124
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-parenchyma-2.npz",
+    "sha256": "3abbb599e77ad65c8be3073da31e930848b6c476a8de820b58519a08cd0154f3",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-parenchyma-3",
+    "role": "parenchyma",
+    "x": 136,
+    "y": 335,
+    "z": 93,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        102,
+        170
+      ],
+      [
+        301,
+        369
+      ],
+      [
+        91,
+        96
+      ]
+    ],
+    "edit_xyz": [
+      [
+        114,
+        158
+      ],
+      [
+        313,
+        357
+      ],
+      [
+        92,
+        95
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-parenchyma-3.npz",
+    "sha256": "a8b3b2c2b1759c8629438a50b202526df3d59b171c935e3c5f9bdd9206a5d048",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-parenchyma-4",
+    "role": "parenchyma",
+    "x": 125,
+    "y": 310,
+    "z": 142,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        91,
+        159
+      ],
+      [
+        276,
+        344
+      ],
+      [
+        140,
+        145
+      ]
+    ],
+    "edit_xyz": [
+      [
+        103,
+        147
+      ],
+      [
+        288,
+        332
+      ],
+      [
+        141,
+        144
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-parenchyma-4.npz",
+    "sha256": "c10a2a471b70e0ec6e64766536df73f6148b48d12c41fe25d9aedb39dc07a01d",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-edge-1",
+    "role": "edge",
+    "x": 118,
+    "y": 287,
+    "z": 93,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        84,
+        152
+      ],
+      [
+        253,
+        321
+      ],
+      [
+        91,
+        96
+      ]
+    ],
+    "edit_xyz": [
+      [
+        96,
+        140
+      ],
+      [
+        265,
+        309
+      ],
+      [
+        92,
+        95
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-edge-1.npz",
+    "sha256": "8c2122fc06b06119d840639b2c1c2dd83cdffc3c8f5692444b9a82929751c0be",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-edge-2",
+    "role": "edge",
+    "x": 343,
+    "y": 262,
+    "z": 138,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        309,
+        377
+      ],
+      [
+        228,
+        296
+      ],
+      [
+        136,
+        141
+      ]
+    ],
+    "edit_xyz": [
+      [
+        321,
+        365
+      ],
+      [
+        240,
+        284
+      ],
+      [
+        137,
+        140
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-edge-2.npz",
+    "sha256": "fda8216ec82d359ec49f337d43defc8290d3169f2e812bc4c05fb5a7f0ec7834",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-edge-3",
+    "role": "edge",
+    "x": 100,
+    "y": 254,
+    "z": 126,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        66,
+        134
+      ],
+      [
+        220,
+        288
+      ],
+      [
+        124,
+        129
+      ]
+    ],
+    "edit_xyz": [
+      [
+        78,
+        122
+      ],
+      [
+        232,
+        276
+      ],
+      [
+        125,
+        128
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-edge-3.npz",
+    "sha256": "5bb3d35e1be99a2e435241791689e7a674b16047b52dbb1d48801678a9451394",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-edge-4",
+    "role": "edge",
+    "x": 134,
+    "y": 289,
+    "z": 89,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        100,
+        168
+      ],
+      [
+        255,
+        323
+      ],
+      [
+        87,
+        92
+      ]
+    ],
+    "edit_xyz": [
+      [
+        112,
+        156
+      ],
+      [
+        267,
+        311
+      ],
+      [
+        88,
+        91
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-edge-4.npz",
+    "sha256": "e3fd5ebd36aaf16e07a7293c3fc260b1b2ef9c58f856d179d75b44aa7a649e35",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-vessel_like-1",
+    "role": "vessel_like",
+    "x": 151,
+    "y": 269,
+    "z": 105,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        117,
+        185
+      ],
+      [
+        235,
+        303
+      ],
+      [
+        103,
+        108
+      ]
+    ],
+    "edit_xyz": [
+      [
+        129,
+        173
+      ],
+      [
+        247,
+        291
+      ],
+      [
+        104,
+        107
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-vessel_like-1.npz",
+    "sha256": "a9039e6007ad78336329ae04d10ca0792487505583243aec8f18a6b601ced960",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-vessel_like-2",
+    "role": "vessel_like",
+    "x": 128,
+    "y": 302,
+    "z": 113,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        94,
+        162
+      ],
+      [
+        268,
+        336
+      ],
+      [
+        111,
+        116
+      ]
+    ],
+    "edit_xyz": [
+      [
+        106,
+        150
+      ],
+      [
+        280,
+        324
+      ],
+      [
+        112,
+        115
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-vessel_like-2.npz",
+    "sha256": "83381b16d8d744434c4b7f985dca9a99d244d912664a6b09ed49f708de49e467",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-vessel_like-3",
+    "role": "vessel_like",
+    "x": 205,
+    "y": 306,
+    "z": 150,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        171,
+        239
+      ],
+      [
+        272,
+        340
+      ],
+      [
+        148,
+        153
+      ]
+    ],
+    "edit_xyz": [
+      [
+        183,
+        227
+      ],
+      [
+        284,
+        328
+      ],
+      [
+        149,
+        152
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-vessel_like-3.npz",
+    "sha256": "d54f7fdaad61cbfdfc68493400fd85e312c064723ef1fcba230d9a13cd903569",
+    "paired_only": true
+  },
+  {
+    "case": "L273",
+    "lesion": "L273-vessel_like-4",
+    "role": "vessel_like",
+    "x": 136,
+    "y": 319,
+    "z": 97,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.7421875,
+    "spacing_y": 0.7421875,
+    "context_xyz": [
+      [
+        102,
+        170
+      ],
+      [
+        285,
+        353
+      ],
+      [
+        95,
+        100
+      ]
+    ],
+    "edit_xyz": [
+      [
+        114,
+        158
+      ],
+      [
+        297,
+        341
+      ],
+      [
+        96,
+        99
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      165
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L273-vessel_like-4.npz",
+    "sha256": "194b1f4b0121ce15dca324dd6e7127cf72063331f3426a5f13bec24b1e110bce",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299_2",
+    "role": "other",
+    "x": 208.7559982113378,
+    "y": 257.25547241477693,
+    "z": 126.0,
+    "radius_pixels": 8.20061,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "founddiff_top5": 0,
+    "founddiff_top50": 0,
+    "founddiff_rank": 14,
+    "founddiff_candidate_score": 0.0009362827986478806,
+    "founddiff_native_peak": 0.0009362827986478806,
+    "routine_top50": 0,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "routine_observer_miss",
+    "context_xyz": [
+      [
+        173,
+        245
+      ],
+      [
+        221,
+        293
+      ],
+      [
+        124,
+        129
+      ]
+    ],
+    "edit_xyz": [
+      [
+        185,
+        233
+      ],
+      [
+        233,
+        281
+      ],
+      [
+        125,
+        128
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299_2.npz",
+    "sha256": "fe051a651ac5c41b69a30d11f7377c2966e0fd522f819d23f3412c3e34c12eb0",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299_3",
+    "role": "K",
+    "x": 104.67890360884881,
+    "y": 325.41680722548085,
+    "z": 116.0,
+    "radius_pixels": 10.5475,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "founddiff_top5": 1,
+    "founddiff_top50": 1,
+    "founddiff_rank": 1,
+    "founddiff_candidate_score": 1.0,
+    "founddiff_native_peak": 1.0,
+    "routine_top50": 1,
+    "scope_top50": "",
+    "scope_rank": "",
+    "scope_candidate_score": "",
+    "training_reason": "known_baseline_hit",
+    "context_xyz": [
+      [
+        69,
+        141
+      ],
+      [
+        289,
+        361
+      ],
+      [
+        114,
+        119
+      ]
+    ],
+    "edit_xyz": [
+      [
+        81,
+        129
+      ],
+      [
+        301,
+        349
+      ],
+      [
+        115,
+        118
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299_3.npz",
+    "sha256": "c2f5fc68ed63cf1e8a13c77f2d0c70cdee1663eab300a993295656c68b779124",
+    "paired_only": false
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-parenchyma-1",
+    "role": "parenchyma",
+    "x": 128,
+    "y": 216,
+    "z": 109,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        92,
+        164
+      ],
+      [
+        180,
+        252
+      ],
+      [
+        107,
+        112
+      ]
+    ],
+    "edit_xyz": [
+      [
+        104,
+        152
+      ],
+      [
+        192,
+        240
+      ],
+      [
+        108,
+        111
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-parenchyma-1.npz",
+    "sha256": "5925fd0ba54c7c65a9af47d7c5718abdc2b53657b4b9fffb4268c0535020efdd",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-parenchyma-2",
+    "role": "parenchyma",
+    "x": 201,
+    "y": 305,
+    "z": 127,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        165,
+        237
+      ],
+      [
+        269,
+        341
+      ],
+      [
+        125,
+        130
+      ]
+    ],
+    "edit_xyz": [
+      [
+        177,
+        225
+      ],
+      [
+        281,
+        329
+      ],
+      [
+        126,
+        129
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-parenchyma-2.npz",
+    "sha256": "92c18353b078bdaecb5a3593cba3eb994c858e35023db336e69df91939005309",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-parenchyma-3",
+    "role": "parenchyma",
+    "x": 267,
+    "y": 185,
+    "z": 137,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        231,
+        303
+      ],
+      [
+        149,
+        221
+      ],
+      [
+        135,
+        140
+      ]
+    ],
+    "edit_xyz": [
+      [
+        243,
+        291
+      ],
+      [
+        161,
+        209
+      ],
+      [
+        136,
+        139
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-parenchyma-3.npz",
+    "sha256": "b37e099df7d0eb8fdd171d11e6aafde06db9828916140491fc75b0e8b4121906",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-parenchyma-4",
+    "role": "parenchyma",
+    "x": 112,
+    "y": 283,
+    "z": 104,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        76,
+        148
+      ],
+      [
+        247,
+        319
+      ],
+      [
+        102,
+        107
+      ]
+    ],
+    "edit_xyz": [
+      [
+        88,
+        136
+      ],
+      [
+        259,
+        307
+      ],
+      [
+        103,
+        106
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-parenchyma-4.npz",
+    "sha256": "7a0da37c6a0d8ddc076cf0c50c40938a0079d2a338522d9b0af64cccb6aacb4f",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-edge-1",
+    "role": "edge",
+    "x": 80,
+    "y": 294,
+    "z": 132,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        44,
+        116
+      ],
+      [
+        258,
+        330
+      ],
+      [
+        130,
+        135
+      ]
+    ],
+    "edit_xyz": [
+      [
+        56,
+        104
+      ],
+      [
+        270,
+        318
+      ],
+      [
+        131,
+        134
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-edge-1.npz",
+    "sha256": "e395c24e473f95988cf48e3d9643589cca860a5eb6b3b14561285153fdef2268",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-edge-2",
+    "role": "edge",
+    "x": 89,
+    "y": 259,
+    "z": 104,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        53,
+        125
+      ],
+      [
+        223,
+        295
+      ],
+      [
+        102,
+        107
+      ]
+    ],
+    "edit_xyz": [
+      [
+        65,
+        113
+      ],
+      [
+        235,
+        283
+      ],
+      [
+        103,
+        106
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-edge-2.npz",
+    "sha256": "2a0b78893c5c227996a39e6a9027e77f976a185e253da79354168399010d2da4",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-edge-3",
+    "role": "edge",
+    "x": 289,
+    "y": 232,
+    "z": 134,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        253,
+        325
+      ],
+      [
+        196,
+        268
+      ],
+      [
+        132,
+        137
+      ]
+    ],
+    "edit_xyz": [
+      [
+        265,
+        313
+      ],
+      [
+        208,
+        256
+      ],
+      [
+        133,
+        136
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-edge-3.npz",
+    "sha256": "191da0e7d9ab7dc200a9e41cf6b98f7f47612e3e6e16308620ca768e0a4af172",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-edge-4",
+    "role": "edge",
+    "x": 313,
+    "y": 134,
+    "z": 124,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        277,
+        349
+      ],
+      [
+        98,
+        170
+      ],
+      [
+        122,
+        127
+      ]
+    ],
+    "edit_xyz": [
+      [
+        289,
+        337
+      ],
+      [
+        110,
+        158
+      ],
+      [
+        123,
+        126
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-edge-4.npz",
+    "sha256": "6fccc5b6cd628adc3bf33730c7e4a035fd6101f1b3a86851d1586fd6211e4c87",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-vessel_like-1",
+    "role": "vessel_like",
+    "x": 201,
+    "y": 215,
+    "z": 129,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        165,
+        237
+      ],
+      [
+        179,
+        251
+      ],
+      [
+        127,
+        132
+      ]
+    ],
+    "edit_xyz": [
+      [
+        177,
+        225
+      ],
+      [
+        191,
+        239
+      ],
+      [
+        128,
+        131
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-vessel_like-1.npz",
+    "sha256": "d99e2d46432f1c1e0d598aea6dcd1f1e05e78cecbcbe3e4ed4b6e42d0fd2cf90",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-vessel_like-2",
+    "role": "vessel_like",
+    "x": 152,
+    "y": 273,
+    "z": 119,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        116,
+        188
+      ],
+      [
+        237,
+        309
+      ],
+      [
+        117,
+        122
+      ]
+    ],
+    "edit_xyz": [
+      [
+        128,
+        176
+      ],
+      [
+        249,
+        297
+      ],
+      [
+        118,
+        121
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-vessel_like-2.npz",
+    "sha256": "d8dadb27002ce7d89b442f558dbff553afce9e5019b72ff4a309f694317ee283",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-vessel_like-3",
+    "role": "vessel_like",
+    "x": 115,
+    "y": 258,
+    "z": 109,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        79,
+        151
+      ],
+      [
+        222,
+        294
+      ],
+      [
+        107,
+        112
+      ]
+    ],
+    "edit_xyz": [
+      [
+        91,
+        139
+      ],
+      [
+        234,
+        282
+      ],
+      [
+        108,
+        111
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-vessel_like-3.npz",
+    "sha256": "d8a8088a665f5911ccdbc10f3d84439696dddf11fde4b3423c51881e2662ae3a",
+    "paired_only": true
+  },
+  {
+    "case": "L299",
+    "lesion": "L299-vessel_like-4",
+    "role": "vessel_like",
+    "x": 143,
+    "y": 272,
+    "z": 117,
+    "radius_pixels": 0.0,
+    "spacing_x": 0.6640625,
+    "spacing_y": 0.6640625,
+    "context_xyz": [
+      [
+        107,
+        179
+      ],
+      [
+        236,
+        308
+      ],
+      [
+        115,
+        120
+      ]
+    ],
+    "edit_xyz": [
+      [
+        119,
+        167
+      ],
+      [
+        248,
+        296
+      ],
+      [
+        116,
+        119
+      ]
+    ],
+    "spacing_z": 3.0,
+    "shape": [
+      512,
+      512,
+      155
+    ],
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/admin/patches/L299-vessel_like-4.npz",
+    "sha256": "db80cf42f5cf64365d6012e64723be6475ba7a930da9c5e7861f39c8845cbb0f",
+    "paired_only": true
+  }
+]

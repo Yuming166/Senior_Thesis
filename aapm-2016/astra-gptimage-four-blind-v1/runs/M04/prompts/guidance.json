@@ -1,0 +1,41 @@
+{
+  "nominations": 1,
+  "used": {
+    "z": 1,
+    "x": 256,
+    "y": 215,
+    "confidence": 1,
+    "observation": "Subtle rounded area of lower attenuation just to the right of the central enhancing hepatic vein branches. Its margins are indistinct in the image noise."
+  },
+  "stats": [
+    {
+      "panel": 1,
+      "core": 147.0,
+      "annulus": 119.0,
+      "difference": -28.0
+    },
+    {
+      "panel": 2,
+      "core": 137.0,
+      "annulus": 113.0,
+      "difference": -24.0
+    },
+    {
+      "panel": 3,
+      "core": 125.0,
+      "annulus": 105.0,
+      "difference": -20.0
+    },
+    {
+      "panel": 4,
+      "core": 126.0,
+      "annulus": 103.0,
+      "difference": -23.0
+    }
+  ],
+  "direct_fallback": false,
+  "reader_asset_hashes": [
+    "67f8451dd01458974d33d59cc5fb411a1199a8d18636e13ca4de104970390f28"
+  ],
+  "reader_raw_event_log": "M04.a1795270134888437903.jsonl"
+}

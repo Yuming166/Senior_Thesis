@@ -1,0 +1,17 @@
+﻿seed,mode,rule,learner,hits,empty,vessel,split
+primary,uncoupled,matched_2,K5,31,20,67,28
+primary,uncoupled,calibrated,K5,32,22,67,27
+primary,uncoupled,matched_2,K5_形态复核,20,20,37,12
+primary,uncoupled,calibrated,K5_形态复核,25,29,52,18
+repeat,uncoupled,matched_2,K5,33,20,71,28
+repeat,uncoupled,calibrated,K5,33,24,68,27
+repeat,uncoupled,matched_2,K5_形态复核,20,20,39,13
+repeat,uncoupled,calibrated,K5_形态复核,26,29,54,18
+primary,joint,matched_2,K5,32,20,63,23
+primary,joint,calibrated,K5,30,23,61,24
+primary,joint,matched_2,K5_形态复核,21,20,41,11
+primary,joint,calibrated,K5_形态复核,27,30,57,19
+repeat,joint,matched_2,K5,32,20,66,26
+repeat,joint,calibrated,K5,31,24,60,24
+repeat,joint,matched_2,K5_形态复核,21,20,39,11
+repeat,joint,calibrated,K5_形态复核,28,28,54,19

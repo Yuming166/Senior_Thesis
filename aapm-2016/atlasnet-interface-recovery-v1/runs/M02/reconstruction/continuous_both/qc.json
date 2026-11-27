@@ -1,0 +1,12 @@
+{
+  "case": "L506",
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-interface-recovery-v1/runs/M02/reconstruction/continuous_both/ct/L506.nii",
+  "volume_sha256": "e1e8f24a3e995e87e935e571f2293f7876da5833e9c792d4ed0adb3f52a1ab0b",
+  "changed_planes": [
+    167,
+    168,
+    169,
+    170
+  ]
+}

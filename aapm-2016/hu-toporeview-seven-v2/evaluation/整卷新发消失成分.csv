@@ -1,0 +1,13 @@
+﻿case,model,new_disjoint_unmatched,gone_disjoint_unmatched,completely_new_candidate_ids,lost_candidate_ids,new_unmatched_overlapping_old_match,split,merged
+L067,clip_universal,0,0,,,,0,0
+L067,liver_lesions,0,0,,,,0,0
+L067,liver_vessels,0,0,,,,0,0
+L096,clip_universal,0,0,,,,0,0
+L096,liver_lesions,0,0,,,,0,0
+L096,liver_vessels,0,0,,,,0,0
+L143,clip_universal,0,0,,,,0,0
+L143,liver_lesions,0,0,,,,0,0
+L143,liver_vessels,0,0,,,,0,0
+L291,clip_universal,0,0,,,,0,0
+L291,liver_lesions,0,0,,,,0,0
+L291,liver_vessels,0,0,,,,0,0

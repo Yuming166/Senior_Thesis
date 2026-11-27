@@ -1,0 +1,26 @@
+lesion,diagnosis,method,contrast,ring_sd,cnr,retention,grade,reference_stable,shift1_min,shift1_max,local_dist_px,local_hit,roi_ssim,estimated_dx,estimated_dy,surrounding_ncc,shifted_ratio
+L143_1,Cancer (metastasis),input,61.751,44.593,1.385,0.9335,within_band,1,0.9301,0.9637,1.41,1,0.3316,0,0,1.0,0.9335
+L143_1,Cancer (metastasis),gaussian,62.317,22.82,2.731,0.9421,within_band,1,0.9311,0.9547,1.41,1,0.438,0,0,0.9826,0.9421
+L143_1,Cancer (metastasis),gpt,56.172,24.082,2.333,0.8492,within_band,1,0.822,0.8727,1.0,1,0.37,0,0,0.8424,0.8492
+L143_1,Cancer (metastasis),gpt-retry,64.07,32.099,1.996,0.9686,within_band,1,0.9603,0.9889,1.41,1,0.3542,0,0,0.9042,0.9686
+L143_1,Cancer (metastasis),reference,66.148,20.806,3.179,1.0,within_band,1,1.0,1.0,1.41,1,1.0,0,0,0.6099,1.0
+L143_2,Benign cyst,input,55.611,43.859,1.268,0.8739,within_band,1,0.4518,1.0689,2.0,1,0.3303,0,0,1.0,0.8739
+L143_2,Benign cyst,gaussian,43.705,20.78,2.103,0.6868,attenuated,1,0.5654,0.8762,2.0,1,0.4038,0,0,0.9854,0.6868
+L143_2,Benign cyst,gpt,29.227,25.58,1.143,0.4593,attenuated,1,-0.0577,0.6295,2.24,1,0.3521,0,0,0.8925,0.4593
+L143_2,Benign cyst,gpt-retry,34.186,32.201,1.062,0.5372,attenuated,1,0.084,0.8026,2.0,1,0.3283,0,0,0.9523,0.5372
+L143_2,Benign cyst,reference,63.634,21.324,2.984,1.0,within_band,1,1.0,1.0,2.0,1,1.0,0,0,0.741,1.0
+L192_4,Cancer (metastasis),input,28.169,25.084,1.123,0.8231,within_band,1,0.7901,0.9165,1.41,1,0.4119,0,0,1.0,0.8231
+L192_4,Cancer (metastasis),gaussian,28.359,15.351,1.847,0.8286,within_band,1,0.806,0.8736,1.41,1,0.5319,0,0,0.9938,0.8286
+L192_4,Cancer (metastasis),gpt,14.603,12.595,1.159,0.4267,attenuated,1,0.3991,0.4696,58.0,0,0.4714,0,0,0.9446,0.4267
+L192_4,Cancer (metastasis),gpt-retry,38.826,26.399,1.471,1.1345,within_band,1,1.0828,1.2461,2.24,1,0.3365,0,0,0.967,1.1345
+L192_4,Cancer (metastasis),reference,34.223,13.297,2.574,1.0,within_band,1,1.0,1.0,1.41,1,1.0,0,0,0.9011,1.0
+L192_5,Cancer (metastasis),input,4.77,71.765,0.066,0.9429,unstable_reference,0,0.6789,1.8299,13.93,0,0.5975,0,0,1.0,
+L192_5,Cancer (metastasis),gaussian,7.88,61.636,0.128,1.5576,unstable_reference,0,0.5245,1.5576,13.0,0,0.6675,0,0,0.9994,
+L192_5,Cancer (metastasis),gpt,-4.481,61.12,0.073,-0.8857,unstable_reference,0,-0.8857,1.7043,13.0,0,0.6214,0,0,0.9966,
+L192_5,Cancer (metastasis),gpt-retry,26.191,70.524,0.371,5.1768,unstable_reference,0,-0.7066,5.1768,5.1,1,0.5319,0,0,0.9925,
+L192_5,Cancer (metastasis),reference,5.059,71.62,0.071,1.0,unstable_reference,0,1.0,1.0,14.87,0,1.0,0,0,0.9957,
+L286_1,Cancer (metastasis),input,33.4,49.814,0.67,1.0753,within_band,1,0.9915,1.2529,49.77,0,0.4829,0,0,1.0,1.0753
+L286_1,Cancer (metastasis),gaussian,32.744,40.037,0.818,1.0542,within_band,1,0.9884,1.2423,49.77,0,0.5698,0,0,0.9969,1.0542
+L286_1,Cancer (metastasis),gpt,10.061,38.786,0.259,0.3239,attenuated,1,0.0627,0.4606,49.77,0,0.5321,0,0,0.9696,0.3239
+L286_1,Cancer (metastasis),gpt-retry,8.337,42.113,0.198,0.2684,attenuated,1,-0.0184,0.4467,49.77,0,0.4936,0,0,0.9867,0.2684
+L286_1,Cancer (metastasis),reference,31.062,40.715,0.763,1.0,within_band,1,1.0,1.0,48.85,0,1.0,0,0,0.9645,1.0

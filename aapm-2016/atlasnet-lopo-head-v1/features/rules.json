@@ -1,0 +1,21 @@
+{
+  "version": "atlasnet-frozen-encoder-axial-slab-v1",
+  "checkpoint_sha256": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+  "plans_sha256": "a3f3793f3ed53679f81f3c8fa5ffc0072aa951c54d7ad6c3d514ea83ed94188f",
+  "dataset_descriptor_sha256": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+  "candidate_geometry_table_sha256": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+  "images": "Only original whole low-dose CT from detectors-v1/ct. No annotation, segmentation, detector probability, ranking or score in feature vector.",
+  "input_columns": "candidate_id or site_id, pid, x, y, z in native zero-based NIfTI XYZ voxels. Candidate LPS supplied coordinates are used only for spatial QA.",
+  "preprocess": "Official 3d_fullres DefaultPreprocessor.run_case([CT], None, ...), including NibabelIOWithReorient, CTNormalization, nonzero cropping, and planned 1 mm resampling.",
+  "center": "Apply native NIfTI affine, invert reoriented RAS affine, permute to planned ZYX, subtract nonzero bounding-box origin and apply half-voxel shape scaling. Round half upward for integer crop anchor; retain fractional offset for pooling.",
+  "crop_shape_zyx": [48,64,64],
+  "crop_origin": "nearest_integer_center - crop_shape//2 on model grid; outside-array samples get normalized value 0",
+  "frozen_encoder": "Full strict checkpoint load verified against every encoder state tensor; evaluation mode, no gradients, independent one-patch forward through original stem followed by original stages 0,1,2.",
+  "stages": [0,1,2],
+  "stage_channels": [32,64,128],
+  "nominal_stage_stride_zyx": [1,2,4],
+  "roi_sampling": "For each stage use trilinear sampling with align_corners=True, nominal grid centers stage_index*stride. In-plane grid covers center + integer offsets -8,...,8 mm independently in canonical R and A; equally weight all 17x17 locations.",
+  "axial_sampling": "World inferior, center, superior order. Each slab center is projected at the immediately preceding, central and next native axial slice center along model Z. Mean two quadrature planes at center +/-0.25 native superior-axis spacing, i.e. centers -2,0,+2 mm and offsets +/-0.5 mm in these 2-mm-native images. Map mm to model grid using effective spacing calculated after rounding target shape.",
+  "layout": "Concatenate stage-major, then axial slab (inferior/center/superior), then channel. 3*(32+64+128)=672 float32 features. No statistics learned from training or test rows.",
+  "independence": "Each identifier is encoded individually with fixed weights, fixed crop and no state updates. Candidate and auxiliary tables yield separate products."
+}

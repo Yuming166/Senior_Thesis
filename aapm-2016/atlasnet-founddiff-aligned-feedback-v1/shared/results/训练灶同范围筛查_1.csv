@@ -1,0 +1,4 @@
+﻿case,lesion,top5_recovered,top50_recovered,best_rank,best_score,native_probability,top5_alarms_before,top5_alarms_after,top50_alarms_before,top50_alarms_after,top5_lost,top50_lost
+L077,L077_2,0,0,6,0.3515336513519287,0.3515336513519287,1,1,1,1,,
+L077,L077_4,1,1,4,0.8423450589179993,0.8423450589179993,1,1,1,1,,
+L077,L077_5,0,0,7,0.2512800693511963,0.2512800693511963,1,1,1,1,,

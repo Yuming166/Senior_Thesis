@@ -1,0 +1,160 @@
+{
+  "decision_sha256": "3d809e33196d7f1af81baf223970789a711334f286f5db65bcd5df87b37b2584",
+  "cases": {
+    "L067": [
+      {
+        "id": "L067_4",
+        "place": "target",
+        "action": "new",
+        "anon_id": "0BA2ABC2",
+        "sign": "lower",
+        "support_planes": [
+          -1,
+          0
+        ]
+      },
+      {
+        "id": "L067_4",
+        "place": "sham",
+        "action": "base",
+        "anon_id": "982CDC70",
+        "sign": "none",
+        "support_planes": []
+      },
+      {
+        "id": "L067_5",
+        "place": "target",
+        "action": "new",
+        "anon_id": "E697D232",
+        "sign": "lower",
+        "support_planes": [
+          -1,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "L067_5",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "C2881ED7",
+        "sign": "higher",
+        "support_planes": [
+          1,
+          2
+        ]
+      }
+    ],
+    "L096": [
+      {
+        "id": "L096_3",
+        "place": "target",
+        "action": "old",
+        "anon_id": "0C62BF0E",
+        "sign": "higher",
+        "support_planes": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "L096_3",
+        "place": "sham",
+        "action": "base",
+        "anon_id": "31C3429E",
+        "sign": "none",
+        "support_planes": []
+      }
+    ],
+    "L143": [
+      {
+        "id": "L143_4",
+        "place": "target",
+        "action": "old",
+        "anon_id": "9BB6958F",
+        "sign": "lower",
+        "support_planes": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "L143_4",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "DFFE0040",
+        "sign": "lower",
+        "support_planes": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "L291": [
+      {
+        "id": "L291_3",
+        "place": "target",
+        "action": "new",
+        "anon_id": "80C58B31",
+        "sign": "lower",
+        "support_planes": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "L291_3",
+        "place": "sham",
+        "action": "base",
+        "anon_id": "CC6741F8",
+        "sign": "none",
+        "support_planes": []
+      },
+      {
+        "id": "L291_5",
+        "place": "target",
+        "action": "base",
+        "anon_id": "31BF842A",
+        "sign": "uncertain",
+        "support_planes": []
+      },
+      {
+        "id": "L291_5",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "BD143778",
+        "sign": "lower",
+        "support_planes": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "L291_8",
+        "place": "target",
+        "action": "old",
+        "anon_id": "0B656D03",
+        "sign": "lower",
+        "support_planes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "L291_8",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "F090343F",
+        "sign": "lower",
+        "support_planes": [
+          -2
+        ]
+      }
+    ]
+  }
+}

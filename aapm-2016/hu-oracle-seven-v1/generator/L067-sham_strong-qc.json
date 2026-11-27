@@ -1,0 +1,250 @@
+{
+  "case": "L067",
+  "arm": "sham_strong",
+  "intensity_unit": "HU",
+  "dtype": "int16",
+  "native_voxel_coordinates": "x,y,z; zero based",
+  "shape_xyz": [
+    512,
+    512,
+    224
+  ],
+  "spacing_xyz_mm": [
+    0.6640625,
+    0.6640625,
+    2.0
+  ],
+  "affine_xyz_to_world_ras_mm": [
+    [
+      -0.6640625,
+      0.0,
+      0.0,
+      180.66796875
+    ],
+    [
+      0.0,
+      -0.6640625,
+      0.0,
+      295.66796875
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -513.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_sha256": "628a005bae3c89f27abd50c5d888ff2e671f77b13bae41245fcdeb2eee3efaf1",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "device": "cuda:0",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L067-baseline.nii.gz",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L067-sham_strong.nii.gz",
+  "checkpoint_sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+  "variant": "guided",
+  "actions": 2,
+  "actions_by_tier": {
+    "protect": 2,
+    "weak": 0
+  },
+  "requested_z": [
+    176,
+    177,
+    178,
+    179,
+    180
+  ],
+  "replayed_z": [
+    176,
+    177,
+    178,
+    179,
+    180
+  ],
+  "per_plane": [
+    {
+      "z": 176,
+      "support_voxels": 142,
+      "changed_voxels": 101,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 177,
+      "support_voxels": 142,
+      "changed_voxels": 96,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 178,
+      "support_voxels": 142,
+      "changed_voxels": 97,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 179,
+      "support_voxels": 142,
+      "changed_voxels": 103,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 180,
+      "support_voxels": 142,
+      "changed_voxels": 95,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    }
+  ],
+  "support_voxels": 710,
+  "changed_voxels": 492,
+  "by_tier_changed_voxels": {
+    "protect_only": 492,
+    "weak_only": 0,
+    "overlap": 0
+  },
+  "changed_voxels_outside_control_support": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0,
+  "last_prediction_before_final_control_changed_voxels_on_support": 710,
+  "max_abs_delta_hu": 8,
+  "mean_abs_delta_on_support_hu": 2.8112676056338026,
+  "bg_outside_control_byte_identical": true,
+  "same_seed_and_checkpoint_verified_on_all_guided_slices": true,
+  "identical_affine_and_voxel_grid_to_ld": true,
+  "output_sha256": "197c41567d1539131c1f5b686a236f8110ec75bda3e5e085fa95341d403afad1",
+  "full_volume_voxels_compared": 58720256,
+  "changed_outside_all_requested_z": 0,
+  "changed_outside_requested_radial_masks_on_requested_z": 0,
+  "sites": [
+    {
+      "id": "L067_4",
+      "instruction_xyz": [
+        82.0,
+        234.0,
+        178
+      ],
+      "instruction_world_ras_mm": [
+        126.21484375,
+        140.27734375,
+        -157.0
+      ],
+      "radius_mm": 2.65625,
+      "native_z": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "nearest_center_voxel_xyz": [
+        82,
+        234,
+        178
+      ],
+      "center_ld_baseline_arm_hu": [
+        139,
+        137,
+        137
+      ],
+      "signed_center_delta_by_native_z_hu": {
+        "176": 4,
+        "177": -8,
+        "178": 0,
+        "179": 8,
+        "180": 2
+      },
+      "requested_disc_voxels": 225,
+      "changed_voxels": 161,
+      "mean_abs_delta_hu_all_disc_voxels": 2.942222222222222,
+      "max_abs_delta_hu": 8,
+      "changed_voxel_centroid_xyz": [
+        82.0248447204969,
+        233.9751552795031,
+        177.98136645962734
+      ],
+      "changed_voxel_extrema_xyz": [
+        [
+          79,
+          231,
+          176
+        ],
+        [
+          85,
+          237,
+          180
+        ]
+      ],
+      "max_changed_in_plane_distance_mm": 2.0999500087055645
+    },
+    {
+      "id": "L067_5",
+      "instruction_xyz": [
+        142.0,
+        136.0,
+        178
+      ],
+      "instruction_world_ras_mm": [
+        86.37109375,
+        205.35546875,
+        -157.0
+      ],
+      "radius_mm": 3.7565019531250003,
+      "native_z": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "nearest_center_voxel_xyz": [
+        142,
+        136,
+        178
+      ],
+      "center_ld_baseline_arm_hu": [
+        134,
+        133,
+        133
+      ],
+      "signed_center_delta_by_native_z_hu": {
+        "176": -8,
+        "177": 3,
+        "178": 0,
+        "179": 7,
+        "180": -3
+      },
+      "requested_disc_voxels": 485,
+      "changed_voxels": 331,
+      "mean_abs_delta_hu_all_disc_voxels": 2.7505154639175258,
+      "max_abs_delta_hu": 8,
+      "changed_voxel_centroid_xyz": [
+        141.98791540785498,
+        135.96978851963746,
+        177.9939577039275
+      ],
+      "changed_voxel_extrema_xyz": [
+        [
+          137,
+          131,
+          176
+        ],
+        [
+          147,
+          141,
+          180
+        ]
+      ],
+      "max_changed_in_plane_distance_mm": 3.3203125
+    }
+  ],
+  "storage": "generated NIfTI"
+}

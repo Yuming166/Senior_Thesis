@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "train_sites": [
+    "L229_1",
+    "L229_3"
+  ],
+  "train_patient": "L229",
+  "clinical_validation": [
+    "L033",
+    "L049",
+    "L081",
+    "L125",
+    "L160",
+    "L193",
+    "L212",
+    "L221"
+  ],
+  "locked_test": [
+    "L004",
+    "L064",
+    "L107",
+    "L131",
+    "L148",
+    "L170",
+    "L220",
+    "L232"
+  ],
+  "targets_sha256": "32934fade8e217e2f9a8cb9ecaf69de750ff3fcd51fef8ec085427b95402ba08",
+  "seed": 221121,
+  "optimizer": "AdamW, lr=5e-4, wd=1e-4, constant after common 10 paired-fidelity updates",
+  "update_limit": 300,
+  "checkpoint_updates": [
+    0,
+    25,
+    100,
+    300
+  ],
+  "site_schedule": "alternate sites every update. For feedback, once every 8 updates, switching sites each block",
+  "task_input": "real original sign-correct HU and low-dose-derived FoundDiff on five native adjacent planes",
+  "response": "one-sided beta-1 SmoothL1 toward matched joint-reference native pooled logit; weight 0.002",
+  "features": "normalized final decoder activations with identical native window, mirroring and edit scope; weight 0.08",
+  "all_arms_use_joint_edit_image_for_feedback": true,
+  "fixed_top5_threshold": 0.5754687786102295,
+  "wide_budget": 50,
+  "wide_thresholds": "all harmonized breakpoints; descriptive, validation only",
+  "expected_validation_metastases": 10,
+  "no_row_not_negative": true,
+  "structure_budget_arms": "error-constraint pilot; explicit margins relative to equally updated fidelity; train only"
+}

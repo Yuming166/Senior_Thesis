@@ -1,0 +1,8 @@
+{
+  "arm": "features",
+  "updates": 300,
+  "update_seconds": 324.0124271714594,
+  "feedback_calls": 38,
+  "weight_sha256": "1e064cf61c674879bf7a14c6c03b946d4578aae5a9d23bb9d92538d66675a4bf",
+  "paired_reference_in_training_only": true
+}

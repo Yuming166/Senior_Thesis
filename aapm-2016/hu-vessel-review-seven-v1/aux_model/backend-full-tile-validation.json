@@ -1,0 +1,17 @@
+{
+  "case": "L291",
+  "tile_start_isotropic_xyz": [
+    256,
+    192,
+    384
+  ],
+  "canonical_patch_size": 64,
+  "torch_device": "NVIDIA GeForce RTX 4090",
+  "chainer_device": "CPU",
+  "gpu_tf32": false,
+  "max_abs_softmax": 2.9802322387695312e-06,
+  "mean_abs_softmax": 1.255389925347572e-08,
+  "voxel_decision_mismatches": 0,
+  "total_voxels": 262144,
+  "positive_voxels": 9803
+}

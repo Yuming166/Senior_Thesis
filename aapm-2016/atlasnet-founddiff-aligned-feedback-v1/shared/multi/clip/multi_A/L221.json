@@ -1,0 +1,20 @@
+{
+  "case": "L221",
+  "arm": "multi_A",
+  "weights_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07",
+  "input_sha256": "f6c5bb0bdba0a1bef0c2f4d7a0153bf3bdabc980e8876ba8de7674c8c4427ed7",
+  "existing_default_mask_matched": false,
+  "correction_location_used": false,
+  "candidates": [
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0001",
+      "x": 306.5,
+      "y": 192.5,
+      "z_mm": -69.25,
+      "volume_mm3": 8.074951171875,
+      "score": -0.24131858348846436
+    }
+  ]
+}

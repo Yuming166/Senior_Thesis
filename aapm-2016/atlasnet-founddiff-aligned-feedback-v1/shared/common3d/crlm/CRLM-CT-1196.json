@@ -1,0 +1,66 @@
+{
+  "case": "CRLM-CT-1196",
+  "role": "train",
+  "valid": true,
+  "sha256": "956ac18498ba5c862934e68117d935b1b07e09e11e3fffd027092b5762de1306",
+  "ct_frames": 169,
+  "segmentation_sha256": "035172b1e1f8f6ee15af559e55a83963453193ad7315c451447af57c89de579d",
+  "native_spacing": [
+    0.851562,
+    0.851562,
+    1.25
+  ],
+  "native_geometry_residual_mm": 0.0,
+  "vessel_label_present": true,
+  "lesion_count": 4,
+  "lesions": [
+    {
+      "case": "CRLM-CT-1196",
+      "role": "train",
+      "lesion": "tumor_1",
+      "volume_mm3": 1846.4331497027852,
+      "equivalent_diameter_mm": 15.22106318419605,
+      "contrast_hu": -26.5,
+      "vessel_distance_mm": 12.5,
+      "slice_thickness_mm": 1.25,
+      "planes": 12,
+      "ring_voxels": 10592
+    },
+    {
+      "case": "CRLM-CT-1196",
+      "role": "train",
+      "lesion": "tumor_2",
+      "volume_mm3": 1239.113458833435,
+      "equivalent_diameter_mm": 13.326133222031885,
+      "contrast_hu": -22.0,
+      "vessel_distance_mm": 0.8515620231628418,
+      "slice_thickness_mm": 1.25,
+      "planes": 10,
+      "ring_voxels": 10676
+    },
+    {
+      "case": "CRLM-CT-1196",
+      "role": "train",
+      "lesion": "tumor_3",
+      "volume_mm3": 605.50679626974,
+      "equivalent_diameter_mm": 10.496394215929845,
+      "contrast_hu": -9.0,
+      "vessel_distance_mm": 9.295480728149414,
+      "slice_thickness_mm": 1.25,
+      "planes": 6,
+      "ring_voxels": 5548
+    },
+    {
+      "case": "CRLM-CT-1196",
+      "role": "train",
+      "lesion": "tumor_4",
+      "volume_mm3": 2218.98298992264,
+      "equivalent_diameter_mm": 16.182729827219248,
+      "contrast_hu": -32.0,
+      "vessel_distance_mm": 0.0,
+      "slice_thickness_mm": 1.25,
+      "planes": 11,
+      "ring_voxels": 11762
+    }
+  ]
+}

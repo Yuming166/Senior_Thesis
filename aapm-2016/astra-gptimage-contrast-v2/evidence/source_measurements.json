@@ -1,0 +1,81 @@
+{
+  "case": "L143",
+  "reader_candidate_id": "S09_103_136.2",
+  "source_only": true,
+  "inputs": {
+    "/mnt/data/ymgao/aapm-2016/astra-gptimage-paired-pilot-v1/inputs/low_dose_montage.png": "f96c3140b57dd6ec5f84380943d912e81763120f9717289f896f40598a3a6d6e",
+    "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L143.nii": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+    "/mnt/data/ymgao/aapm-2016/blind-astra-v1/locked/candidates.csv": "db6f618c928983ea0da89fa91821c93377ebca06ebb6393586d52ac12ef54113"
+  },
+  "orientation": "512-square native source panel, x=column and y=row, (0,0) at upper left",
+  "center_xy_px": [
+    181,
+    240
+  ],
+  "spacing_xy_mm": [
+    0.8203125,
+    0.8203125
+  ],
+  "core_radius_mm": 5,
+  "annulus_radii_mm": [
+    14,
+    19
+  ],
+  "core_pixels": 121,
+  "annulus_pixels": 768,
+  "region_definition": "Same fixed measurement support as the preceding paired pilot. The circular regions describe sampling supports; they are distinct from anatomical contours.",
+  "window_hu": [
+    -20,
+    160
+  ],
+  "gray_definition": "8-bit display level, range 0 to 255. Contrast is annular median minus core median per plane; no global normalization.",
+  "contrast_ratio_target": [
+    0.9,
+    1.1
+  ],
+  "per_region_median_tolerance_gray": 5,
+  "primary_continuous_endpoint": "Per-slice absolute difference from the raw low-dose contrast, in display-derived HU equivalents on the reconstructed native grid, summarized across the four planes. Tabulate the per-plane 8-bit grayscale differences separately.",
+  "tolerance_explanation": "Exploratory engineering targets fixed independently of any version-two generated outputs. Each plane retains 90%\u2013110% of its source gray difference. Each region targets its own median within +/-5 display levels (about 3.5 HU equivalent). Contrast in the raw HU images can differ slightly from the displayed target through quantization.",
+  "source_measurements": [
+    {
+      "dicom_instance": 128,
+      "nifti_z": 106,
+      "center_median_gray": 68.0,
+      "surround_median_gray": 132.0,
+      "surround_minus_center_gray": 64.0,
+      "source_center_median_hu": 28.0,
+      "source_surround_median_hu": 73.0,
+      "source_surround_minus_center_hu": 45.0
+    },
+    {
+      "dicom_instance": 129,
+      "nifti_z": 105,
+      "center_median_gray": 76.0,
+      "surround_median_gray": 132.0,
+      "surround_minus_center_gray": 56.0,
+      "source_center_median_hu": 34.0,
+      "source_surround_median_hu": 73.0,
+      "source_surround_minus_center_hu": 39.0
+    },
+    {
+      "dicom_instance": 130,
+      "nifti_z": 104,
+      "center_median_gray": 82.0,
+      "surround_median_gray": 133.0,
+      "surround_minus_center_gray": 51.0,
+      "source_center_median_hu": 38.0,
+      "source_surround_median_hu": 74.0,
+      "source_surround_minus_center_hu": 36.0
+    },
+    {
+      "dicom_instance": 131,
+      "nifti_z": 103,
+      "center_median_gray": 110.0,
+      "surround_median_gray": 142.0,
+      "surround_minus_center_gray": 32.0,
+      "source_center_median_hu": 58.0,
+      "source_surround_median_hu": 80.0,
+      "source_surround_minus_center_hu": 22.0
+    }
+  ]
+}

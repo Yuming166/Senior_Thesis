@@ -1,0 +1,7 @@
+{
+  "case": "L175",
+  "sha256": "0671985b6d4f11744c213023507bcddcf988d12f76b034608e55f710dc381915",
+  "ld_sha256": "fcb93689f2ef64d13e66d6c11bd9c112290edc8ce513b079644771f04b4d09be",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "input_only": "low-dose CT in native HU"
+}

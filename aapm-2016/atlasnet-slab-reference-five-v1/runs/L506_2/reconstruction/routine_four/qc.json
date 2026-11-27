@@ -1,0 +1,23 @@
+{
+  "arm_pass": true,
+  "case": "L506",
+  "target": "L506_2",
+  "reference_key_instance": 43,
+  "replaced_instances": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "replaced_z_indices": [
+    170,
+    169,
+    168,
+    167
+  ],
+  "unchanged_plane_count": 207,
+  "total_planes": 211,
+  "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+  "routine_sha256": "64c67f576d2ff755d34980688f9a42bc1776c78e9f4815fbc27eebd8be289c7f",
+  "output_sha256": "8151e80566297fd67df15b0d8c229328198e9b75b97f39b81b3545b450634435"
+}

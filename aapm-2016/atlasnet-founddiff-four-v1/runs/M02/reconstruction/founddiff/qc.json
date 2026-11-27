@@ -1,0 +1,69 @@
+{
+  "case": "L506",
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-four-v1/runs/M02/reconstruction/founddiff/ct/L506.nii",
+  "volume_sha256": "2a26d4c6b549cb718b7c2b17632a9254eb7ed5a377ca1ee007fa0473d4d22e52",
+  "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+  "source_manifest_sha256": "4f1c97cf900df0def8f6c312c0086f2250b73ebd29f106ce0d47ff916d454307",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "checkpoint_step": 300000,
+  "sampling_steps": 2,
+  "native_input_slices": [
+    170,
+    169,
+    168,
+    167
+  ],
+  "native_output_slices": [
+    170,
+    169,
+    168,
+    167
+  ],
+  "plane_count_changed": 4,
+  "dicom_instances": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "planes": [
+    {
+      "z_index": 170,
+      "dicom_instance": 41,
+      "seed": 5060051,
+      "retained_out_of_range_pixels": 38586,
+      "delta_mae_hu": 15.099212646484375
+    },
+    {
+      "z_index": 169,
+      "dicom_instance": 42,
+      "seed": 5060052,
+      "retained_out_of_range_pixels": 39049,
+      "delta_mae_hu": 14.772377014160156
+    },
+    {
+      "z_index": 168,
+      "dicom_instance": 43,
+      "seed": 5060053,
+      "retained_out_of_range_pixels": 39968,
+      "delta_mae_hu": 15.130362510681152
+    },
+    {
+      "z_index": 167,
+      "dicom_instance": 44,
+      "seed": 5060054,
+      "retained_out_of_range_pixels": 40195,
+      "delta_mae_hu": 14.290722846984863
+    }
+  ],
+  "normalization_hu": [
+    -1000.0,
+    2000.0
+  ],
+  "numeric_writeback": "float32 HU on original NIfTI grid",
+  "label_coordinates_used": false,
+  "standard_dose_used": false,
+  "torch_version": "2.8.0+cu128",
+  "physical_gpu": "NVIDIA GeForce RTX 4090"
+}

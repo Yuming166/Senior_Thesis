@@ -1,0 +1,4 @@
+arm,model,cases,reference,candidates,tp,fn,fp,fp_per_case,metastases_tp,metastases_total
+review,liver_lesions,10,31,46,13,18,33,3.3,10,20
+review,liver_vessels,10,31,19,11,20,8,0.8,10,20
+review,clip_universal,10,31,157,17,14,140,14.0,12,20

@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "full_volume_counts": {
+    "baseline/liver_lesions": 10,
+    "baseline/liver_vessels": 10,
+    "baseline/clip_universal": 10,
+    "guided/liver_lesions": 10,
+    "guided/liver_vessels": 10,
+    "guided/clip_universal": 10
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "case": "L193",
+  "arm": "response_300",
+  "input_hash": "db2e46381da41373d78dceed879f9d0ab11bc8a877a703047565a01c860b0bde",
+  "mask_hash": "dda0ccc9e17adb712100847030771ce238b6a0b0c1f4710d8b7967649fe74235",
+  "candidates": [
+    {
+      "case": "L193",
+      "alias": "L193",
+      "candidate": "L193-C0001",
+      "x": 146.9,
+      "y": 187.3,
+      "z_mm": -309.5,
+      "volume_mm3": 58.59375
+    },
+    {
+      "case": "L193",
+      "alias": "L193",
+      "candidate": "L193-C0002",
+      "x": 200.0,
+      "y": 170.5,
+      "z_mm": -309.5,
+      "volume_mm3": 7.32421875
+    },
+    {
+      "case": "L193",
+      "alias": "L193",
+      "candidate": "L193-C0003",
+      "x": 208.375,
+      "y": 138.4375,
+      "z_mm": -312.5,
+      "volume_mm3": 952.1484375
+    }
+  ],
+  "model_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07"
+}

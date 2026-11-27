@@ -1,0 +1,14 @@
+{
+  "features": {
+    "requested_seconds": 324.0124271714594,
+    "update_seconds": 324.02908933744766,
+    "updates": 24040,
+    "weight_sha256": "e9546af55df7aff948ebdd7859e0126b699ed9d507590b2bc2aaa24ea4995b9d"
+  },
+  "response": {
+    "requested_seconds": 328.22168632852845,
+    "update_seconds": 328.22798460396007,
+    "updates": 24350,
+    "weight_sha256": "d4f4abafc807ec6a5d48f151e2cfc7c70e4e298939e092971db1c6d65f05f10c"
+  }
+}

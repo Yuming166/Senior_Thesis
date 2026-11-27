@@ -1,0 +1,176 @@
+{
+  "raw": {
+    "candidates": [
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-1",
+        "x": 58.22222222222222,
+        "y": 300.6111111111111,
+        "z_mm": -308.1,
+        "volume_mm3": 36.62109375
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-2",
+        "x": 79.0,
+        "y": 271.0,
+        "z_mm": -402.1,
+        "volume_mm3": 1.220703125
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-3",
+        "x": 85.16666666666667,
+        "y": 240.27777777777777,
+        "z_mm": -420.1,
+        "volume_mm3": 53.7109375
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-4",
+        "x": 88.5,
+        "y": 319.0,
+        "z_mm": -282.1,
+        "volume_mm3": 2.44140625
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-5",
+        "x": 96.5,
+        "y": 271.0,
+        "z_mm": -404.1,
+        "volume_mm3": 2.44140625
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-6",
+        "x": 101.16666666666667,
+        "y": 364.1666666666667,
+        "z_mm": -308.1,
+        "volume_mm3": 24.4140625
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-7",
+        "x": 138.5,
+        "y": 347.5,
+        "z_mm": -286.1,
+        "volume_mm3": 4.8828125
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-8",
+        "x": 180.5,
+        "y": 173.5,
+        "z_mm": -322.1,
+        "volume_mm3": 4.8828125
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-9",
+        "x": 298.5,
+        "y": 165.5,
+        "z_mm": -298.1,
+        "volume_mm3": 9.765625
+      }
+    ],
+    "input_sha256": "5a5115ce6b242fe19773c09653ffad06a35ee759693079a85baaad4c0d17c2e4",
+    "mask_sha256": "11cf2e17b0ad959e51327bbda9037dd203746ccd6eb8dd3a277aa11c6b9d61c5"
+  },
+  "founddiff": {
+    "candidates": [
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-1",
+        "x": 97.5,
+        "y": 310.5,
+        "z_mm": -392.1,
+        "volume_mm3": 9.765625
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-2",
+        "x": 148.95833333333334,
+        "y": 366.875,
+        "z_mm": -296.1,
+        "volume_mm3": 29.296875
+      }
+    ],
+    "input_sha256": "8164b86e4fab04a0c6a3fefa687316c68eb3d2d48ac979c1eea5cc9593ae5030",
+    "mask_sha256": "457b28bf662c1de4049edc3c6e11f67cb7d0b2b443eb5bf94ef8055c7f2659a7"
+  },
+  "legacy": {
+    "candidates": [
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-1",
+        "x": 149.45,
+        "y": 366.55,
+        "z_mm": -296.1,
+        "volume_mm3": 24.4140625
+      }
+    ],
+    "input_sha256": "790ed94fecec199759319fb8dd528d83e8312b4971ef255deb73269fded1877a",
+    "mask_sha256": "93c2aee466cecc99fbfc1d80ecdc72dbfce966fbc9eb281abe93b2b57db2453c"
+  },
+  "fidelity": {
+    "candidates": [
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-1",
+        "x": 97.5,
+        "y": 310.5,
+        "z_mm": -392.1,
+        "volume_mm3": 9.765625
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-2",
+        "x": 152.375,
+        "y": 365.875,
+        "z_mm": -296.1,
+        "volume_mm3": 9.765625
+      }
+    ],
+    "input_sha256": "0f3c3a814a57b48764f8ccf57cf6e6ece921d376cc5e96b7a9a135b1410b4591",
+    "mask_sha256": "648840221baf2cec5b2cb200d74d04a8b1f8c672e755ea00ad971838566c3834"
+  },
+  "detection_sft": {
+    "candidates": [
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-1",
+        "x": 96.5,
+        "y": 311.5,
+        "z_mm": -392.1,
+        "volume_mm3": 4.8828125
+      },
+      {
+        "case": "L554",
+        "alias": "L554",
+        "candidate": "L554-2",
+        "x": 150.6875,
+        "y": 366.0625,
+        "z_mm": -296.1,
+        "volume_mm3": 19.53125
+      }
+    ],
+    "input_sha256": "3e02de9161dc121b577bf6011c0dce723d03e8d0974ac9d27ee6b7c754e4caaa",
+    "mask_sha256": "e1384a5df8ccae0c585120fa8eb3dd888a3562909ac0519ef32a7a8f8cffae67"
+  }
+}

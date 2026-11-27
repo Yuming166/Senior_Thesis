@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-21T14:02:07.178874+00:00",
+  "hybrid_receipts_sha256": {
+    "L192_3": "22d4ade7fc794a2e9e161846c25d6abd439ec727f7c30ce236c93daf093bb113",
+    "L291_3": "62dce5d6c5024864da0a1c9d84628ae448bd0a3549d04ef592570d423f291a3b",
+    "L291_4": "05fea1985151071bec0b94b9e7342c43c57b8c0b24bdae9791dd30ce23d69208",
+    "L291_5": "c0f96c3904bd21e659202b7df6cae7719ed747a7baf24c8175af06abf55a459a",
+    "L506_2": "43ce735bac3c97b367b35382894ea0c1ab6124ab8cb00a73bbd80edb7b04a4ae"
+  },
+  "threshold": 0.5754687786102295,
+  "extractor_received_reference_positions": false
+}

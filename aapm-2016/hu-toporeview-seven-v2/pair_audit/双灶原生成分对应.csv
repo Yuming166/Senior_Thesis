@@ -1,0 +1,7 @@
+﻿arm,old_reference,old_component,old_volume_mm3,component,overlap_voxels,volume_mm3,scored_as,maximum_axial_z_mm,xy_error_mm,z_error_mm
+old,L291_1,7,24.24,7,22,24.24,L291_1,-302.0,1.3863,6.0
+old,L291_3,8,80.42,8,73,80.42,L291_3,-308.0,1.2587,0.0
+previous,L291_1,7,24.24,7,20,161.95,L291_3,-306.0,2.3104,10.0
+previous,L291_3,8,80.42,7,73,161.95,L291_3,-306.0,0.9744,2.0
+review,L291_1,7,24.24,7,20,161.95,L291_3,-306.0,2.3104,10.0
+review,L291_3,8,80.42,7,73,161.95,L291_3,-306.0,0.9744,2.0

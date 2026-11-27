@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-11-21T10:04:54.774169+00:00",
+  "arms": [
+    "ref1",
+    "ref2",
+    "quant1",
+    "quant2"
+  ],
+  "target_source": "Astra low-dose archived S09_103_136.2 in L143; same unmarked mosaic and DICOM 128–131 as v1",
+  "reference_geometry_source_sha256": "5de65aa66dbbdd1b120d37c367188c186a409081099b882c3e67cc6fee2843c4",
+  "old_reconstruction_code_sha256": "da0db4abd9f67aa73b3245e213da7903a6081d9fa6dffc310d97982088c370cb",
+  "old_reconstruction_QC_sha256": "72d063d0d5469e2e4ba78fd7262bce40829f5a40da2373a79a5d97d2e858a5e0",
+  "registration_and_hu": "Apply v1 input montage rendering, same raster processing, predeclared geometric QC and window-limited HU residual reconstruction identically to each image; no modification to force local contrast.",
+  "roi": "(181,240) in each native axial slice; disk <=5 mm, annulus 14–19 mm inclusive; median(annulus) minus median(disk) separately on each of four slices.",
+  "primary_per_render": "Mean absolute deviation over four slices of reconstructed HU-equivalent contrast from corresponding native low-dose HU contrast; lower is better. Also report signed mean difference to show darkening/filling.",
+  "secondary": "Mean absolute deviation in output display grey levels from original display contrast, measured on registered gray tile before HU reinsertion; normal-dose only contextual after all generations. Report four native-equivalent and four display contrasts, percent retention versus respective raw references, counts meeting 90–110% inclusive, and output median across four slices.",
+  "stochastic_unit": "One generated mosaic. Compare two renders of each prompt by equally weighting their per-render summaries. No patient-level significance claims.",
+  "noise_secondary": "Within same annulus, median absolute deviation times 1.4826 of (image minus Gaussian sigma 1 px filtered image), across ring voxels by slice. Original and generated HU-equivalent and display values separately. For orientation only; this mixes tissue texture with noise.",
+  "eligibility": "Primary comparison requires all four geometrically accepted; retain and label any failures, no retry or selective replacement."
+}

@@ -1,0 +1,34 @@
+{
+  "L077": {
+    "lesions": [
+      "L077_1",
+      "L077_2",
+      "L077_3",
+      "L077_4",
+      "L077_5",
+      "L077_6",
+      "L077_7"
+    ],
+    "median_xy_offset_mm": [
+      -3.8080879502721654,
+      -29.73443001653262
+    ],
+    "max_leave_one_out_residual_mm": 0.16070256232096747,
+    "scope": "training coordinates only; no detector outputs were read"
+  },
+  "L203": {
+    "lesions": [
+      "L203_1",
+      "L203_2",
+      "L203_3",
+      "L203_4",
+      "L203_5"
+    ],
+    "median_xy_offset_mm": [
+      1.053429895211807,
+      45.176308954069945
+    ],
+    "max_leave_one_out_residual_mm": 0.23049930158458806,
+    "scope": "training coordinates only; no detector outputs were read"
+  }
+}

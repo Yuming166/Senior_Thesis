@@ -1,0 +1,78 @@
+{
+  "independent_method": "Exhaustive enumeration of feasible integer assignments at fixed K=5, including no assignment; maximize cardinality, then minimize exact normalized cost.",
+  "all_cases_passed": true,
+  "per_case": {
+    "L067": {
+      "feasible_assignments_including_empty": 2,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.2779496211376934,
+      "exported_assignment_is_optimal": true
+    },
+    "L096": {
+      "feasible_assignments_including_empty": 3,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.3761719827193385,
+      "exported_assignment_is_optimal": true
+    },
+    "L109": {
+      "feasible_assignments_including_empty": 1,
+      "max_matches": 0,
+      "optimal_normalized_cost": 0.0,
+      "exported_assignment_is_optimal": true
+    },
+    "L143": {
+      "feasible_assignments_including_empty": 3,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.31917897969483694,
+      "exported_assignment_is_optimal": true
+    },
+    "L192": {
+      "feasible_assignments_including_empty": 2,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.5592500442296605,
+      "exported_assignment_is_optimal": true
+    },
+    "L286": {
+      "feasible_assignments_including_empty": 2,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.4153406357099056,
+      "exported_assignment_is_optimal": true
+    },
+    "L291": {
+      "feasible_assignments_including_empty": 3,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.7655255901187473,
+      "exported_assignment_is_optimal": true
+    },
+    "L310": {
+      "feasible_assignments_including_empty": 2,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.10946907398058048,
+      "exported_assignment_is_optimal": true
+    },
+    "L333": {
+      "feasible_assignments_including_empty": 1,
+      "max_matches": 0,
+      "optimal_normalized_cost": 0.0,
+      "exported_assignment_is_optimal": true
+    },
+    "L506": {
+      "feasible_assignments_including_empty": 3,
+      "max_matches": 1,
+      "optimal_normalized_cost": 0.3597568830164202,
+      "exported_assignment_is_optimal": true
+    }
+  },
+  "checked_file_sha256": {
+    "score_atlas.py": "3b2af0758a93d10265ad60d6395cc6fa0203ee2dd470ef82e4ce9b63cacbbc6c",
+    "verify_primary.py": "c7a3541cdc52f4fd38cee32d436039ff958ee74aed8fca9953fe326131c1b882",
+    "summary.json": "b7740208d4d97b817bede0771e1eed919910570787f98c52249b65acf17a0d82",
+    "scored_candidates.csv": "1befe31798102a93159f1ab7b99e016b3507cb67e04e49533ef229e3acaa589a",
+    "per_case.csv": "3d0d6574852aea1afa768df80396de67542cd46f64308b95d1b0d3cec5d7e33c",
+    "per_lesion.csv": "c3ba8969647897eb58313b257208f4b00d1fba441e05bc0fbb1a16991975890c",
+    "diagnosis.csv": "05908a1d734a48197fc38e73e0e8f149107f8e4e652b642fbf2493d44f2f451c",
+    "primary_misses.csv": "98698e3ba24cca102964e1001ceedb0fb72077ec0e2164825c8f938a15bd498e",
+    "L291_pair_top5_distances.csv": "48b239623edf3a6c3f3d47dfdf666d5f2afea23ff1a01ff78eb5d3f5ff3eda0f",
+    "cysts.csv": "330e3a4e59587f21850cf0c568b44ad138723d909690e2ab692b98ab6065ea0d"
+  }
+}

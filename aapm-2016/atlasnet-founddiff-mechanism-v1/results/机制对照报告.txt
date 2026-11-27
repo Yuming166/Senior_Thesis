@@ -1,0 +1,22 @@
+FoundDiff 四层机制对照
+
+A 组从原始低剂量与 FoundDiff 做全层固定比例融合，仅改原四层。B 组使用标注给定的 20 或 32 mm 圆柱 ROI，向外 4 mm 余弦过渡。ROI 内外交换仅用于机制分析。
+原始低剂量、FoundDiff 以及同范围常规剂量替换为既有端点。所有版本沿用冻结 AtlasNet 整卷候选与 0.57547 阈值。未匹配报警指没有与现有标注匹配的候选。
+
+A 组｜找回目标｜丢失低剂量原有检出｜未匹配报警合计｜新增位置
+raw｜0/4｜0｜1｜0
+mix25｜0/4｜0｜1｜0
+mix50｜0/4｜0｜2｜2
+mix75｜0/4｜0｜2｜2
+founddiff｜0/4｜0｜1｜1
+routine_slab｜4/4｜0｜1｜1
+
+B 组｜病灶｜ROI 内版本｜半径 mm｜命中｜目标附近最高分｜整卷未匹配报警
+B｜L291_3｜r20_founddiff_inside｜20｜0｜0.013377｜0
+B｜L291_3｜r20_routine_inside｜20｜1｜0.993512｜0
+B｜L291_3｜r32_founddiff_inside｜32｜0｜0.015073｜0
+B｜L291_3｜r32_routine_inside｜32｜1｜0.992851｜0
+B｜L506_2｜r20_founddiff_inside｜20｜0｜0.008951｜1
+B｜L506_2｜r20_routine_inside｜20｜1｜0.733929｜1
+B｜L506_2｜r32_founddiff_inside｜32｜0｜0.009126｜1
+B｜L506_2｜r32_routine_inside｜32｜1｜0.740737｜0

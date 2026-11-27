@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "liver_vessels",
+  "case": "L333",
+  "execution": "reuse",
+  "input_nifti_sha256": "461af845610de36522688c3d9c69870be394937e4631d91553b3f22f358fab1d",
+  "mask_sha256": "b6d15f079625e6e3fcbd77c1c503e3f683ee1333223fe34f931c558417f450bc",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-toporeview-seven-v2/cad/runs/review/liver_vessels/L333.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_vessels/L333.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T13:30:30+0800"
+}

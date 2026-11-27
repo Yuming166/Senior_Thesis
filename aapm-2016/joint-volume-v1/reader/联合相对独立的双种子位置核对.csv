@@ -1,0 +1,9 @@
+﻿读者,终点,变化,首轮,复验,重现,重现位置
+volume,localized,纠正,1,1,1,L192-new07
+volume,localized,丢失,1,1,1,L310-new15
+volume,correct_and_reported,纠正,2,1,0,
+volume,correct_and_reported,丢失,2,2,1,L291-new21
+center,localized,纠正,3,1,1,L067-new02
+center,localized,丢失,4,4,3,L286-new01|L286-new17|L506-new10
+center,correct_and_reported,纠正,0,1,0,
+center,correct_and_reported,丢失,3,3,2,L109-new09|L286-new01

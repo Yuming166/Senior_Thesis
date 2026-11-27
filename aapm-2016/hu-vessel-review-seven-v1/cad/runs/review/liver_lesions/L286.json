@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "liver_lesions",
+  "case": "L286",
+  "execution": "reuse",
+  "input_nifti_sha256": "64657b53a578b85cd5741d924bd486376fc299a6abb7357f7579d8a7d2d10f7a",
+  "mask_sha256": "74377bdadfa0db16224492c2b92718fdc18ca011187b59b1db817447c57d8390",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-toporeview-seven-v2/cad/runs/review/liver_lesions/L286.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_lesions/L286.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T13:30:30+0800"
+}

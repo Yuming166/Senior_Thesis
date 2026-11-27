@@ -1,0 +1,26 @@
+﻿case,arm,lesion,diagnosis,hit,best_eligible_rank,finest_local_max
+L067,founddiff,L067_1,Hemangioma,1,1,1.0
+L067,founddiff,L067_2,Hemangioma,0,3,0.44113123416900635
+L067,founddiff,L067_3,Post op/Post RFA defect,0,,0.0002611903182696551
+L067,founddiff,L067_4,Benign cyst,0,,3.071818719035946e-05
+L067,founddiff,L067_5,Benign cyst,0,5,0.16735471785068512
+L067,reference,L067_1,Hemangioma,1,1,1.0
+L067,reference,L067_2,Hemangioma,0,4,0.43650195002555847
+L067,reference,L067_3,Post op/Post RFA defect,0,,0.0002611903182696551
+L067,reference,L067_4,Benign cyst,1,2,0.983020007610321
+L067,reference,L067_5,Benign cyst,0,,0.16735471785068512
+L067,fidelity,L067_1,Hemangioma,1,1,1.0
+L067,fidelity,L067_2,Hemangioma,0,3,0.44061970710754395
+L067,fidelity,L067_3,Post op/Post RFA defect,0,,0.0002611903182696551
+L067,fidelity,L067_4,Benign cyst,0,,4.757645365316421e-05
+L067,fidelity,L067_5,Benign cyst,0,5,0.16735471785068512
+L067,aligned,L067_1,Hemangioma,1,1,1.0
+L067,aligned,L067_2,Hemangioma,0,4,0.4266798496246338
+L067,aligned,L067_3,Post op/Post RFA defect,0,,0.0002611903182696551
+L067,aligned,L067_4,Benign cyst,1,2,0.9997565150260925
+L067,aligned,L067_5,Benign cyst,0,,0.16735471785068512
+L067,limited,L067_1,Hemangioma,1,1,1.0
+L067,limited,L067_2,Hemangioma,0,3,0.44019854068756104
+L067,limited,L067_3,Post op/Post RFA defect,0,,0.0002611903182696551
+L067,limited,L067_4,Benign cyst,0,,0.00037555923336185515
+L067,limited,L067_5,Benign cyst,0,5,0.16735471785068512

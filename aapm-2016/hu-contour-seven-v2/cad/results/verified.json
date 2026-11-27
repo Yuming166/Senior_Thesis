@@ -1,0 +1,7 @@
+{
+  "completed_local": "2026-11-21T12:37:52+0800",
+  "new_network_inferences": 30,
+  "previous_or_identical_input_reuses": 60,
+  "evaluated_case_model_arms": 90,
+  "candidate_lock_sha256": "87956ccf17e66a88bd1cd122fa37c17ca61cb4140e38a84f5ba596b30c98b819"
+}

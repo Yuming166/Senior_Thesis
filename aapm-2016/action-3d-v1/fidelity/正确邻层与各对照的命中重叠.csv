@@ -1,0 +1,11 @@
+﻿seed,control,only_matched,only_control,matched_gain_over_standard,also_gained_by_control,matched_loss_over_standard,control_rescues_this_loss
+首轮,standard,6,7,6,0,7,7
+首轮,old,17,8,6,6,7,0
+首轮,center,1,2,6,5,7,0
+首轮,wrong,3,7,6,4,7,4
+首轮,twin,1,0,6,5,7,0
+复验,standard,6,10,6,0,10,10
+复验,old,19,10,6,6,10,1
+复验,center,2,3,6,6,10,2
+复验,wrong,2,8,6,6,10,5
+复验,twin,0,0,6,6,10,0

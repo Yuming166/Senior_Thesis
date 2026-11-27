@@ -1,0 +1,59 @@
+{
+  "case": "L143",
+  "shape": [
+    512,
+    512,
+    234
+  ],
+  "affine": [
+    [
+      -0.8203125,
+      0.0,
+      0.0,
+      206.58984375
+    ],
+    [
+      0.0,
+      -0.8203125,
+      0.0,
+      375.08984375
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -488.8999938964844
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "spacing_mm": [
+    0.8203125,
+    0.8203125,
+    2.0
+  ],
+  "network_tiles": 44,
+  "vessel_voxels": 8994,
+  "liver_voxels": 1662321,
+  "vessel_ml": 12.104351806640626,
+  "liver_ml": 2237.1934844970706,
+  "vessel_fraction": 0.005410507356882335,
+  "prob_range": [
+    0.0,
+    1.0
+  ],
+  "soft_sum_ml": 13.275569849579856,
+  "exact_native_grid": true,
+  "outside_liver_positive": 0,
+  "sha256": {
+    "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L143.nii": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+    "/mnt/data/ymgao/aapm-2016/feedback-study-v2/whole/organ/L143.nii.gz": "897693ff76defe2ce6e3c74ae1d739bbd982865cd767c7bc0710e1b79cddcfa2",
+    "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/aux_model/weights/model-hepatic_vessel.npz": "aa9abaa1a7c6904f0959361a19a568301324478d685b218a7b2a3b3b7d0b35b3",
+    "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/aux_model/L143-prob.nii.gz": "013e3f8859030c42b8bac241074cd50c8c2f531d8f1aebb1bfb5a17656744ff6",
+    "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/aux_model/L143-vessel.nii.gz": "2f76d3b377e318f117b0505c04eb94ac5135c7cb3aea54abce2cbafd1577a7f5"
+  }
+}

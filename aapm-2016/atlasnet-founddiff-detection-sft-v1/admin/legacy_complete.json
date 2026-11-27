@@ -1,0 +1,13 @@
+{
+  "sha256": "ef034339db29aff97693755af439a335316ebf1cd0c1da08096db88d711b539a",
+  "steps": 500,
+  "training": [
+    "L067",
+    "L109",
+    "L143",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "previous_training_recipe_sha256": "9c040f87cdbe464efef16259ceb2b79b47b62367d7c189e1da0ff348ea18e57f"
+}

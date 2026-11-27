@@ -1,0 +1,95 @@
+{
+  "folds": [
+    {
+      "held_out": "L067",
+      "train_points": 45,
+      "train_ref_centers": 26,
+      "train_eligible": 10,
+      "test_points": 5,
+      "max_score_delta": 0.0,
+      "fit_objective_gradient_per_sample": 7.830011607243867e-08
+    },
+    {
+      "held_out": "L096",
+      "train_points": 45,
+      "train_ref_centers": 26,
+      "train_eligible": 9,
+      "test_points": 5,
+      "max_score_delta": 2.7755575615628914e-17,
+      "fit_objective_gradient_per_sample": 3.179453825326951e-08
+    },
+    {
+      "held_out": "L109",
+      "train_points": 45,
+      "train_ref_centers": 31,
+      "train_eligible": 11,
+      "test_points": 5,
+      "max_score_delta": 1.1102230246251565e-16,
+      "fit_objective_gradient_per_sample": 1.914661637314171e-08
+    },
+    {
+      "held_out": "L143",
+      "train_points": 45,
+      "train_ref_centers": 27,
+      "train_eligible": 9,
+      "test_points": 5,
+      "max_score_delta": 0.0,
+      "fit_objective_gradient_per_sample": 1.8589666322491965e-08
+    },
+    {
+      "held_out": "L192",
+      "train_points": 45,
+      "train_ref_centers": 26,
+      "train_eligible": 10,
+      "test_points": 5,
+      "max_score_delta": 1.1102230246251565e-16,
+      "fit_objective_gradient_per_sample": 2.1413202350748693e-08
+    },
+    {
+      "held_out": "L286",
+      "train_points": 45,
+      "train_ref_centers": 30,
+      "train_eligible": 10,
+      "test_points": 5,
+      "max_score_delta": 2.220446049250313e-16,
+      "fit_objective_gradient_per_sample": 2.6076933294649772e-08
+    },
+    {
+      "held_out": "L291",
+      "train_points": 45,
+      "train_ref_centers": 23,
+      "train_eligible": 10,
+      "test_points": 5,
+      "max_score_delta": 0.0,
+      "fit_objective_gradient_per_sample": 7.590253215916297e-08
+    },
+    {
+      "held_out": "L310",
+      "train_points": 45,
+      "train_ref_centers": 30,
+      "train_eligible": 10,
+      "test_points": 5,
+      "max_score_delta": 2.7755575615628914e-17,
+      "fit_objective_gradient_per_sample": 7.1415641004583345e-09
+    },
+    {
+      "held_out": "L333",
+      "train_points": 45,
+      "train_ref_centers": 31,
+      "train_eligible": 11,
+      "test_points": 5,
+      "max_score_delta": 5.551115123125783e-17,
+      "fit_objective_gradient_per_sample": 1.5220454857758822e-08
+    },
+    {
+      "held_out": "L506",
+      "train_points": 45,
+      "train_ref_centers": 29,
+      "train_eligible": 9,
+      "test_points": 5,
+      "max_score_delta": 5.551115123125783e-17,
+      "fit_objective_gradient_per_sample": 8.053297746761539e-09
+    }
+  ],
+  "head_manifest": "cf2b6aa71fc4e1e3f04f769f33611514bee0ed3a79a350370c7522f8a63d73f6"
+}

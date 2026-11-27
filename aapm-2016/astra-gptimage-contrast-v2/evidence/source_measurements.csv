@@ -1,0 +1,5 @@
+﻿dicom_instance,nifti_z,center_median_gray,surround_median_gray,surround_minus_center_gray,source_center_median_hu,source_surround_median_hu,source_surround_minus_center_hu
+128,106,68.0,132.0,64.0,28.0,73.0,45.0
+129,105,76.0,132.0,56.0,34.0,73.0,39.0
+130,104,82.0,133.0,51.0,38.0,74.0,36.0
+131,103,110.0,142.0,32.0,58.0,80.0,22.0

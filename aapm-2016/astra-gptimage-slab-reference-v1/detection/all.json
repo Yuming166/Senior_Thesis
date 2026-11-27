@@ -1,0 +1,46 @@
+{
+  "case": "L143",
+  "threshold": 0.5754687786102295,
+  "calibration": "Previous AtlasNet unenhanced LDCT, calibrated on the other nine patients; identical cutoff for all four arms.",
+  "edited_instances": [
+    128,
+    129,
+    130,
+    131
+  ],
+  "target": "L143_3",
+  "matching": "Five blind full-volume candidates, one-to-one variable cylinder reference matching.",
+  "detector_checkpoint_sha256": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+  "arms": [
+    {
+      "arm": "raw",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": null
+    },
+    {
+      "arm": "routine_four",
+      "calls": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "target_hit": 1,
+      "hit_ids": "L143_1|L143_3",
+      "target_score": 0.8569320440292358
+    },
+    {
+      "arm": "routine",
+      "calls": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "target_hit": 1,
+      "hit_ids": "L143_1|L143_2|L143_3",
+      "target_score": 0.9999552965164185
+    }
+  ]
+}

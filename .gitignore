@@ -1,0 +1,42 @@
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pem
+*.key
+
+# Raw scans, arrays, model weights, and downloaded archives
+*.dcm
+*.DCM
+*.IMA
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.whl
+archives/
+models/
+weights/
+upstream/
+python-deps/
+universal_deps/
+universal_source/
+
+# Runtime artifacts
+*.log
+*.stderr
+*.lock
+*.jsonl
+.DS_Store

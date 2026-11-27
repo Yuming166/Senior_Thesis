@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "full_volume_counts": {
+    "target_strong/liver_lesions": 10,
+    "target_strong/liver_vessels": 10,
+    "target_strong/clip_universal": 10,
+    "target_weak/liver_lesions": 10,
+    "target_weak/liver_vessels": 10,
+    "target_weak/clip_universal": 10,
+    "sham_strong/liver_lesions": 10,
+    "sham_strong/liver_vessels": 10,
+    "sham_strong/clip_universal": 10,
+    "sham_weak/liver_lesions": 10,
+    "sham_weak/liver_vessels": 10,
+    "sham_weak/clip_universal": 10
+  }
+}

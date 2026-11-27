@@ -1,0 +1,13 @@
+{
+  "arm": "adaptive",
+  "model": "liver_vessels",
+  "case": "L143",
+  "execution": "reuse",
+  "input_nifti_sha256": "e654afdc0ce4cdf07d7fec5f7ecc275cb41db1cf4ca13ddc8bbec5d92410f927",
+  "mask_sha256": "75a0a8e452e1e191c8615322546fd16f080941ae0345920edc25762e49d6a28d",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/cad/runs/old/liver_vessels/L143.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/cad/runs/old/liver_vessels/L143.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T12:35:56+0800"
+}

@@ -1,0 +1,15 @@
+﻿case,lesion,split,role,original_founddiff_hit,full_routine_hit,local_reference_tested,local_reference_recovered,support_xyz
+L229,L229_1,train,qualified_local_recovery_positive,0,1,1,1,"[[132, 184], [291, 343], [114, 117]]"
+L229,L229_2,train,already_visible_protection,1,1,0,0,
+L229,L229_3,train,qualified_local_recovery_positive,0,1,1,1,"[[211, 263], [148, 200], [101, 104]]"
+L229,L229_4,train,detector_misses_on_routine,0,0,0,0,
+L175,L175_1,train,already_visible_protection,1,1,0,0,
+L175,L175_2,train,detector_misses_on_routine,0,0,0,0,
+L175,L175_3,train,already_visible_protection,1,1,0,0,
+L175,L175_4,train,scope_reference_not_recovered,0,1,1,0,
+L175,L175_5,train,already_visible_protection,1,1,0,0,
+L071,L071_1,train,already_visible_protection,1,1,0,0,
+L071,L071_2,train,already_visible_protection,1,0,0,0,
+L071,L071_3,train,detector_misses_on_routine,0,0,0,0,
+L071,L071_4,train,detector_misses_on_routine,0,0,0,0,
+L071,L071_6,train,detector_misses_on_routine,0,0,0,0,

@@ -1,0 +1,16 @@
+{
+  "experiment": "paired raster-edits pilot, L143",
+  "input": "Identical 2x2 1024-square unmarked native axial mosaic; fixed existing Astra candidate center (x,y)=(181,240). No ground-truth, routine-dose or detector information in registration.",
+  "geometry": "Crop each quadrant from the edit, resize to 512 with Lanczos once, four panels fixed in order. Accept absolute canvas aspect-ratio mismatch <=1%, each output tile >=384x384. Fit a single integer translation per tile, anchored on contrast-weighted body structures outside 48 px from the existing Astra candidate, signed intensity-gradient NCC at sigma=1.5, search [-10,10] pixels on both axes; use only this one translation for the entire tile.",
+  "qc": {
+    "max_xy_shift_l2_px": 4.0,
+    "min_anchor_gradient_cosine": 0.55,
+    "min_body_lowpass_ncc": 0.90,
+    "max_abs_median_bias_HU_unclipped_soft_tissue": 15,
+    "max_RGB_chroma_p95_in_body_levels": 10,
+    "local_geometry": "After whole-tile correction, check candidate-adjacent annulus (24-60px) and distributed 96x96 body patches. Same gradient cosine, +/-5px search. If >=100 informative anchor points in candidate annulus, require local residual shift <=3px and cosine >=0.40. In populated distributed patches require >=4 patches and 90th percentile residual shift <=3px.",
+    "data_scope": "All four tiles must pass for an arm to pass; both arms needed for primary paired detection. Adjacent-slice identity comparisons between own and other input planes are descriptive, because through-plane interpolation and neighboring anatomy can confound a ranking."
+  },
+  "hu": "Window [-20,160] HU. On raw HU within window, add (corrected grayscale - original displayed grayscale)*180/255 to the original float32 HU, weighted by distance to the window edge (linear taper over 5 HU). Preserve other HU values exactly. Unedited planes copied unchanged. No fitted intensity slope or per-arm visual tuning. Edited intensities are display-derived HU equivalents, not a scanner measurement.",
+  "output": "Each arm emits qc.json and, if the transform can be computed, a complete native-space NIfTI tagged pass or fail by paired metadata. Registration, quality endpoints and labels locked before any edit was opened. No retuning, reordering, or best-of edits."
+}

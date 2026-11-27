@@ -1,0 +1,199 @@
+{
+  "cases": [
+    {
+      "case": "L067",
+      "low_and_full_reservation_caps_gib": [
+        5.5,
+        5.5
+      ],
+      "manifest": "L067/complete.json",
+      "manifest_sha256": "940174dde1aa55d7b2a2b48d385f9a79ab5db508aca7beec6982c3dcbd488197",
+      "native_shape_xyz": [
+        512,
+        512,
+        224
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "f655653bc37cfca3102f667c90456ec562e4a295586421fed034ab94a048ed49",
+        "segmentation.nii.gz": "a706ff00fd0fa1023e850d128ed6c8ef16583c5f22d848b522488dc96d893162"
+      },
+      "source_sha256": "c77dec8412f88e843bff6dd8d4a9e0af5594e9db95ebd7ded21ee320609a73a9"
+    },
+    {
+      "case": "L096",
+      "low_and_full_reservation_caps_gib": [
+        4.5,
+        5.5
+      ],
+      "manifest": "L096/complete.json",
+      "manifest_sha256": "3ab437c02a57da0a4f003121e929debd492f1336303e5dd37997542779b4c0f7",
+      "native_shape_xyz": [
+        512,
+        512,
+        330
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "93f1b1869e428106e59e27a0100838a6306784ec2e58423b1766a07598c69c8a",
+        "segmentation.nii.gz": "56a19153b0fae7abbd207246f9b5b77d3ede841efef407e487ba319f985a2866"
+      },
+      "source_sha256": "b2dcf1bc9b3137f5bfa1d444655ef1d19def9a92604c347efd837c434ddb5ad4"
+    },
+    {
+      "case": "L109",
+      "low_and_full_reservation_caps_gib": [
+        5.5,
+        5.5
+      ],
+      "manifest": "L109/complete.json",
+      "manifest_sha256": "3de0aca098a5804c3ef06bc79cbf5dbaf688226889aea02a91ecbab56845717e",
+      "native_shape_xyz": [
+        512,
+        512,
+        128
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "e9a657ab1edf70a12d0562fb8a848fe5b89d2dca7a4f6dd3618e21ba00bf22cc",
+        "segmentation.nii.gz": "c05bfac10cad2eb37a5746851ad489a8c1ec11c3c3ff8a0d931a60399039a8b3"
+      },
+      "source_sha256": "12542a64ddc81fd0af460d0a5b339df4b6db0c1224445d684563aea274a0ca75"
+    },
+    {
+      "case": "L143",
+      "low_and_full_reservation_caps_gib": [
+        5.5,
+        5.5
+      ],
+      "manifest": "L143/complete.json",
+      "manifest_sha256": "41f5013ac267f24f24ef70a765afd933c431b220fe03a81ae2f976cea03cd24a",
+      "native_shape_xyz": [
+        512,
+        512,
+        234
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "05305318a93c0c07df42585af7d627cd88791450de8f91cf10649ca6eaf25b9c",
+        "segmentation.nii.gz": "28aedd49c3fc377fb316ce1983d42b9790c9e0f846ed02027ac4837e58fcdac7"
+      },
+      "source_sha256": "ca90ca2b727b2ea691c519eb06af2137a374e74c79dbd101084c271e71f97cad"
+    },
+    {
+      "case": "L192",
+      "low_and_full_reservation_caps_gib": [
+        4.5,
+        5.5
+      ],
+      "manifest": "L192/complete.json",
+      "manifest_sha256": "c387629f9262cf7e2685eeacbd331cb582062af322a2e4c6191e12e2a425e336",
+      "native_shape_xyz": [
+        512,
+        512,
+        240
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "f362e4e4c4f7ef286a9fa3e5387329d2d4a424281abed7e53518195fd528f05b",
+        "segmentation.nii.gz": "f85bd2a26f4a2eb6bfc61dfc8c8da8bc4a053b9ffa432fa343b4638d4e92a9ee"
+      },
+      "source_sha256": "f0ea36a5b6be16aaf2dec2a987bdf863dff58d935e1fcae0bf9e8c66b3e1eba1"
+    },
+    {
+      "case": "L286",
+      "low_and_full_reservation_caps_gib": [
+        4.5,
+        5.5
+      ],
+      "manifest": "L286/complete.json",
+      "manifest_sha256": "b9bff82ae091695131c1dd6d15e7cd32aec3e77922470995758ae97575412ac1",
+      "native_shape_xyz": [
+        512,
+        512,
+        210
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "e115d81ab617e5d606b15af14e6ca6071e1e04b3937b011886743807fe7525fb",
+        "segmentation.nii.gz": "ed6a99d9f80fe6942ba7c26fa5d6393dd86c3ec005d790707df3258d22c27fde"
+      },
+      "source_sha256": "1bbadcda00cb3d81e7b423d544a13652802b87cf7e9b6b829669f11e9a986a75"
+    },
+    {
+      "case": "L291",
+      "low_and_full_reservation_caps_gib": [
+        5.5,
+        5.5
+      ],
+      "manifest": "L291/complete.json",
+      "manifest_sha256": "e66c7fcc278d913d9e47f572b604e89cbac7f9a98b77175aadb03543e12d085b",
+      "native_shape_xyz": [
+        512,
+        512,
+        343
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "97e358c73bba2087194112363deb2c21bf9f8db0296cfff28803cea646c7b73d",
+        "segmentation.nii.gz": "ca74078c48afb15d68624a8409f04dfbd65482c6d6044889ad031c92e239021e"
+      },
+      "source_sha256": "dbbe4536755fb6aa0d22b344fe2432b31f289155df78e5299c2d47acadadd456"
+    },
+    {
+      "case": "L310",
+      "low_and_full_reservation_caps_gib": [
+        4.5,
+        5.5
+      ],
+      "manifest": "L310/complete.json",
+      "manifest_sha256": "3e3d16d466f6423462c5c559952c597561decf6239d249a28be2eafcdd9dd3e7",
+      "native_shape_xyz": [
+        512,
+        512,
+        214
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "38f33e1cd4ad58f0f7706925f2b5a575f28812009e29e7440cba0af1e285c7b4",
+        "segmentation.nii.gz": "0533535e264a52db066e9ee6af7935d78e204f74a5bded200087314ddf2bdccc"
+      },
+      "source_sha256": "df284a77e15c65096bc92c5bcd36e5959676d0f3e741fa22fa610d05a3ab120a"
+    },
+    {
+      "case": "L333",
+      "low_and_full_reservation_caps_gib": [
+        4.5,
+        5.5
+      ],
+      "manifest": "L333/complete.json",
+      "manifest_sha256": "9e0fabb766597925500b65924713165d16b2651d7df71af689b5ad3ad98fb9ca",
+      "native_shape_xyz": [
+        512,
+        512,
+        244
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "d2ceca7f51a050bf92b3b597d41278d18d21a9b6e5ad93900cef2ad570939ff8",
+        "segmentation.nii.gz": "b9e43cea38855c2891f67a6e81a0bffdfb90138f9dff640064f263d40a9e8340"
+      },
+      "source_sha256": "78f93fd38c39f02880774a8a7f8200b8fc6099c0abbf8913036f8149899ce690"
+    },
+    {
+      "case": "L506",
+      "low_and_full_reservation_caps_gib": [
+        5.5,
+        5.5
+      ],
+      "manifest": "L506/complete.json",
+      "manifest_sha256": "9757e77abbdc368a23ddf4b0ddea82fbac8b7833c13dc7251d9cd35be93ed756",
+      "native_shape_xyz": [
+        512,
+        512,
+        211
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "0f481612fe7f5186f0c6afde0db4cbd7b5845f7c4ba9740c072285b73cc47aa4",
+        "segmentation.nii.gz": "d1951649a4983dffc2518528b04c71762d67d554239f6c0b4cab8bb35091d071"
+      },
+      "source_sha256": "64c67f576d2ff755d34980688f9a42bc1776c78e9f4815fbc27eebd8be289c7f"
+    }
+  ],
+  "count": 10,
+  "created_utc": "2026-11-21T09:36:31.047377+00:00",
+  "runner_sha256": "32a6ea28227e3d7bb6a1c4826e9493ac68c78d96baf8a3aa7c1f254acef66310",
+  "settings_sha256": "5cbf658ed96e14488e0fb9955f518c1cb9a448e7302cfc82e379be8ebc52148a",
+  "verify_script_sha256": "df93abf3be9b4888b6cb5d9731394cb35ed4d810e38125c8ba88776bd5e34a18"
+}

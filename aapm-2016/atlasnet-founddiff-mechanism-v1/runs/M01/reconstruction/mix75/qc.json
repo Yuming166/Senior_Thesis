@@ -1,0 +1,28 @@
+{
+  "group": "A",
+  "alias": "M01",
+  "target": "L291_4",
+  "case": "L291",
+  "arm": "mix75",
+  "alpha": 0.75,
+  "uses_annotation": false,
+  "uses_routine": false,
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/runs/M01/reconstruction/mix75/ct/L291.nii",
+  "volume_sha256": "00604b070b5dff4e3c278fed8382ff20f6e30baa2f547a05bc656d4ae79ed6f8",
+  "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+  "founddiff_sha256": "e8fc37835aa8570edd806b54082baf6b7dfd9ad1a2f13b9d630ff0a17d0ee64a",
+  "output_z_indices": [
+    195,
+    194,
+    193,
+    192
+  ],
+  "dicom_instances": [
+    148,
+    149,
+    150,
+    151
+  ],
+  "changed_planes": 4
+}

@@ -1,0 +1,97 @@
+﻿case,lesion,diagnosis,arm,model,hit,candidate,covers_center,xy_mm,z_mm,dist3d_mm,volume_mm3,version
+L067,L067_4,Benign cyst,old,liver_lesions,0,,0,,,,,旧保护
+L067,L067_5,Benign cyst,old,liver_lesions,0,,0,,,,,旧保护
+L096,L096_3,Hemangioma,old,liver_lesions,0,,0,,,,,旧保护
+L143,L143_4,Cancer (metastasis),old,liver_lesions,0,,0,,,,,旧保护
+L291,L291_1,Cancer (metastasis),old,liver_lesions,1,L291-7,0,1.386,6.0,6.158,24.24,旧保护
+L291,L291_3,Cancer (metastasis),old,liver_lesions,1,L291-8,1,1.259,0.0,1.259,80.42,旧保护
+L291,L291_5,Cancer (metastasis),old,liver_lesions,0,,0,,,,,旧保护
+L291,L291_8,Focal fat/focal fatty sparing,old,liver_lesions,0,,0,,,,,旧保护
+L067,L067_4,Benign cyst,old,liver_vessels,0,,0,,,,,旧保护
+L067,L067_5,Benign cyst,old,liver_vessels,0,,0,,,,,旧保护
+L096,L096_3,Hemangioma,old,liver_vessels,0,,0,,,,,旧保护
+L143,L143_4,Cancer (metastasis),old,liver_vessels,0,,0,,,,,旧保护
+L291,L291_1,Cancer (metastasis),old,liver_vessels,0,,0,,,,,旧保护
+L291,L291_3,Cancer (metastasis),old,liver_vessels,1,L291-4,1,1.785,2.0,2.681,2077.78,旧保护
+L291,L291_5,Cancer (metastasis),old,liver_vessels,1,L291-2,1,3.231,2.0,3.8,1689.98,旧保护
+L291,L291_8,Focal fat/focal fatty sparing,old,liver_vessels,0,,0,,,,,旧保护
+L067,L067_4,Benign cyst,old,clip_universal,0,,0,,,,,旧保护
+L067,L067_5,Benign cyst,old,clip_universal,1,L067-14,1,0.532,2.0,2.069,127.88,旧保护
+L096,L096_3,Hemangioma,old,clip_universal,0,,0,,,,,旧保护
+L143,L143_4,Cancer (metastasis),old,clip_universal,0,,0,,,,,旧保护
+L291,L291_1,Cancer (metastasis),old,clip_universal,0,,0,,,,,旧保护
+L291,L291_3,Cancer (metastasis),old,clip_universal,1,L291-20,1,1.115,0.0,1.115,180.68,旧保护
+L291,L291_5,Cancer (metastasis),old,clip_universal,1,L291-11,0,1.174,0.0,1.174,4.41,旧保护
+L291,L291_8,Focal fat/focal fatty sparing,old,clip_universal,1,L291-22,1,1.956,0.0,1.956,149.83,旧保护
+L067,L067_4,Benign cyst,uniform,liver_lesions,1,L067-2,1,0.47,0.0,0.47,14.11,统一新动作
+L067,L067_5,Benign cyst,uniform,liver_lesions,1,L067-4,1,0.732,2.0,2.13,90.84,统一新动作
+L096,L096_3,Hemangioma,uniform,liver_lesions,0,,0,,,,,统一新动作
+L143,L143_4,Cancer (metastasis),uniform,liver_lesions,0,,0,,,,,统一新动作
+L291,L291_1,Cancer (metastasis),uniform,liver_lesions,0,,0,,,,,统一新动作
+L291,L291_3,Cancer (metastasis),uniform,liver_lesions,1,L291-7,1,0.974,2.0,2.225,161.95,统一新动作
+L291,L291_5,Cancer (metastasis),uniform,liver_lesions,0,,0,,,,,统一新动作
+L291,L291_8,Focal fat/focal fatty sparing,uniform,liver_lesions,0,,0,,,,,统一新动作
+L067,L067_4,Benign cyst,uniform,liver_vessels,0,,0,,,,,统一新动作
+L067,L067_5,Benign cyst,uniform,liver_vessels,0,,0,,,,,统一新动作
+L096,L096_3,Hemangioma,uniform,liver_vessels,0,,0,,,,,统一新动作
+L143,L143_4,Cancer (metastasis),uniform,liver_vessels,0,,0,,,,,统一新动作
+L291,L291_1,Cancer (metastasis),uniform,liver_vessels,0,,1,,,,,统一新动作
+L291,L291_3,Cancer (metastasis),uniform,liver_vessels,1,L291-4,1,1.733,2.0,2.647,2543.79,统一新动作
+L291,L291_5,Cancer (metastasis),uniform,liver_vessels,1,L291-2,1,3.059,2.0,3.655,2061.25,统一新动作
+L291,L291_8,Focal fat/focal fatty sparing,uniform,liver_vessels,0,,0,,,,,统一新动作
+L067,L067_4,Benign cyst,uniform,clip_universal,1,L067-4,1,0.664,0.0,0.664,22.05,统一新动作
+L067,L067_5,Benign cyst,uniform,clip_universal,1,L067-15,1,0.161,2.0,2.006,173.75,统一新动作
+L096,L096_3,Hemangioma,uniform,clip_universal,0,,0,,,,,统一新动作
+L143,L143_4,Cancer (metastasis),uniform,clip_universal,0,,0,,,,,统一新动作
+L291,L291_1,Cancer (metastasis),uniform,clip_universal,0,,0,,,,,统一新动作
+L291,L291_3,Cancer (metastasis),uniform,clip_universal,1,L291-20,1,0.609,2.0,2.091,233.56,统一新动作
+L291,L291_5,Cancer (metastasis),uniform,clip_universal,1,L291-11,0,1.174,0.0,1.174,17.63,统一新动作
+L291,L291_8,Focal fat/focal fatty sparing,uniform,clip_universal,1,L291-22,1,1.956,0.0,1.956,167.46,统一新动作
+L067,L067_4,Benign cyst,adaptive,liver_lesions,1,L067-2,1,0.47,0.0,0.47,14.11,上轮生成后复核
+L067,L067_5,Benign cyst,adaptive,liver_lesions,1,L067-4,1,0.732,2.0,2.13,90.84,上轮生成后复核
+L096,L096_3,Hemangioma,adaptive,liver_lesions,0,,0,,,,,上轮生成后复核
+L143,L143_4,Cancer (metastasis),adaptive,liver_lesions,0,,0,,,,,上轮生成后复核
+L291,L291_1,Cancer (metastasis),adaptive,liver_lesions,0,,0,,,,,上轮生成后复核
+L291,L291_3,Cancer (metastasis),adaptive,liver_lesions,1,L291-7,1,0.974,2.0,2.225,161.95,上轮生成后复核
+L291,L291_5,Cancer (metastasis),adaptive,liver_lesions,0,,0,,,,,上轮生成后复核
+L291,L291_8,Focal fat/focal fatty sparing,adaptive,liver_lesions,0,,0,,,,,上轮生成后复核
+L067,L067_4,Benign cyst,adaptive,liver_vessels,0,,0,,,,,上轮生成后复核
+L067,L067_5,Benign cyst,adaptive,liver_vessels,0,,0,,,,,上轮生成后复核
+L096,L096_3,Hemangioma,adaptive,liver_vessels,0,,0,,,,,上轮生成后复核
+L143,L143_4,Cancer (metastasis),adaptive,liver_vessels,0,,0,,,,,上轮生成后复核
+L291,L291_1,Cancer (metastasis),adaptive,liver_vessels,0,,1,,,,,上轮生成后复核
+L291,L291_3,Cancer (metastasis),adaptive,liver_vessels,1,L291-4,1,1.71,2.0,2.631,2537.18,上轮生成后复核
+L291,L291_5,Cancer (metastasis),adaptive,liver_vessels,1,L291-2,1,3.059,2.0,3.655,2061.25,上轮生成后复核
+L291,L291_8,Focal fat/focal fatty sparing,adaptive,liver_vessels,0,,0,,,,,上轮生成后复核
+L067,L067_4,Benign cyst,adaptive,clip_universal,1,L067-4,1,0.664,0.0,0.664,22.05,上轮生成后复核
+L067,L067_5,Benign cyst,adaptive,clip_universal,1,L067-15,1,0.161,2.0,2.006,173.75,上轮生成后复核
+L096,L096_3,Hemangioma,adaptive,clip_universal,0,,0,,,,,上轮生成后复核
+L143,L143_4,Cancer (metastasis),adaptive,clip_universal,0,,0,,,,,上轮生成后复核
+L291,L291_1,Cancer (metastasis),adaptive,clip_universal,0,,0,,,,,上轮生成后复核
+L291,L291_3,Cancer (metastasis),adaptive,clip_universal,1,L291-20,1,0.609,2.0,2.091,233.56,上轮生成后复核
+L291,L291_5,Cancer (metastasis),adaptive,clip_universal,1,L291-11,0,1.174,0.0,1.174,17.63,上轮生成后复核
+L291,L291_8,Focal fat/focal fatty sparing,adaptive,clip_universal,1,L291-22,1,1.956,0.0,1.956,167.46,上轮生成后复核
+L067,L067_4,Benign cyst,review,liver_lesions,1,L067-2,1,0.47,0.0,0.47,14.11,加双灶分界检查
+L067,L067_5,Benign cyst,review,liver_lesions,1,L067-4,1,0.732,2.0,2.13,90.84,加双灶分界检查
+L096,L096_3,Hemangioma,review,liver_lesions,0,,0,,,,,加双灶分界检查
+L143,L143_4,Cancer (metastasis),review,liver_lesions,0,,0,,,,,加双灶分界检查
+L291,L291_1,Cancer (metastasis),review,liver_lesions,0,,0,,,,,加双灶分界检查
+L291,L291_3,Cancer (metastasis),review,liver_lesions,1,L291-7,1,0.974,2.0,2.225,161.95,加双灶分界检查
+L291,L291_5,Cancer (metastasis),review,liver_lesions,0,,0,,,,,加双灶分界检查
+L291,L291_8,Focal fat/focal fatty sparing,review,liver_lesions,0,,0,,,,,加双灶分界检查
+L067,L067_4,Benign cyst,review,liver_vessels,0,,0,,,,,加双灶分界检查
+L067,L067_5,Benign cyst,review,liver_vessels,0,,0,,,,,加双灶分界检查
+L096,L096_3,Hemangioma,review,liver_vessels,0,,0,,,,,加双灶分界检查
+L143,L143_4,Cancer (metastasis),review,liver_vessels,0,,0,,,,,加双灶分界检查
+L291,L291_1,Cancer (metastasis),review,liver_vessels,0,,1,,,,,加双灶分界检查
+L291,L291_3,Cancer (metastasis),review,liver_vessels,1,L291-4,1,1.71,2.0,2.631,2537.18,加双灶分界检查
+L291,L291_5,Cancer (metastasis),review,liver_vessels,1,L291-2,1,3.059,2.0,3.655,2061.25,加双灶分界检查
+L291,L291_8,Focal fat/focal fatty sparing,review,liver_vessels,0,,0,,,,,加双灶分界检查
+L067,L067_4,Benign cyst,review,clip_universal,1,L067-4,1,0.664,0.0,0.664,22.05,加双灶分界检查
+L067,L067_5,Benign cyst,review,clip_universal,1,L067-15,1,0.161,2.0,2.006,173.75,加双灶分界检查
+L096,L096_3,Hemangioma,review,clip_universal,0,,0,,,,,加双灶分界检查
+L143,L143_4,Cancer (metastasis),review,clip_universal,0,,0,,,,,加双灶分界检查
+L291,L291_1,Cancer (metastasis),review,clip_universal,0,,0,,,,,加双灶分界检查
+L291,L291_3,Cancer (metastasis),review,clip_universal,1,L291-20,1,0.609,2.0,2.091,233.56,加双灶分界检查
+L291,L291_5,Cancer (metastasis),review,clip_universal,1,L291-11,0,1.174,0.0,1.174,17.63,加双灶分界检查
+L291,L291_8,Focal fat/focal fatty sparing,review,clip_universal,1,L291-22,1,1.956,0.0,1.956,167.46,加双灶分界检查

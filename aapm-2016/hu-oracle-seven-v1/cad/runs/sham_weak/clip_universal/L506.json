@@ -1,0 +1,13 @@
+{
+  "arm": "sham_weak",
+  "model": "clip_universal",
+  "case": "L506",
+  "execution": "reuse",
+  "input_nifti_sha256": "cdc18214bfd3d0bccf7d7a3bb1033ddaa74ac5bcc9c0fe5d361b515af1f7b36d",
+  "mask_sha256": "b4018ea7342de767c3721fdd0876d69888748bbbc553b7aacbc4783e6396db63",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/clip_universal/L506.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/clip_universal/L506.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T11:22:35+0800"
+}

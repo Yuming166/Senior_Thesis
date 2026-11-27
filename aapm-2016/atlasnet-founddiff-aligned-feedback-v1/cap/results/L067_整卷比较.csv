@@ -1,0 +1,6 @@
+﻿case,arm,target,hit,count,new_recovered,lost,unmatched
+L067,founddiff,L067_4,0,1,,,0
+L067,reference,L067_4,1,2,L067_4,,0
+L067,fidelity,L067_4,0,1,,,0
+L067,aligned,L067_4,1,2,L067_4,,0
+L067,limited,L067_4,0,1,,,0

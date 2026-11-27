@@ -1,0 +1,15 @@
+{
+  "lock_sha256": "9d21d840bbc9401206d1a020f544d923656b5785174e4a057158d92e8d519fcc",
+  "score_time_utc": "2026-11-21T11:22:35.391975+00:00",
+  "reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "matching_implementation": "/mnt/data/ymgao/aapm-2016/blind-astra-v1/code/score.py",
+  "matching_sha256": "70374314bb1e25a551902f259bb914927aae9802b586623f46db3e0278fde2c5",
+  "outputs_sha256": {
+    "各版本盲读结果.csv": "9a59114f376f8f73f5274995869604235eb5be21a2cec746cdfb984fe90e6ef1",
+    "per_arm.csv": "bc4837449d3cfbb418ccd54675c41601e96b1c5c7f288b5328988b71219c886c",
+    "per_lesion.csv": "e969df37f775f82942238c16ccb5ff816a46f022ca95ddd5dc7cb676a4c2319e",
+    "candidate_matches.csv": "2037c5f50894de6f5db288687669b490423c7b6c9bb387129cbcc5885c04553f",
+    "unmatched_primary.csv": "53bc19d7bf7d7c0ca58f1ea6f88de9661981f000bd021ccfd3e6a54cacee2c93",
+    "axial_sensitivity.csv": "09ccb404b96b0d510012e968f56c082658d5dd02e0919f6d967edb32ef43847c"
+  }
+}

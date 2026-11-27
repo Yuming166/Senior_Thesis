@@ -1,0 +1,7 @@
+{
+  "case": "L229",
+  "sha256": "8839799f788229b17f33e1423659bc91b15e06676fd24bc843eb67271bd4ecad",
+  "ld_sha256": "13a432537242cf949b66a0eb600e3873d5399130d1a114c59f4bcc6b5e2b0b41",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "input_only": "low-dose CT in native HU"
+}

@@ -1,0 +1,133 @@
+{
+  "case": "L291",
+  "arm": "adaptive",
+  "storage": "joint generated volume",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/generator/L291-adaptive.nii.gz",
+  "output_sha256": "67e68aeb43922a2407de5a53791f8b5511da15f8dbd2d560d761950e6b685530",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L291-baseline.nii.gz",
+  "baseline_sha256": "854f549f5eb18a1e6e146a9ff8e51443be482eae29d7d2ffc3ae68b0c0bf16ae",
+  "actions": 4,
+  "site_actions": {
+    "L291_3@target": "new",
+    "L291_3@sham": "base",
+    "L291_5@target": "base",
+    "L291_5@sham": "old",
+    "L291_8@target": "old",
+    "L291_8@sham": "old"
+  },
+  "uniform_rule_sha256": "3c876dca1a3c59b0e096957a174d54ed5516cdd24bdbb5b4a7f874694f40e2c5",
+  "selection_sha256": "7e03ecaf08139f2e2acbe1001b52a76d16806958f08bef97e86bbb30e714f025",
+  "changed_voxels": 7777,
+  "max_abs_delta_hu": 17,
+  "changed_voxels_outside_control_support": 0,
+  "per_plane": [
+    {
+      "z": 158,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 570
+    },
+    {
+      "z": 159,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 566
+    },
+    {
+      "z": 160,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 564
+    },
+    {
+      "z": 161,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 552
+    },
+    {
+      "z": 162,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 571
+    },
+    {
+      "z": 194,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 561
+    },
+    {
+      "z": 195,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 558
+    },
+    {
+      "z": 196,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 562
+    },
+    {
+      "z": 197,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 577
+    },
+    {
+      "z": 198,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 0,
+      "new_field_absmax_hu": 0.0,
+      "changed_voxels": 588
+    },
+    {
+      "z": 217,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 648,
+      "new_field_absmax_hu": 7.6890869140625,
+      "changed_voxels": 395
+    },
+    {
+      "z": 218,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 683,
+      "new_field_absmax_hu": 13.403371810913086,
+      "changed_voxels": 391
+    },
+    {
+      "z": 219,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 700,
+      "new_field_absmax_hu": 13.712617874145508,
+      "changed_voxels": 409
+    },
+    {
+      "z": 220,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 748,
+      "new_field_absmax_hu": 14.693740844726562,
+      "changed_voxels": 445
+    },
+    {
+      "z": 221,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 745,
+      "new_field_absmax_hu": 17.572980880737305,
+      "changed_voxels": 468
+    }
+  ],
+  "method_sha256": "2e4fc469a653e9ae288f97ab9457687175c32d8a96fb2d4cc5ff0196e7f995f1",
+  "input_geometry_verified": true,
+  "old_uses_exact_v3_limits": true
+}

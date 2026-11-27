@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "train": [
+    "L006",
+    "L019",
+    "L057",
+    "L071",
+    "L072",
+    "L077",
+    "L110",
+    "L114",
+    "L116",
+    "L134",
+    "L150",
+    "L175",
+    "L178",
+    "L179",
+    "L203",
+    "L210",
+    "L229",
+    "L237",
+    "L248",
+    "L273",
+    "L299"
+  ],
+  "development": [
+    "L033",
+    "L049",
+    "L081",
+    "L125",
+    "L160",
+    "L193",
+    "L212",
+    "L221"
+  ],
+  "locked": [
+    "L004",
+    "L064",
+    "L107",
+    "L131",
+    "L148",
+    "L170",
+    "L220",
+    "L232"
+  ],
+  "seed": 26303,
+  "updates": 320,
+  "checkpoints": [
+    0,
+    80,
+    160,
+    320
+  ],
+  "warmup": 10,
+  "arm": [
+    "multi_A",
+    "multi_B",
+    "multi_C",
+    "multi_D",
+    "multi_A_time"
+  ],
+  "weights": {
+    "R": 0.002,
+    "K": 0.002
+  },
+  "keep_goal": "min(3.0, native FoundDiff pooled logit minus 0.35)",
+  "feedback_calls": "one R or K scheduled sample per eight updates, alternating between R and K",
+  "sampling": "2 R, 2 K, 2 other annotated metastases, 4 ordinary/edge/vessel-rich patches per ten updates; balanced by patient within each category",
+  "paired_fidelity": "same source, geometry, patch order, optimizer and loss for all arms",
+  "mechanism": "L160_3 previous direct response only; 32 mm hard in-plane support on three native planes",
+  "clip": "old and new arm comparison, fixed default 26-connected native components, rank by peak native tumor logit",
+  "budget": [
+    0.5,
+    1.0
+  ],
+  "wide": 50
+}

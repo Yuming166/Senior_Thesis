@@ -1,0 +1,820 @@
+{
+  "arm": "repeat2",
+  "case": "L143",
+  "generated_raster": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/outputs/repeat2.png",
+  "edit_sha256": "e568b1fa171dddcd66e00feb370df9e7008663ed11bda59e9a91f013c8317eb3",
+  "protocol_sha256": "72d063d0d5469e2e4ba78fd7262bce40829f5a40da2373a79a5d97d2e858a5e0",
+  "input_manifest_sha256": "5de65aa66dbbdd1b120d37c367188c186a409081099b882c3e67cc6fee2843c4",
+  "source_sha256": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+  "canvas_wh": [
+    1254,
+    1254
+  ],
+  "panels": [
+    {
+      "index": 0,
+      "z": 106,
+      "input_reference_yx": [
+        512,
+        512
+      ],
+      "moving_sample_dx_px": 0,
+      "moving_sample_dy_px": 0,
+      "anchors_n": 13068,
+      "global_gradient_cosine": 0.9167670706238297,
+      "masked_body_ncc": 0.9859901251260689,
+      "median_soft_tissue_change_HU_equivalent_excluding_focus": 3.132783889770508,
+      "body_chroma_p95": 2.0,
+      "outside_focus_patch_displacement_p90_px": 1.0,
+      "candidate_annulus_n": 4612,
+      "candidate_annulus_residual_dx": 0,
+      "candidate_annulus_residual_dy": 0,
+      "candidate_annulus_cosine": 0.7847697993205293,
+      "distributed_patches": [
+        {
+          "cy": 64,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9284075822441943
+        },
+        {
+          "cy": 64,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8546765445005835
+        },
+        {
+          "cy": 64,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9539634537856849
+        },
+        {
+          "cy": 64,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9517486518210806
+        },
+        {
+          "cy": 64,
+          "cx": 448,
+          "dy": 0,
+          "dx": 1,
+          "cosine": 0.9521407118467046
+        },
+        {
+          "cy": 160,
+          "cx": 64,
+          "dy": -1,
+          "dx": 0,
+          "cosine": 0.9105698335463008
+        },
+        {
+          "cy": 160,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8181030973769243
+        },
+        {
+          "cy": 160,
+          "cx": 256,
+          "dy": -1,
+          "dx": 0,
+          "cosine": 0.8927608272080095
+        },
+        {
+          "cy": 160,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9321483007597525
+        },
+        {
+          "cy": 160,
+          "cx": 448,
+          "dy": -1,
+          "dx": 0,
+          "cosine": 0.9461568472545461
+        },
+        {
+          "cy": 256,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8068688201503313
+        },
+        {
+          "cy": 256,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.7792389627907176
+        },
+        {
+          "cy": 256,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9394527314280369
+        },
+        {
+          "cy": 256,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9052040787349509
+        },
+        {
+          "cy": 256,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9395028725867958
+        },
+        {
+          "cy": 352,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9555218940126341
+        },
+        {
+          "cy": 352,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9030631441881435
+        },
+        {
+          "cy": 352,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9626417969113625
+        },
+        {
+          "cy": 352,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9296505730427062
+        },
+        {
+          "cy": 352,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9729960926488268
+        },
+        {
+          "cy": 448,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9851025830032852
+        },
+        {
+          "cy": 448,
+          "cx": 160,
+          "dy": 0,
+          "dx": -1,
+          "cosine": 0.9118120183520131
+        },
+        {
+          "cy": 448,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9459588690910167
+        },
+        {
+          "cy": 448,
+          "cx": 352,
+          "dy": 1,
+          "dx": -1,
+          "cosine": 0.9428265298964766
+        }
+      ],
+      "checks": {
+        "whole_tile_translation": true,
+        "anchor_structure": true,
+        "body_ncc": true,
+        "outside_target_tissue_bias": true,
+        "grayscale": true,
+        "candidate_neighborhood": true,
+        "distributed_local_geometry": true
+      },
+      "panel_pass": true
+    },
+    {
+      "index": 1,
+      "z": 105,
+      "input_reference_yx": [
+        512,
+        512
+      ],
+      "moving_sample_dx_px": 0,
+      "moving_sample_dy_px": 0,
+      "anchors_n": 13134,
+      "global_gradient_cosine": 0.9215509348256665,
+      "masked_body_ncc": 0.9871246962931246,
+      "median_soft_tissue_change_HU_equivalent_excluding_focus": 1.1988857984542847,
+      "body_chroma_p95": 2.0,
+      "outside_focus_patch_displacement_p90_px": 1.0,
+      "candidate_annulus_n": 4708,
+      "candidate_annulus_residual_dx": 0,
+      "candidate_annulus_residual_dy": 0,
+      "candidate_annulus_cosine": 0.7909989483798782,
+      "distributed_patches": [
+        {
+          "cy": 64,
+          "cx": 64,
+          "dy": -1,
+          "dx": 0,
+          "cosine": 0.9313859132647884
+        },
+        {
+          "cy": 64,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8727826594852235
+        },
+        {
+          "cy": 64,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9613085542121903
+        },
+        {
+          "cy": 64,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.947930439302452
+        },
+        {
+          "cy": 64,
+          "cx": 448,
+          "dy": 0,
+          "dx": 1,
+          "cosine": 0.9574327481909619
+        },
+        {
+          "cy": 160,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9074436240967304
+        },
+        {
+          "cy": 160,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8395116346072368
+        },
+        {
+          "cy": 160,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9232249205812846
+        },
+        {
+          "cy": 160,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9147107704459799
+        },
+        {
+          "cy": 160,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.936253268610083
+        },
+        {
+          "cy": 256,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8645038619272584
+        },
+        {
+          "cy": 256,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.7817497503487393
+        },
+        {
+          "cy": 256,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9293379177466904
+        },
+        {
+          "cy": 256,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8895540583054323
+        },
+        {
+          "cy": 256,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9431193734923248
+        },
+        {
+          "cy": 352,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9566916784921528
+        },
+        {
+          "cy": 352,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9103602935091685
+        },
+        {
+          "cy": 352,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9648964937305853
+        },
+        {
+          "cy": 352,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9185662085905887
+        },
+        {
+          "cy": 352,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9777882072663694
+        },
+        {
+          "cy": 448,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9862506570802388
+        },
+        {
+          "cy": 448,
+          "cx": 160,
+          "dy": 1,
+          "dx": 0,
+          "cosine": 0.9291936885838319
+        },
+        {
+          "cy": 448,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9476073548175666
+        },
+        {
+          "cy": 448,
+          "cx": 352,
+          "dy": 0,
+          "dx": 1,
+          "cosine": 0.9476617626332496
+        }
+      ],
+      "checks": {
+        "whole_tile_translation": true,
+        "anchor_structure": true,
+        "body_ncc": true,
+        "outside_target_tissue_bias": true,
+        "grayscale": true,
+        "candidate_neighborhood": true,
+        "distributed_local_geometry": true
+      },
+      "panel_pass": true
+    },
+    {
+      "index": 2,
+      "z": 104,
+      "input_reference_yx": [
+        512,
+        512
+      ],
+      "moving_sample_dx_px": 0,
+      "moving_sample_dy_px": 0,
+      "anchors_n": 13175,
+      "global_gradient_cosine": 0.9204125510297043,
+      "masked_body_ncc": 0.9861691190878624,
+      "median_soft_tissue_change_HU_equivalent_excluding_focus": 3.287712574005127,
+      "body_chroma_p95": 3.0,
+      "outside_focus_patch_displacement_p90_px": 0.6999999999999993,
+      "candidate_annulus_n": 4268,
+      "candidate_annulus_residual_dx": 0,
+      "candidate_annulus_residual_dy": 0,
+      "candidate_annulus_cosine": 0.8057352384020762,
+      "distributed_patches": [
+        {
+          "cy": 64,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9340893105535493
+        },
+        {
+          "cy": 64,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8885791776670451
+        },
+        {
+          "cy": 64,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.956461642841703
+        },
+        {
+          "cy": 64,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9407425029911406
+        },
+        {
+          "cy": 64,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9527790555928249
+        },
+        {
+          "cy": 160,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9047211435272161
+        },
+        {
+          "cy": 160,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8402420000933655
+        },
+        {
+          "cy": 160,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9284526589396694
+        },
+        {
+          "cy": 160,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9185443620545828
+        },
+        {
+          "cy": 160,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9393227954587695
+        },
+        {
+          "cy": 256,
+          "cx": 64,
+          "dy": -1,
+          "dx": 0,
+          "cosine": 0.8805190256796994
+        },
+        {
+          "cy": 256,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.7729187434566411
+        },
+        {
+          "cy": 256,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9312665327427162
+        },
+        {
+          "cy": 256,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8682077690521937
+        },
+        {
+          "cy": 256,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.93620700158233
+        },
+        {
+          "cy": 352,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9469435326466971
+        },
+        {
+          "cy": 352,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9323430748100769
+        },
+        {
+          "cy": 352,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.960175677496914
+        },
+        {
+          "cy": 352,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9011569686191065
+        },
+        {
+          "cy": 352,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.97600390278163
+        },
+        {
+          "cy": 448,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9825833154762345
+        },
+        {
+          "cy": 448,
+          "cx": 160,
+          "dy": 1,
+          "dx": 0,
+          "cosine": 0.944156636702759
+        },
+        {
+          "cy": 448,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9443830909436308
+        },
+        {
+          "cy": 448,
+          "cx": 352,
+          "dy": 0,
+          "dx": 1,
+          "cosine": 0.9305929994756307
+        }
+      ],
+      "checks": {
+        "whole_tile_translation": true,
+        "anchor_structure": true,
+        "body_ncc": true,
+        "outside_target_tissue_bias": true,
+        "grayscale": true,
+        "candidate_neighborhood": true,
+        "distributed_local_geometry": true
+      },
+      "panel_pass": true
+    },
+    {
+      "index": 3,
+      "z": 103,
+      "input_reference_yx": [
+        512,
+        512
+      ],
+      "moving_sample_dx_px": 0,
+      "moving_sample_dy_px": 0,
+      "anchors_n": 13106,
+      "global_gradient_cosine": 0.9198173514540394,
+      "masked_body_ncc": 0.9855710161242681,
+      "median_soft_tissue_change_HU_equivalent_excluding_focus": 2.0912046432495117,
+      "body_chroma_p95": 3.0,
+      "outside_focus_patch_displacement_p90_px": 0.6999999999999993,
+      "candidate_annulus_n": 4238,
+      "candidate_annulus_residual_dx": 0,
+      "candidate_annulus_residual_dy": 0,
+      "candidate_annulus_cosine": 0.7663690304454355,
+      "distributed_patches": [
+        {
+          "cy": 64,
+          "cx": 64,
+          "dy": -1,
+          "dx": 0,
+          "cosine": 0.9491110620973006
+        },
+        {
+          "cy": 64,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9065273995345301
+        },
+        {
+          "cy": 64,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9541589797472022
+        },
+        {
+          "cy": 64,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9278238390327768
+        },
+        {
+          "cy": 64,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9434119779235606
+        },
+        {
+          "cy": 160,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9181919623802671
+        },
+        {
+          "cy": 160,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8328410712815338
+        },
+        {
+          "cy": 160,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9263025185367673
+        },
+        {
+          "cy": 160,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9080440830946055
+        },
+        {
+          "cy": 160,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9544285407251885
+        },
+        {
+          "cy": 256,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8907663093494432
+        },
+        {
+          "cy": 256,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.7460670760824916
+        },
+        {
+          "cy": 256,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9195615734634565
+        },
+        {
+          "cy": 256,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8808314275596275
+        },
+        {
+          "cy": 256,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9223852044850528
+        },
+        {
+          "cy": 352,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9415208136123283
+        },
+        {
+          "cy": 352,
+          "cx": 160,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9329542519441892
+        },
+        {
+          "cy": 352,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9604933111948805
+        },
+        {
+          "cy": 352,
+          "cx": 352,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.8662784641411071
+        },
+        {
+          "cy": 352,
+          "cx": 448,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9751572736230251
+        },
+        {
+          "cy": 448,
+          "cx": 64,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9843076963958262
+        },
+        {
+          "cy": 448,
+          "cx": 160,
+          "dy": 1,
+          "dx": 0,
+          "cosine": 0.9343186016616346
+        },
+        {
+          "cy": 448,
+          "cx": 256,
+          "dy": 0,
+          "dx": 0,
+          "cosine": 0.9438723991382517
+        },
+        {
+          "cy": 448,
+          "cx": 352,
+          "dy": 0,
+          "dx": 1,
+          "cosine": 0.9213587146527317
+        }
+      ],
+      "checks": {
+        "whole_tile_translation": true,
+        "anchor_structure": true,
+        "body_ncc": true,
+        "outside_target_tissue_bias": true,
+        "grayscale": true,
+        "candidate_neighborhood": true,
+        "distributed_local_geometry": true
+      },
+      "panel_pass": true
+    }
+  ],
+  "canvas_pass": true,
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/reconstruction/repeat2/ct/L143.nii",
+  "volume_sha256": "ec1af442832bc50ca4a67b732b840d166c3bd8a30d32217b47e583ace97cb5e2",
+  "unchanged_plane_count": 230
+}

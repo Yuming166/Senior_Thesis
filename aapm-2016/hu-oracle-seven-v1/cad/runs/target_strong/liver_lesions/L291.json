@@ -1,0 +1,13 @@
+{
+  "arm": "target_strong",
+  "model": "liver_lesions",
+  "case": "L291",
+  "seconds": 47.42,
+  "gpu": "1",
+  "free_mib_at_start": 7550,
+  "input_nifti_sha256": "82fad63b4efb6a85349317218cbc20ab046278a2e2652917d1fa408090076117",
+  "mask_sha256": "e0de5895f38e40004567c3e565e8f7a8927ed74a83e7d13d196519d428fbe7f5",
+  "torch_version": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 4090",
+  "completed_local": "2026-11-21T11:28:53+0800"
+}

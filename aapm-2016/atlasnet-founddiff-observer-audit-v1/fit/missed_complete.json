@@ -1,0 +1,17 @@
+{
+  "schedules": {
+    "warmup": 240,
+    "compare": 480
+  },
+  "images": {
+    "fit_fidelity": {
+      "L143": "dc9f3631afdd785b2644d2829c91143821f5799249f136cff057dc097370d120"
+    },
+    "fit_task": {
+      "L143": "f09fc0104462017e3da534a16806057b7ca06bbe8b679e5fbfc5416c5d2a3f4d"
+    },
+    "routine_core": {
+      "L143": "a093b14a9b848b025837738f9faef55971b8ad63c01d684aa58f7f8721facbc7"
+    }
+  }
+}

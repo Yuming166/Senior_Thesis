@@ -1,0 +1,8 @@
+{
+  "case": "L210",
+  "sha256": "88c321e00cd5703f8f1f42a9ffd0655c1792dfd9693564f02333eba841192381",
+  "ld_sha256": "67b97fe11cd4a501407b1fdef526acdb895edfd76b0bcaea8073f8a605bccc0d",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "input_only": "low-dose CT in native HU",
+  "instance_metadata_source": "low"
+}

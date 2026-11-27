@@ -1,0 +1,233 @@
+{
+  "geometry": "Native detector-v1 quarter-dose NIfTI voxel (x,y,z), zero based, unchanged affine",
+  "old_baseline": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/whole/first/ct",
+  "anatomical_mask": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/whole/organ",
+  "seed": "100000*integer_patient_number + native_z, NumPy default_rng consumes integers(4) before first normal field; standard_normal float32",
+  "inverse_diffusion_levels": [
+    0.00025,
+    0.22,
+    0.68,
+    0.96
+  ],
+  "actions_fraction_and_cap_hu": {
+    "protect": [
+      0.35,
+      8.0
+    ],
+    "weak": [
+      0.5,
+      12.0
+    ]
+  },
+  "control": "V2 final two diffusion updates (0.5,1.0) and maximum pointwise allowance across overlapping controls; V2 cosine disc at native plane offsets. Liver blend and integer-HU export. Final integer clamp floors the exact tier allowance relative to stored integer baseline, ensuring movement is towards measured low dose.",
+  "anatomical_blend": "Native liver mask plus 6 mm in-plane margin weighted 1, cosine to 0 at 12 mm; unsegmented axial planes kept as raw LD.",
+  "source_code": {
+    "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/paired.py": "3d61763636ad05ebd8e0987ecd7d1bdacb855c8250c914298aef98fb7ba61233",
+    "/mnt/data/ymgao/aapm-2016/agent-guided-v2/render/run.py": "9ead39a33426ec22edef7c50b01833fef7ec63b16b36bdd552f251ccca0ac916",
+    "/mnt/data/ymgao/aapm-2016/agent-guided-real-pilot-v1/render/run.py": "cafbd0a8892ac59da6c946688286f6bb24157479bcb0d5e93c0cdd87103c55c7",
+    "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong.py": "312c5ac9e33533da3db70f18ff6ee42ad70f9e1049bb62d3b38cb45553beb48d",
+    "/mnt/data/ymgao/aapm-2016/feedback-study-v2/whole/code/render.py": "72c7210ac4c1f179e5337e366f503d2d50b6c9fb4a8ccbc11bd890b028524a54"
+  },
+  "patients": {
+    "L096": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold0.pt",
+      "sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+      "train": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "held": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L143": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold0.pt",
+      "sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+      "train": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "held": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L286": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold0.pt",
+      "sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+      "train": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "held": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L310": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold0.pt",
+      "sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+      "train": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "held": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L506": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold0.pt",
+      "sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+      "train": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "held": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L067": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold1.pt",
+      "sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+      "train": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "held": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L109": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold1.pt",
+      "sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+      "train": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "held": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L192": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold1.pt",
+      "sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+      "train": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "held": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L291": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold1.pt",
+      "sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+      "train": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "held": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    },
+    "L333": {
+      "file": "/mnt/data/ymgao/aapm-2016/feedback-study-v2/model/strong_fold1.pt",
+      "sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+      "train": [
+        "L096",
+        "L143",
+        "L286",
+        "L310",
+        "L506"
+      ],
+      "held": [
+        "L067",
+        "L109",
+        "L192",
+        "L291",
+        "L333"
+      ],
+      "training_steps": 1300,
+      "target_absent_from_training": true
+    }
+  }
+}

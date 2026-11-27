@@ -1,0 +1,59 @@
+{
+  "case": "L096",
+  "arm": "uniform",
+  "storage": "joint generated volume",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/generator/L096-uniform.nii.gz",
+  "output_sha256": "1f2f402e5a10848700e1e745b98cb92d36fbd3551c28155ce1a152a4d2ef9d99",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L096-baseline.nii.gz",
+  "baseline_sha256": "7c9cabc0178d5435206bb0b59eed9154555edb473e351b7eb81c89fc8529c16b",
+  "actions": 2,
+  "site_actions": {
+    "L096_3@target": "new",
+    "L096_3@sham": "new"
+  },
+  "uniform_rule_sha256": "3c876dca1a3c59b0e096957a174d54ed5516cdd24bdbb5b4a7f874694f40e2c5",
+  "selection_sha256": null,
+  "changed_voxels": 1353,
+  "max_abs_delta_hu": 19,
+  "changed_voxels_outside_control_support": 0,
+  "per_plane": [
+    {
+      "z": 189,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 432,
+      "new_field_absmax_hu": 17.472206115722656,
+      "changed_voxels": 254
+    },
+    {
+      "z": 190,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 446,
+      "new_field_absmax_hu": 17.818408966064453,
+      "changed_voxels": 277
+    },
+    {
+      "z": 191,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 444,
+      "new_field_absmax_hu": 18.24053955078125,
+      "changed_voxels": 274
+    },
+    {
+      "z": 192,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 432,
+      "new_field_absmax_hu": 16.039005279541016,
+      "changed_voxels": 272
+    },
+    {
+      "z": 193,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 434,
+      "new_field_absmax_hu": 19.320322036743164,
+      "changed_voxels": 276
+    }
+  ],
+  "method_sha256": "2e4fc469a653e9ae288f97ab9457687175c32d8a96fb2d4cc5ff0196e7f995f1",
+  "input_geometry_verified": true,
+  "old_uses_exact_v3_limits": true
+}

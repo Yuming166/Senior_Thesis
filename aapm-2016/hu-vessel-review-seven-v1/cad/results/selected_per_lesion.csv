@@ -1,0 +1,22 @@
+arm,model,case,lesion,diagnosis,detected,candidate,mask_covers_reference_center
+review,liver_lesions,L067,L067_4,Benign cyst,1,L067-2,1
+review,liver_lesions,L067,L067_5,Benign cyst,1,L067-4,1
+review,liver_lesions,L096,L096_3,Hemangioma,0,,0
+review,liver_lesions,L143,L143_4,Cancer (metastasis),0,,0
+review,liver_lesions,L291,L291_3,Cancer (metastasis),1,L291-7,1
+review,liver_lesions,L291,L291_5,Cancer (metastasis),0,,0
+review,liver_lesions,L291,L291_8,Focal fat/focal fatty sparing,0,,0
+review,liver_vessels,L067,L067_4,Benign cyst,0,,0
+review,liver_vessels,L067,L067_5,Benign cyst,0,,0
+review,liver_vessels,L096,L096_3,Hemangioma,0,,0
+review,liver_vessels,L143,L143_4,Cancer (metastasis),0,,0
+review,liver_vessels,L291,L291_3,Cancer (metastasis),1,L291-4,1
+review,liver_vessels,L291,L291_5,Cancer (metastasis),1,L291-2,1
+review,liver_vessels,L291,L291_8,Focal fat/focal fatty sparing,0,,0
+review,clip_universal,L067,L067_4,Benign cyst,1,L067-4,1
+review,clip_universal,L067,L067_5,Benign cyst,1,L067-15,1
+review,clip_universal,L096,L096_3,Hemangioma,0,,0
+review,clip_universal,L143,L143_4,Cancer (metastasis),0,,0
+review,clip_universal,L291,L291_3,Cancer (metastasis),1,L291-20,1
+review,clip_universal,L291,L291_5,Cancer (metastasis),1,L291-11,0
+review,clip_universal,L291,L291_8,Focal fat/focal fatty sparing,1,L291-22,1

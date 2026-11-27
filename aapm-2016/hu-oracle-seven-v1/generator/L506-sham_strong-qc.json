@@ -1,0 +1,64 @@
+{
+  "case": "L506",
+  "arm": "sham_strong",
+  "intensity_unit": "HU",
+  "dtype": "int16",
+  "native_voxel_coordinates": "x,y,z; zero based",
+  "shape_xyz": [
+    512,
+    512,
+    211
+  ],
+  "spacing_xyz_mm": [
+    0.7421875,
+    0.7421875,
+    2.0
+  ],
+  "affine_xyz_to_world_ras_mm": [
+    [
+      -0.7421875,
+      0.0,
+      0.0,
+      189.62890625
+    ],
+    [
+      0.0,
+      -0.7421875,
+      0.0,
+      334.12890625
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -651.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "device": "cuda:0",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L506-baseline.nii.gz",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L506-sham_strong.nii.gz",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "storage": "symbolic link to original no-guidance baseline",
+  "actions": 0,
+  "changed_voxels": 0,
+  "changed_voxels_outside_control_support": 0,
+  "max_abs_delta_hu": 0,
+  "mean_abs_delta_on_support_hu": null,
+  "same_file_as_baseline": true,
+  "output_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+  "sites": [],
+  "full_volume_voxels_compared_by_file_identity": 55312384,
+  "changed_outside_all_requested_z": 0,
+  "changed_outside_requested_radial_masks_on_requested_z": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0
+}

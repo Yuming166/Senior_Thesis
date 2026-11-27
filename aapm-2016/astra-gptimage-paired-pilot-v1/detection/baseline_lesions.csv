@@ -1,0 +1,9 @@
+﻿arm,lesion,diagnosis,key_instance,key_in_edited_slab,hit,matched_candidate,in_tolerance_top5,max_top5_score_in_tolerance
+raw,L143_1,Cancer (metastasis),115,0,1,L143-H0001,L143-H0001|L143-P0001,0.996434211730957
+raw,L143_2,Benign cyst,115,0,0,,,
+raw,L143_3,Cancer (metastasis),130,1,0,,,
+raw,L143_4,Cancer (metastasis),164,0,0,,,
+routine,L143_1,Cancer (metastasis),115,0,1,L143-H0003,L143-H0003|L143-P0001,0.9998675584793091
+routine,L143_2,Benign cyst,115,0,1,L143-H0002,L143-H0002,0.9999016523361206
+routine,L143_3,Cancer (metastasis),130,1,1,L143-H0001,L143-H0001,0.9999552965164185
+routine,L143_4,Cancer (metastasis),164,0,0,,,

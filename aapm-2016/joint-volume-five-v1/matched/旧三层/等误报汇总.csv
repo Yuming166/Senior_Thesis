@@ -1,0 +1,17 @@
+﻿seed,reader,mode,rule,localized,hits,nodule_alarm,empty_alarm,vessel_alarm,vessel_split
+primary,volume,uncoupled,case_2,58,29,50,20,49,27
+primary,volume,uncoupled,case_1,58,21,32,10,24,13
+primary,volume,uncoupled,case_3,58,37,73,30,67,31
+primary,volume,uncoupled,pooled_24,58,31,58,24,56,26
+primary,volume,joint,case_2,58,25,48,20,42,20
+primary,volume,joint,case_1,58,15,28,10,23,10
+primary,volume,joint,case_3,58,34,70,30,61,29
+primary,volume,joint,pooled_24,58,29,57,24,54,26
+repeat,volume,uncoupled,case_2,58,30,53,20,52,28
+repeat,volume,uncoupled,case_1,58,17,28,10,24,12
+repeat,volume,uncoupled,case_3,58,35,75,30,68,30
+repeat,volume,uncoupled,pooled_24,58,29,56,24,52,25
+repeat,volume,joint,case_2,58,25,46,20,41,21
+repeat,volume,joint,case_1,58,16,30,10,27,13
+repeat,volume,joint,case_3,58,31,67,30,58,27
+repeat,volume,joint,pooled_24,58,28,57,24,50,23

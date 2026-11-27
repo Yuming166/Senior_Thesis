@@ -1,0 +1,57 @@
+{
+  "raw": {
+    "slab_sha256": "9f34680b331ea6944500946c491e7fe85d66870393b8a51fc193e16535b14a0d",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 167.8027108433735,
+        "y": 280.21385542168673,
+        "area_px": 664
+      }
+    ]
+  },
+  "baseline": {
+    "slab_sha256": "dc86a175e73d6d28920795d6b93f0dc20319731cf990e1eb275b81b5279b53d5",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 167.99703264094956,
+        "y": 279.959940652819,
+        "area_px": 674
+      }
+    ]
+  },
+  "single": {
+    "slab_sha256": "41f1274efc12cf541bfc17f9905d4425e92c96c34dba1f4cd5878efae6b4b58b",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 167.97615499254843,
+        "y": 279.956780923994,
+        "area_px": 671
+      }
+    ]
+  },
+  "multi_strong": {
+    "slab_sha256": "10f6c2888bd7d25389b3f3488431694ede6037a0f03f7a56a4adc20900e508b6",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 167.97615499254843,
+        "y": 279.956780923994,
+        "area_px": 671
+      }
+    ]
+  },
+  "multi_review": {
+    "slab_sha256": "afa81ad5c6a8a6dcdec4221eb33f3f8a764a8b04424ee7dd2f6dc422ec5d8532",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 167.97615499254843,
+        "y": 279.956780923994,
+        "area_px": 671
+      }
+    ]
+  }
+}

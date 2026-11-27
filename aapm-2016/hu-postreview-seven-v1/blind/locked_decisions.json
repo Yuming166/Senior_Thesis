@@ -1,0 +1,102 @@
+{
+  "decisions": [
+    {
+      "anon_id": "F3A8139E",
+      "choice": "C",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "保留原选 C。A 在 z−1 至 +1 把暗区和右下细线都压浅；B 保留低谷，但在谷内和背景出现较多小黑白点。C 的低谷位置与 LD 相符，仍能追踪其右下的灰阶回升，较 B 少碎点。三版的上方亮支走向相同。"
+    },
+    {
+      "anon_id": "7E3AD556",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "保留原选 B。B 背景较平滑，C 颗粒较多，A 居中。三者保留偏下斜行亮支和器官边缘，中心 5×5 均随层近似持平。不能凭单层暗纹判定哪版保留了真实分界。"
+    },
+    {
+      "anon_id": "FC98D95B",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "保留原选 C。A、B、C 均保留左侧低值带及右侧灰阶恢复。中心 5×5 在 z0 为 129、130、127 HU，微小差异在邻层改变，背景及可见亮带走向接近；不能区分。"
+    },
+    {
+      "anon_id": "B2EE09C1",
+      "choice": "A",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "将原选 C 改为 A。A 在 +1、+2 层呈现从中心偏淡到更暗的变化，中心 5×5 约 127、115 HU；B 为 132、125，C 为 134、127。A 对 +2 偏暗区域的定位更接近 LD，周围轮廓基本一致。在 3×3 小窗内噪声使深浅次序较不稳定，依据是较宽范围及相邻层。"
+    },
+    {
+      "anon_id": "F86E00B1",
+      "choice": "C",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "将原选 B 改为 C。三版均保留右上方血管的走行。B 在 z−2 至 +2 的中心和邻近实质出现较密碎斑，尤其 +2 暗点偏突出。A 较平滑、C 留下较多斜纹，两者均可保留走向，无法证实 A 或 C 在中心分界上更优。待复核 B 的碎点较多。在同等可取的 A、C 中选择 C，以保留少量可见的斜纹。"
+    },
+    {
+      "anon_id": "4FC1F099",
+      "choice": "C",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "保留原选 C。C 的暗区在 z0、+1 贴合 LD 的中心及略偏左分布，中心 3×3 为 66、54 HU，A 为 74、59，B 为 78、66。C 在右侧回升区的改变较小，斜行亮影仍能追踪；A 次之，B 的低谷更浅，三版外围纹理接近。"
+    },
+    {
+      "anon_id": "593A7CB2",
+      "choice": "A",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "将原选 B 改为 A。A 保留 z0 至 +2 中心渐暗和上方逐渐变窄的实质带，外围较 B 少碎点；B 使小亮暗边更锯齿，C 更平滑，但 −2 至 −1 的亮暗过渡及 +2 核心较浅。A 在保留低值走向和邻接界面之间较平衡。"
+    },
+    {
+      "anon_id": "B76C453D",
+      "choice": "B",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "保留原选 B。A 在 −1 的中心把谷底抬到 104 HU，B、C 为 98、97 HU，后两者保留暗谷较好。C 在 0 至 +2 还较大范围地提高左下亮段；如 z0 左 3、下 3 格为 A150、B158、C166 HU。该亮段在 LD 本来就亮，不把它认作新生连接；B 与 C 的谷底近似，但 B 对旁行亮段及 +2 周缘的附带强调较少。"
+    },
+    {
+      "anon_id": "88189E70",
+      "choice": "A",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "将原选 C 改为 A。A 能在 −2 至 +1 跟踪实质内的亮、暗分带，且器官边缘清楚；B 强化许多细碎斑点，使分带难连续辨认；C 使暗纹和两侧亮纹之间的差别趋浅。三版边缘本身位置一致。"
+    },
+    {
+      "anon_id": "1D8FAA0F",
+      "choice": "A",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "将原选 C 改为 A。A 在 0、+1、+2 的中心 5×5 为 45、38、45 HU，B 为 49、46、49，C 为 48、44、46。A 较好保留 LD 所示局部低谷，B 明显抹平，C 虽留下细纹但把低值打散。三者大轮廓随层内移一致。"
+    },
+    {
+      "anon_id": "D8E3AE35",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "保留原选 B。A、B 对暗纹的显示略强，C 较平滑，B 的小颗粒略多。+1 处中心 5×5 均值 A62、B61、C64 HU，三者均部分压浅 LD 低谷，未见哪版可靠改变其延续、中心或邻近轮廓。"
+    },
+    {
+      "anon_id": "3BBFEDF0",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "保留原选 B。B 的亮暗碎纹最显，C 最平滑，A 介于其间。三版的 −2 斜线、+1 邻近亮点及实质边缘均能辨认。中心在相邻层的深浅近似，细纹不足以可靠区分是否保留了一条额外分界。"
+    },
+    {
+      "anon_id": "3B24FEF6",
+      "choice": "A",
+      "confidence": "medium",
+      "reliable_difference": true,
+      "rationale": "保留原选 A。A 在 −1、0 的中心为 88、74 HU，左 3 格仍有 110、93 HU，保留向边缘方向先回升的台阶；B 中心为 98、89，C 为 94、84 HU，均使中心较浅，尤其 B 在 z0 削弱了中心与左侧过渡的差别。三者外围及骨性轮廓近似。"
+    },
+    {
+      "anon_id": "AC589473",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "保留原选 A。A 最均匀，B、C 有较多细斜纹，但中心五层的局部均值相近，器官边缘及原有线状走向均保留。没有跨层证据表明其中一版可改善中心辨认。"
+    }
+  ]
+}

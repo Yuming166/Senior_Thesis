@@ -1,0 +1,13 @@
+﻿arm,diagnosis,reference,tp,fn,sensitivity,gained_vs_raw,lost_vs_raw
+raw,Benign cyst,3,0,3,0.0,,
+raw,Cancer (metastasis),20,5,15,0.25,,
+raw,Focal fat/focal fatty sparing,3,0,3,0.0,,
+raw,Hemangioma,3,1,2,0.3333333333333333,,
+raw,Post op/Post RFA defect,1,0,1,0.0,,
+raw,Vascular - Perfusion defect,1,0,1,0.0,,
+routine,Benign cyst,3,3,0,1.0,L067_4|L067_5|L143_2,
+routine,Cancer (metastasis),20,12,8,0.6,L143_3|L192_3|L192_4|L291_3|L291_4|L291_5|L506_2,
+routine,Focal fat/focal fatty sparing,3,0,3,0.0,,
+routine,Hemangioma,3,2,1,0.6666666666666666,L096_3,
+routine,Post op/Post RFA defect,1,0,1,0.0,,
+routine,Vascular - Perfusion defect,1,0,1,0.0,,

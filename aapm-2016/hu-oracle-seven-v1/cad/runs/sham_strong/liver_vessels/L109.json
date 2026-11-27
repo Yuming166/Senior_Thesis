@@ -1,0 +1,13 @@
+{
+  "arm": "sham_strong",
+  "model": "liver_vessels",
+  "case": "L109",
+  "execution": "reuse",
+  "input_nifti_sha256": "41697eeeacdbf7d1e8a1f4538c5b97acbd009c2efd62f247d690b5ad8549db8f",
+  "mask_sha256": "dad401f7f9aae847e76928ce85fc5761f6fe3bde764d43b6dc7704ce3e9931ee",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_vessels/L109.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_vessels/L109.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T11:22:35+0800"
+}

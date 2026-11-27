@@ -1,0 +1,97 @@
+{
+  "raw": {
+    "slab_sha256": "10638944b5358a194e81ad456395ae95ae0c33fa6a53c7ee5354c979eb3a70d7",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 219.57142857142858,
+        "y": 274.2857142857143,
+        "area_px": 7
+      }
+    ]
+  },
+  "baseline": {
+    "slab_sha256": "c552928cb12f54da405d6ae8acfb9a68deda194259af9a446ac4e372afee0fca",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 159.5,
+        "y": 271.5,
+        "area_px": 4
+      },
+      {
+        "x": 210.6875,
+        "y": 284.765625,
+        "area_px": 64
+      },
+      {
+        "x": 220.85906040268458,
+        "y": 275.751677852349,
+        "area_px": 149
+      }
+    ]
+  },
+  "single": {
+    "slab_sha256": "e78f0dd0afbe152365c3ac5cfd6fd56bbfb0c7698dbd1efe5f68b367f1a45b21",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 159.5,
+        "y": 271.5,
+        "area_px": 4
+      },
+      {
+        "x": 210.6875,
+        "y": 284.765625,
+        "area_px": 64
+      },
+      {
+        "x": 220.85906040268458,
+        "y": 275.751677852349,
+        "area_px": 149
+      }
+    ]
+  },
+  "multi_strong": {
+    "slab_sha256": "c552928cb12f54da405d6ae8acfb9a68deda194259af9a446ac4e372afee0fca",
+    "identical_input_to": "baseline",
+    "components": [
+      {
+        "x": 159.5,
+        "y": 271.5,
+        "area_px": 4
+      },
+      {
+        "x": 210.6875,
+        "y": 284.765625,
+        "area_px": 64
+      },
+      {
+        "x": 220.85906040268458,
+        "y": 275.751677852349,
+        "area_px": 149
+      }
+    ]
+  },
+  "multi_review": {
+    "slab_sha256": "8c256b11cb31e18e6adb1a011b16c669ed1a1849b28cce701ea363f9a64287c0",
+    "identical_input_to": null,
+    "components": [
+      {
+        "x": 159.5,
+        "y": 271.5,
+        "area_px": 4
+      },
+      {
+        "x": 210.6875,
+        "y": 284.765625,
+        "area_px": 64
+      },
+      {
+        "x": 220.85906040268458,
+        "y": 275.751677852349,
+        "area_px": 149
+      }
+    ]
+  }
+}

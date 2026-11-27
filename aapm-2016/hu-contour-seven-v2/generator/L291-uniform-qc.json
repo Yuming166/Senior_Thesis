@@ -1,0 +1,133 @@
+{
+  "case": "L291",
+  "arm": "uniform",
+  "storage": "joint generated volume",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/generator/L291-uniform.nii.gz",
+  "output_sha256": "dc43a10e8654aabd5a61e6667ae1164a148ec8f83ae1361496ed5930da1888c3",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L291-baseline.nii.gz",
+  "baseline_sha256": "854f549f5eb18a1e6e146a9ff8e51443be482eae29d7d2ffc3ae68b0c0bf16ae",
+  "actions": 6,
+  "site_actions": {
+    "L291_3@target": "new",
+    "L291_3@sham": "new",
+    "L291_5@target": "new",
+    "L291_5@sham": "new",
+    "L291_8@target": "new",
+    "L291_8@sham": "new"
+  },
+  "uniform_rule_sha256": "3c876dca1a3c59b0e096957a174d54ed5516cdd24bdbb5b4a7f874694f40e2c5",
+  "selection_sha256": null,
+  "changed_voxels": 10605,
+  "max_abs_delta_hu": 18,
+  "changed_voxels_outside_control_support": 0,
+  "per_plane": [
+    {
+      "z": 158,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1297,
+      "new_field_absmax_hu": 16.34400749206543,
+      "changed_voxels": 854
+    },
+    {
+      "z": 159,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1376,
+      "new_field_absmax_hu": 14.816130638122559,
+      "changed_voxels": 851
+    },
+    {
+      "z": 160,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1358,
+      "new_field_absmax_hu": 17.260957717895508,
+      "changed_voxels": 787
+    },
+    {
+      "z": 161,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1378,
+      "new_field_absmax_hu": 15.777844429016113,
+      "changed_voxels": 819
+    },
+    {
+      "z": 162,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1445,
+      "new_field_absmax_hu": 16.712556838989258,
+      "changed_voxels": 900
+    },
+    {
+      "z": 194,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 720,
+      "new_field_absmax_hu": 16.732309341430664,
+      "changed_voxels": 425
+    },
+    {
+      "z": 195,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 746,
+      "new_field_absmax_hu": 15.598873138427734,
+      "changed_voxels": 417
+    },
+    {
+      "z": 196,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 763,
+      "new_field_absmax_hu": 10.942442893981934,
+      "changed_voxels": 441
+    },
+    {
+      "z": 197,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 791,
+      "new_field_absmax_hu": 13.190351486206055,
+      "changed_voxels": 485
+    },
+    {
+      "z": 198,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 765,
+      "new_field_absmax_hu": 18.498506546020508,
+      "changed_voxels": 459
+    },
+    {
+      "z": 217,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1377,
+      "new_field_absmax_hu": 13.73302936553955,
+      "changed_voxels": 815
+    },
+    {
+      "z": 218,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1397,
+      "new_field_absmax_hu": 13.403371810913086,
+      "changed_voxels": 788
+    },
+    {
+      "z": 219,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1407,
+      "new_field_absmax_hu": 13.712617874145508,
+      "changed_voxels": 802
+    },
+    {
+      "z": 220,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1492,
+      "new_field_absmax_hu": 14.693740844726562,
+      "changed_voxels": 877
+    },
+    {
+      "z": 221,
+      "same_seed_baseline_bitwise_equal": true,
+      "new_requested_field_voxels": 1460,
+      "new_field_absmax_hu": 17.572980880737305,
+      "changed_voxels": 885
+    }
+  ],
+  "method_sha256": "2e4fc469a653e9ae288f97ab9457687175c32d8a96fb2d4cc5ff0196e7f995f1",
+  "input_geometry_verified": true,
+  "old_uses_exact_v3_limits": true
+}

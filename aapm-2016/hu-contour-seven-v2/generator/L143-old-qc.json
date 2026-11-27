@@ -1,0 +1,84 @@
+{
+  "case": "L143",
+  "variant": "guided",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "baseline_sha256": "91dcdc37f232dfcd073b20fd2b49c126beaf79834c4fdd335c817d284f684a5b",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "actions": 2,
+  "actions_by_tier": {
+    "protect": 2,
+    "weak": 0
+  },
+  "requested_z": [
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "replayed_z": [
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "per_plane": [
+    {
+      "z": 68,
+      "support_voxels": 522,
+      "changed_voxels": 369,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 69,
+      "support_voxels": 522,
+      "changed_voxels": 358,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 70,
+      "support_voxels": 522,
+      "changed_voxels": 369,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 71,
+      "support_voxels": 522,
+      "changed_voxels": 358,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 72,
+      "support_voxels": 522,
+      "changed_voxels": 370,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    }
+  ],
+  "support_voxels": 2610,
+  "changed_voxels": 1824,
+  "by_tier_changed_voxels": {
+    "protect_only": 1824,
+    "weak_only": 0,
+    "overlap": 0
+  },
+  "changed_voxels_outside_control_support": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0,
+  "last_prediction_before_final_control_changed_voxels_on_support": 2602,
+  "max_abs_delta_hu": 8,
+  "mean_abs_delta_on_support_hu": 3.081992337164751,
+  "bg_outside_control_byte_identical": true,
+  "same_seed_and_checkpoint_verified_on_all_guided_slices": true,
+  "identical_affine_and_voxel_grid_to_ld": true,
+  "output_sha256": "6c124029a73d76bcac19bcd9d55a11499749ce2b64a95234abd66073f9a20376",
+  "arm": "old",
+  "storage": "full generated volume",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/generator/L143-old.nii.gz"
+}

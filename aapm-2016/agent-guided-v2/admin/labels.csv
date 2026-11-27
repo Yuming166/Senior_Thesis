@@ -1,0 +1,5 @@
+alias,lesion,x,y,radius,diagnosis,status,z_offset_mm,shape
+U1,L106_1,118.7543,229.4935,10.9832,Metastasis-Medullary thyroid,verified_center,0,circle
+U2,,,,,Normal,reference_normal,0,
+U3,L057_1,169.4026,280.0977,14.2848,Hemangioma,verified_center,0,circle
+U4,L061_1,194.6733,263.3894,12.7492,Metastasis-Cholangiocarcinoma,verified_center,0,circle

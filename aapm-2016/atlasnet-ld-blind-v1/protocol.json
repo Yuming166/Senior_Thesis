@@ -1,0 +1,30 @@
+{
+  "question": "10 full-volume low-dose AAPM training cases without lesion-coordinate input; liver lesion candidates only",
+  "cases": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "frozen_model": "AbdomenAtlas/AtlasNet, tumor model, fold_all/checkpoint_final.pth",
+  "model_revision": "2c8842f024dc7c38a0827b7a41cf14ee185ad1c4",
+  "preregistration_time": "2026-11-21T15:04:15+08:00",
+  "primary_budget_per_volume": 5,
+  "candidate_policy": "Rank all distinct native hard liver-lesion regions (26-connected) by maximum liver lesion probability. Fill only vacant slots with spatially separated 3D probability peaks in the predicted liver, 10 mm exclusion. No reference input, enhancement, existing detector, training or per-case adjustment.",
+  "supplementary_analysis": "Count separately all thresholded native connected components and probability-only fillers; these analyses do not change main K=5.",
+  "matching": "Original fixed per-patient one-to-one matching: XY within annotated radius, axial distance <= max(3, min(8, radius_mm)); normalized cost, Hungarian assignment.",
+  "outcomes": [
+    "31 official findings including cases with zero lesions",
+    "per-patient unmatched candidates",
+    "L291_1 and L291_3 as two distinct matched candidates",
+    "all annotated cysts, including L067_4, separate from tumors",
+    "two primary candidates may match the two L291 lesions even if probability-only, so also report distinct official hard components"
+  ],
+  "lock": "Blind inference and extraction first; do not open official reference or run reference analysis until the complete ten-case candidate manifest exists and verifies."
+}

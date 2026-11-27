@@ -1,0 +1,18 @@
+{
+  "schedules": {
+    "warmup": 240,
+    "compare": 480
+  },
+  "images": {
+    "fit_fidelity": {
+      "L109": "58da88bb05c6947004fefdc7983ba487974d8fa5cd0b571a5280e2ae2f09bb42",
+      "L286": "ceaea683ae28ca3fed368784542c8e70c0de9b16c5b4f954796966534ec4f17f",
+      "L310": "a8f74b691640341e96f0084fdd25b2bfdd632069970141e3392a4aed06301723"
+    },
+    "fit_task": {
+      "L109": "3ade4eca6dea981a655f43d4e553be5370f17bdb96bd0271815b95192a647ade",
+      "L286": "4afd8f8f538d27dd3a744d0a323a7846bc3cd9822573317868192957858c7bcf",
+      "L310": "5f631cb00924e2f08977711baa7ea18ea23f6df4105c75796c4eeac5abd13bcd"
+    }
+  }
+}

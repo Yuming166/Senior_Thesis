@@ -1,0 +1,27 @@
+{
+  "case": "L221",
+  "arm": "fidelity_time",
+  "input_hash": "b2a21e3d3a2ce8affec4a34b5bad56af0721eaf0bbd181f3bd714e63a8a3620a",
+  "mask_hash": "b903bb5231ee03d95d7674b1224a660dae34cff375a38a0b8d42dac68dc40b1f",
+  "candidates": [
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0001",
+      "x": 100.60975609756098,
+      "y": 272.5243902439024,
+      "z_mm": -69.25,
+      "volume_mm3": 201.873779296875
+    },
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0002",
+      "x": 115.0,
+      "y": 263.8333333333333,
+      "z_mm": -69.25,
+      "volume_mm3": 16.14990234375
+    }
+  ],
+  "model_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07"
+}

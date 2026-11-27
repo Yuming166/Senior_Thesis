@@ -1,0 +1,103 @@
+{
+  "case": "L143",
+  "threshold": 0.5754687786102295,
+  "calibration": "L143 held out, fixed threshold from the other 9 low-dose patients for every arm.",
+  "edited_instances": [
+    128,
+    129,
+    130,
+    131
+  ],
+  "target": "L143_3",
+  "matching": "Five blind full-volume candidates, one-to-one variable cylinder reference matching.",
+  "detector_checkpoint_sha256": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+  "arms": [
+    {
+      "arm": "raw",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": null
+    },
+    {
+      "arm": "quant1",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": 0.2994123697280884
+    },
+    {
+      "arm": "quant2",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": null
+    },
+    {
+      "arm": "fb1",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": null
+    },
+    {
+      "arm": "repeat1",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": null
+    },
+    {
+      "arm": "fb2",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": 0.208823561668396
+    },
+    {
+      "arm": "repeat2",
+      "calls": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "target_hit": 0,
+      "hit_ids": "L143_1",
+      "target_score": 0.33231040835380554
+    },
+    {
+      "arm": "routine",
+      "calls": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "target_hit": 1,
+      "hit_ids": "L143_1|L143_2|L143_3",
+      "target_score": 0.9999552965164185
+    }
+  ],
+  "qc_pass": {
+    "fb1": true,
+    "repeat1": true,
+    "fb2": true,
+    "repeat2": true
+  },
+  "selection_sha256_at_open": "b1d576a419ea5a5f6a0f81ecfcb7cb2304411405792a1a111e061918ed535086"
+}

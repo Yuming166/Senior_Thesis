@@ -1,0 +1,14 @@
+{
+  "source": "https://www.cancerimagingarchive.net/wp-content/uploads/LDCT-and-Projection-Data_Clinical_v08_20261109.zip",
+  "parent_zip_bytes": 97761827,
+  "source_member": "LDCT-and-Projection-Data_Clinical_v08_20261109/CR_Abdomen_v4 2026_07_21.zip",
+  "source_crc32": "e789816f",
+  "member_bytes": 59556680,
+  "sha256": "e7843b7ad3d02b7f68ac5a5393dd0d3986e765d823d012d3ae2b5973e52889a2",
+  "https_transfer_bytes_this_run": 46974516,
+  "resumed_bytes": 12582912,
+  "clinical_workbooks": [
+    "CR_Abdomen_v4 2026_07_21/Abdomen_v11 2026.xlsx"
+  ],
+  "screenshot_count": 361
+}

@@ -1,0 +1,48 @@
+﻿case,lesion,kind,diagnosis,radius_mm,weak_center_only
+L057,L057_1,verified_non_malignant,Focal Fat/ focal fatty sparing,2.9222894335937504,True
+L057,L057_2,metastasis,Cancer (metastasis),4.5,True
+L057,L057_3,verified_non_malignant,Benign Cyst,2.4,True
+L071,L071_1,metastasis,Cancer (metastasis),3.523699609375,True
+L071,L071_2,metastasis,Cancer (metastasis),2.80121875,True
+L071,L071_3,metastasis,Cancer (metastasis),2.4,True
+L071,L071_4,metastasis,Cancer (metastasis),2.4,True
+L071,L071_5,verified_non_malignant,Focal Fat/ focal fatty sparing,2.9924253906250002,True
+L071,L071_6,metastasis,Cancer (metastasis),2.449596875,True
+L077,L077_1,metastasis,Cancer (metastasis),4.5,True
+L077,L077_2,metastasis,Cancer (metastasis),2.4,True
+L077,L077_3,verified_non_malignant,Focal Fat/ focal fatty sparing,4.5,True
+L077,L077_4,metastasis,Cancer (metastasis),3.57571328125,True
+L077,L077_5,metastasis,Cancer (metastasis),4.132601171875001,True
+L077,L077_6,metastasis,Cancer (metastasis),4.5,True
+L077,L077_7,metastasis,Cancer (metastasis),2.4,True
+L150,L150_1,metastasis,Cancer (metastasis),2.6136859375000006,True
+L150,L150_2,metastasis,Cancer (metastasis),3.0535054687500005,True
+L150,L150_3,metastasis,Cancer (metastasis),4.5,True
+L150,L150_4,metastasis,Cancer (metastasis),2.402026171875,True
+L150,L150_5,metastasis,Cancer (metastasis),3.0985195312500005,True
+L150,L150_6,metastasis,Cancer (metastasis),4.5,True
+L175,L175_1,metastasis,Cancer (metastasis),2.80121875,True
+L175,L175_2,metastasis,Cancer (metastasis),2.7175843750000004,True
+L175,L175_3,metastasis,Cancer (metastasis),2.4,True
+L175,L175_4,metastasis,Cancer (metastasis),2.4,True
+L175,L175_5,metastasis,Cancer (metastasis),4.5,True
+L203,L203_1,metastasis,Cancer (metastasis),2.4124804687500006,True
+L203,L203_2,metastasis,Cancer (metastasis),4.5,True
+L203,L203_3,metastasis,Cancer (metastasis),2.86470013671875,True
+L203,L203_4,metastasis,Cancer (metastasis),2.4,True
+L203,L203_5,verified_non_malignant,Hemangioma,4.5,True
+L210,L210_1,metastasis,Cancer (metastasis),3.8966812500000003,True
+L210,L210_2,metastasis,Cancer (metastasis),2.4,True
+L210,L210_3,metastasis,Cancer (metastasis),3.5391125000000003,True
+L210,L210_4,metastasis,Cancer (metastasis),4.5,True
+L229,L229_1,metastasis,Cancer (metastasis),3.7125000000000004,True
+L229,L229_2,metastasis,Cancer (metastasis),2.4,True
+L229,L229_3,metastasis,Cancer (metastasis),2.4,True
+L229,L229_4,metastasis,Cancer (metastasis),2.4,True
+L273,L273_1,metastasis,Cancer (metastasis),2.55943359375,True
+L273,L273_2,metastasis,Cancer (metastasis),2.9435935546875003,True
+L273,L273_3,verified_non_malignant,Focal Fat/ focal fatty sparing,3.592187500000001,True
+L299,L299_1,verified_non_malignant,Focal Fat/ focal fatty sparing,3.3672929296875003,True
+L299,L299_2,metastasis,Cancer (metastasis),2.99514466796875,True
+L299,L299_3,metastasis,Cancer (metastasis),3.8523095703125,True
+L299,L299_4,verified_non_malignant,Benign Cyst,2.4,True

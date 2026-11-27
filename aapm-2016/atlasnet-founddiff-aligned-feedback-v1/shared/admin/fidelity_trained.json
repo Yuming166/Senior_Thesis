@@ -1,0 +1,8 @@
+{
+  "arm": "fidelity",
+  "updates": 300,
+  "update_seconds": 3.729213771177456,
+  "feedback_calls": 0,
+  "weight_sha256": "66fba451cda67ca483484b962144a5cff087f9193d1915984c99d6eae869de1f",
+  "paired_reference_in_training_only": true
+}

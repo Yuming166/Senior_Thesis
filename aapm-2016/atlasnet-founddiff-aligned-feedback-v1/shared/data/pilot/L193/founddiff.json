@@ -1,0 +1,8 @@
+{
+  "case": "L193",
+  "sha256": "e8fb4b676c5d551f61f02343af7a0eda48275f2dfe5ea5fe4fcc1eedafc21226",
+  "ld_sha256": "67c6d6d30c3b06d0e6ad702684d44f944a0ed7cfc5da13fde54b97ce1d04462e",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "input_only": "low-dose CT in native HU",
+  "instance_metadata_source": "low"
+}

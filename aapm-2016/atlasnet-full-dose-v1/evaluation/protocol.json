@@ -1,0 +1,23 @@
+{
+  "frozen": "2026-11-21T09:30:09.802214+00:00",
+  "precondition": "Both cohorts frozen before any full-dose scoring. Raw, routine-dose arms each have original frozen five-candidate rule and use independent native coordinates.",
+  "primary": "Highest shared empirically attainable total unmatched count <=10 across ten scans; at that count use most one-to-one hits. Equal scores included together. Maximum-cardinality then minimum normalized distance matching recomputed at each threshold.",
+  "secondary": "Within each dose train threshold on nine other cases for <=9 unmatched calls, maximize hits, then unmatched count, then threshold. Apply to held-out patient and report actual FP burden.",
+  "prior_seven": [
+    "L067_4",
+    "L067_5",
+    "L096_3",
+    "L143_4",
+    "L291_3",
+    "L291_5",
+    "L291_8"
+  ],
+  "sha256": {
+    "atlasnet-full-dose-v1/evaluation/evaluate_doses.py": "1a5570731b442da7e1c96671dd623874bec6b6a77f3dbb2624ef0c243b434beb",
+    "atlasnet-lopo-enhance-v1/compare_lesions.py": "61f1c9047155f431866e5664dfe4f1eb34119c67832d928cee7e3f0fe5817c59",
+    "atlasnet-lopo-head-v1/evaluation/evaluate.py": "b846fbe1b85a6120196309cb14e9817dfe05abf021b8f4d518ade82a550fd195",
+    "atlasnet-ld-blind-v1/candidates/frozen.json": "61b02b169ee6f5c2d82f8bdd76732c0bf5ae364ebb2e63331174d579837f26db",
+    "detectors-full-v1/results/17处低剂量全漏_常规剂量复测.csv": "ae3122e3f4236933878c6c5e9d5a5fa50db0856e9ef795e568fe31db77abdfb8",
+    "hu-oracle-seven-v1/evaluation/七处逐病灶命中.csv": "c6383dd5eba69ca24c048a2a7ab6f4554c612ce4816b9f082fe8188677bbfb7a"
+  }
+}

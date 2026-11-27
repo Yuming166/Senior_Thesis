@@ -1,0 +1,34 @@
+[
+  {
+    "arm": "ref1",
+    "file": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/outputs/ref1.png",
+    "original": "/home/ymgao/.codex/generated_images/01a1d4ec-7cc7-7d91-a022-ff716ccd64cb/exec-539eaee6-7aca-4e41-b3bd-ed22e332a9d5.png",
+    "prompt": "protocol/reference.txt",
+    "prompt_sha256": "183ebb08067516116fa37700a44387e478f277bdec02e9b7e6d309cdb58d86d9",
+    "png_sha256": "c0b17b654c00915efedf276782c44682f74f524ad02b2f0bd8ca3741dcde5b1e"
+  },
+  {
+    "arm": "ref2",
+    "file": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/outputs/ref2.png",
+    "original": "/home/ymgao/.codex/generated_images/01a1d4ec-7cc7-7d91-a022-ff716ccd64cb/exec-ff1ecad4-4930-4eda-931c-447e1d83134f.png",
+    "prompt": "protocol/reference.txt",
+    "prompt_sha256": "183ebb08067516116fa37700a44387e478f277bdec02e9b7e6d309cdb58d86d9",
+    "png_sha256": "2de0adff317723c4718c1dd2f756b974fb91cb5e22f35a227c5400420aa4d1ea"
+  },
+  {
+    "arm": "quant1",
+    "file": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/outputs/quant1.png",
+    "original": "/home/ymgao/.codex/generated_images/01a1d4ec-7cc7-7d91-a022-ff716ccd64cb/exec-03a86e2e-5ab2-4ac9-a615-fa31f2ff9a2a.png",
+    "prompt": "protocol/quantitative.txt",
+    "prompt_sha256": "a96d2d23cde4ca2693cf72870f02561cdb7785e79b75af52c719c3cda4fd6bb9",
+    "png_sha256": "4ed3e8844ea8dd0068a3d6a6d0590f1d8b88ed3a598335aa55790d29e279c273"
+  },
+  {
+    "arm": "quant2",
+    "file": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/outputs/quant2.png",
+    "original": "/home/ymgao/.codex/generated_images/01a1d4ec-7cc7-7d91-a022-ff716ccd64cb/exec-443c4ec6-ac5b-4476-8494-04dc5699937d.png",
+    "prompt": "protocol/quantitative.txt",
+    "prompt_sha256": "a96d2d23cde4ca2693cf72870f02561cdb7785e79b75af52c719c3cda4fd6bb9",
+    "png_sha256": "bf5c46b09748a98eb69771061f7eb8f4b0dbfd51f6ce7cca8522737bd7da628c"
+  }
+]

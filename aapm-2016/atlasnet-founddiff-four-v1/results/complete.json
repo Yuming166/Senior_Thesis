@@ -1,0 +1,12 @@
+{
+  "threshold": 0.5754687786102295,
+  "candidate_receipt_sha256": "7a310c7dd5344f92faa7c30121c08247e638b139581cca2a97aeb211ff9c6632",
+  "files": {
+    "AtlasNet候选和报警位置.csv": "0118efd4add3d4d64d111ede17696400cf7a3b9514e2420c363fee22bd43c1cf",
+    "逐灶检测对照.csv": "75fbf7f7015c7a0e2c600988ebd3bccbd89f887ebe3e97cf27903e2f6692051e",
+    "四层HU差与局部噪声.csv": "ffa82f3fe22f01d12693c8a0db6c1d6a71b70b58d56e1532440991d216e53f16",
+    "整卷病灶匹配.csv": "78c1be17b01f847e48f74f4f8fbe36222fa4dffeeac7a87581b896831d450100",
+    "组别汇总.csv": "033cf7651ef4c33ac222c64f11bd080f32b815a57d882c7af4bda70306b65844",
+    "FoundDiff四处病灶对照报告.txt": "52fa0f145dd91c444022412ff81f236a8ab2040b5616b408edfc76f498936b03"
+  }
+}

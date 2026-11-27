@@ -1,0 +1,332 @@
+{
+  "evaluated_utc": "2026-11-21T08:52:08.476620+00:00",
+  "protocol_sha256": "2f3edc4fc2f385913067b480f4a593ac171e68cd71d4fa06f07df49b182567f5",
+  "fusion_oof_sha256": "10288bbc34b09c146a47479fa4630fc9215c9ebca3d49c7b9835bd4ff36cb8d8",
+  "fusion_manifest_sha256": "8229ae2c942e75ce1ded0afec6be1a21e3239cbf0d9cebd2b03d5dffe2b0a692",
+  "prior_oof_sha256": "24f46baed33fc7326a594bca2b1d4ba2fa811d5b1d5bb62ff5560b7df490e4ec",
+  "reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "native_candidate_sha256": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+  "outer_training_patient_and_reference_id_sets_verified": 10,
+  "inner_training_id_sets_verified": 45,
+  "unchanged_coordinates_and_previous_scores": 50,
+  "geometry": {
+    "patients": 10,
+    "references": 31,
+    "candidates": 50,
+    "patients_without_reference": [
+      "L109",
+      "L333"
+    ],
+    "enumerated_patient_subsets": 320,
+    "tp_ceiling": 8,
+    "full_set_matches": {
+      "L067-H0001": "L067_1",
+      "L096-H0001": "L096_1",
+      "L143-H0001": "L143_1",
+      "L192-P0001": "L192_4",
+      "L286-H0001": "L286_1",
+      "L291-P0003": "L291_1",
+      "L310-H0001": "L310_1",
+      "L506-H0001": "L506_1"
+    },
+    "cyst_eligible": {
+      "L067_4": [],
+      "L067_5": [],
+      "L143_2": []
+    }
+  },
+  "comparisons": {
+    "pooled_10": {
+      "nominal_fp": 10,
+      "models": {
+        "baseline": {
+          "threshold": 0.57021164894104,
+          "calls": 16,
+          "tp": 6,
+          "fp": 10,
+          "fn": 25,
+          "fp_per_scan": 1.0,
+          "sensitivity": 0.1935483870967742,
+          "precision": 0.375,
+          "hits": "L067_1|L096_1|L143_1|L286_1|L310_1|L506_1"
+        },
+        "head": {
+          "threshold": 0.6690555532859681,
+          "calls": 15,
+          "tp": 5,
+          "fp": 10,
+          "fn": 26,
+          "fp_per_scan": 1.0,
+          "sensitivity": 0.16129032258064516,
+          "precision": 0.3333333333333333,
+          "hits": "L096_1|L143_1|L286_1|L310_1|L506_1"
+        },
+        "fusion": {
+          "threshold": 0.5755103927208437,
+          "calls": 15,
+          "tp": 5,
+          "fp": 10,
+          "fn": 26,
+          "fp_per_scan": 1.0,
+          "sensitivity": 0.16129032258064516,
+          "precision": 0.3333333333333333,
+          "hits": "L096_1|L143_1|L286_1|L310_1|L506_1"
+        }
+      },
+      "changes": {
+        "head_vs_baseline": {
+          "gained": [],
+          "lost": [
+            "L067_1"
+          ]
+        },
+        "fusion_vs_baseline": {
+          "gained": [],
+          "lost": [
+            "L067_1"
+          ]
+        },
+        "fusion_vs_head": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    },
+    "pooled_5": {
+      "nominal_fp": 5,
+      "models": {
+        "baseline": {
+          "threshold": 0.7784809470176697,
+          "calls": 11,
+          "tp": 6,
+          "fp": 5,
+          "fn": 25,
+          "fp_per_scan": 0.5,
+          "sensitivity": 0.1935483870967742,
+          "precision": 0.5454545454545454,
+          "hits": "L067_1|L096_1|L143_1|L286_1|L310_1|L506_1"
+        },
+        "head": {
+          "threshold": 0.8530596315154839,
+          "calls": 9,
+          "tp": 4,
+          "fp": 5,
+          "fn": 27,
+          "fp_per_scan": 0.5,
+          "sensitivity": 0.12903225806451613,
+          "precision": 0.4444444444444444,
+          "hits": "L096_1|L143_1|L310_1|L506_1"
+        },
+        "fusion": {
+          "threshold": 0.7330778253060312,
+          "calls": 10,
+          "tp": 5,
+          "fp": 5,
+          "fn": 26,
+          "fp_per_scan": 0.5,
+          "sensitivity": 0.16129032258064516,
+          "precision": 0.5,
+          "hits": "L096_1|L143_1|L286_1|L310_1|L506_1"
+        }
+      },
+      "changes": {
+        "head_vs_baseline": {
+          "gained": [],
+          "lost": [
+            "L067_1",
+            "L286_1"
+          ]
+        },
+        "fusion_vs_baseline": {
+          "gained": [],
+          "lost": [
+            "L067_1"
+          ]
+        },
+        "fusion_vs_head": {
+          "gained": [
+            "L286_1"
+          ],
+          "lost": []
+        }
+      }
+    },
+    "pooled_20": {
+      "nominal_fp": 20,
+      "models": {
+        "baseline": {
+          "threshold": 0.0768222063779831,
+          "calls": 27,
+          "tp": 7,
+          "fp": 20,
+          "fn": 24,
+          "fp_per_scan": 2.0,
+          "sensitivity": 0.22580645161290322,
+          "precision": 0.25925925925925924,
+          "hits": "L067_1|L096_1|L143_1|L192_4|L286_1|L310_1|L506_1"
+        },
+        "head": {
+          "threshold": 0.4265368362988656,
+          "calls": 27,
+          "tp": 7,
+          "fp": 20,
+          "fn": 24,
+          "fp_per_scan": 2.0,
+          "sensitivity": 0.22580645161290322,
+          "precision": 0.25925925925925924,
+          "hits": "L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1"
+        },
+        "fusion": {
+          "threshold": 0.27571203005073264,
+          "calls": 26,
+          "tp": 6,
+          "fp": 20,
+          "fn": 25,
+          "fp_per_scan": 2.0,
+          "sensitivity": 0.1935483870967742,
+          "precision": 0.23076923076923078,
+          "hits": "L067_1|L096_1|L143_1|L286_1|L310_1|L506_1"
+        }
+      },
+      "changes": {
+        "head_vs_baseline": {
+          "gained": [
+            "L291_1"
+          ],
+          "lost": [
+            "L067_1"
+          ]
+        },
+        "fusion_vs_baseline": {
+          "gained": [],
+          "lost": [
+            "L192_4"
+          ]
+        },
+        "fusion_vs_head": {
+          "gained": [
+            "L067_1"
+          ],
+          "lost": [
+            "L192_4",
+            "L291_1"
+          ]
+        }
+      }
+    },
+    "pooled_42": {
+      "nominal_fp": 42,
+      "models": {
+        "baseline": {
+          "threshold": 0.0065388246439397335,
+          "calls": 50,
+          "tp": 8,
+          "fp": 42,
+          "fn": 23,
+          "fp_per_scan": 4.2,
+          "sensitivity": 0.25806451612903225,
+          "precision": 0.16,
+          "hits": "L067_1|L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1"
+        },
+        "head": {
+          "threshold": 0.038617550001115435,
+          "calls": 50,
+          "tp": 8,
+          "fp": 42,
+          "fn": 23,
+          "fp_per_scan": 4.2,
+          "sensitivity": 0.25806451612903225,
+          "precision": 0.16,
+          "hits": "L067_1|L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1"
+        },
+        "fusion": {
+          "threshold": 0.0066153923980891705,
+          "calls": 50,
+          "tp": 8,
+          "fp": 42,
+          "fn": 23,
+          "fp_per_scan": 4.2,
+          "sensitivity": 0.25806451612903225,
+          "precision": 0.16,
+          "hits": "L067_1|L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1"
+        }
+      },
+      "changes": {
+        "head_vs_baseline": {
+          "gained": [],
+          "lost": []
+        },
+        "fusion_vs_baseline": {
+          "gained": [],
+          "lost": []
+        },
+        "fusion_vs_head": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    },
+    "training_calibrated": {
+      "nominal_fp": 10,
+      "models": {
+        "baseline": {
+          "threshold": "",
+          "calls": 16,
+          "tp": 6,
+          "fp": 10,
+          "fn": 25,
+          "fp_per_scan": 1.0,
+          "sensitivity": 0.1935483870967742,
+          "precision": 0.375,
+          "hits": "L067_1|L096_1|L143_1|L286_1|L310_1|L506_1"
+        },
+        "head": {
+          "threshold": "",
+          "calls": 19,
+          "tp": 7,
+          "fp": 12,
+          "fn": 24,
+          "fp_per_scan": 1.2,
+          "sensitivity": 0.22580645161290322,
+          "precision": 0.3684210526315789,
+          "hits": "L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1"
+        },
+        "fusion": {
+          "threshold": "",
+          "calls": 18,
+          "tp": 5,
+          "fp": 13,
+          "fn": 26,
+          "fp_per_scan": 1.3,
+          "sensitivity": 0.16129032258064516,
+          "precision": 0.2777777777777778,
+          "hits": "L096_1|L143_1|L286_1|L310_1|L506_1"
+        }
+      },
+      "changes": {
+        "head_vs_baseline": {
+          "gained": [
+            "L192_4",
+            "L291_1"
+          ],
+          "lost": [
+            "L067_1"
+          ]
+        },
+        "fusion_vs_baseline": {
+          "gained": [],
+          "lost": [
+            "L067_1"
+          ]
+        },
+        "fusion_vs_head": {
+          "gained": [],
+          "lost": [
+            "L192_4",
+            "L291_1"
+          ]
+        }
+      }
+    }
+  }
+}

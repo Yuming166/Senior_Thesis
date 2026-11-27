@@ -1,0 +1,20 @@
+{
+  "code": {
+    "base_measure.py": "6835b76b3bc6e58d97e232762427cf07390983304d17d9c310900e9659acbc77",
+    "flood.cpp": "2f307580f38fa199ce7eabe98155672da9ffa10a65927dee20a71855971748d2",
+    "admin/flood.so": "6d7a6efb7abc87f231772f73e1cb47a42ed31248868cee0e78cf9b15e1703e1a",
+    "vessel_measure.py": "f41280b55a4e81faa9f5047cafe65af3612ffc7a550d45c0cf7bd2658d27d4d5",
+    "prepare.py": "1df23a08b4576d750148a05d259bb349b448b67120f74fc5d3d11a3ea46fac4a",
+    "reader_rules.txt": "9c0fcc8eea5dd5c8d9d2b4d539b85b3bcce257c58471238ba3605baefda9dba0",
+    "method.txt": "57a0d38b2e1509083c2dbc98c1482b98a96a524990b6616b6c7c46ee8ae5a460",
+    "freeze.py": "108500eea2bb3e8bb6cae58347978074e97e24cdc7fe6fa71fc829467b039a84"
+  },
+  "prior": {
+    "decision_lock.json": "bd53fba4d4b7130f352524aa302ca127c3c69a88a24903b4fe3f70012cd1135d",
+    "locked_decisions.json": "37df01a136eaec709671092d2a40c846c93b32c071f9cdbad0722b703819aeaa",
+    "decoded_actions.json": "11d28d9eb43a4b41310f79b94adfccc5e32eb439a34b0e7dc3b6a68e47e18d08",
+    "admin/map.json": "398da9b336f2608dc28fd9983ebb855354e1d662b2d3ede29d08518aaa996349",
+    "admin/materials.json": "2607ddb8611bdbce8b135a63c40eb605c4189b0fe2fe47b963dde29d080a7749",
+    "admin/coordinates.json": "eb6e0b66482e4533e4aaa0e94744e873014c14d3dc42e45a829d80e06e4f9cc6"
+  }
+}

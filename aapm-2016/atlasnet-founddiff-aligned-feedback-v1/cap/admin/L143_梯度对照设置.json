@@ -1,0 +1,15 @@
+{
+  "case": "L143",
+  "lesion": "L143_2",
+  "patch": "lesion_region/L143/261/168/119",
+  "warmup": 3,
+  "updates_per_arm": 9,
+  "ratio_cap": 1.0,
+  "old_task_weight": 0.08,
+  "reader_windows": 12,
+  "reader_mirrors": 8,
+  "baseline_logit": -9.381696701049805,
+  "scope_matched_logit": 5.961495876312256,
+  "same_init_and_optimizer_state": true,
+  "known_location_training_only": true
+}

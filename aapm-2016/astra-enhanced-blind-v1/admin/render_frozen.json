@@ -1,0 +1,85 @@
+{
+  "files_sha256": {
+    "code/prompt.txt": "894aafe803f9a4cb4a95fd37fa6671a51fb156e71caf014c2865ae614c6bcde9",
+    "code/schema.json": "91d2c84b3b61f75d4c12235717f248f518e716a8db590c52a024460afc7b39cc",
+    "code/prepare_packets.py": "9901b596f5bd35cd5dccd94aa447fb846ac2ce9ae5e7b2ad1a243065d36830f8",
+    "admin/mapping.json": "2192cfa5e7e6f807fca661e8754e0f1d9e8b6b5d6d2d00712e552d193d1b21a4",
+    "admin/arm_packets.json": "78d9d8ac235cd481be86cf568eb02f25bee958bc321994b17d8f02e28c337388",
+    "admin/plan.json": "b5889b4ec5d64dcb29eda2b635b3a242b2b335734c48e8ca8e4d95c2488404b8"
+  },
+  "sources": {
+    "raw": {
+      "nifti_sha256": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+      "source": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L143.nii"
+    },
+    "routine": {
+      "nifti_sha256": "ca90ca2b727b2ea691c519eb06af2137a374e74c79dbd101084c271e71f97cad",
+      "source": "/mnt/data/ymgao/aapm-2016/detectors-full-v1/ct/L143.nii"
+    },
+    "quant1": {
+      "nifti_sha256": "095f8a8b8a14c4aa4eae64638f7cb0f3d28800845683ad3b431c795358b3a691",
+      "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/reconstruction/quant1/ct/L143.nii",
+      "changed_planes_vs_raw": [
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    "quant2": {
+      "nifti_sha256": "3826005f278044c4a4d88e1f04929e81e437833326488efa4ef140d652d8628f",
+      "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/reconstruction/quant2/ct/L143.nii",
+      "changed_planes_vs_raw": [
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    "fb1": {
+      "nifti_sha256": "81d4329c1046c0d94dadd040b53a279cad654015566cd6922224282a9d53b8ad",
+      "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/reconstruction/fb1/ct/L143.nii",
+      "changed_planes_vs_raw": [
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    "fb2": {
+      "nifti_sha256": "4945e61310d51d71f625139b495163835f134bef8db0021abd7a941167cc5548",
+      "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/reconstruction/fb2/ct/L143.nii",
+      "changed_planes_vs_raw": [
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    "repeat1": {
+      "nifti_sha256": "83bbbf4c308cec660689fdf12029df7ad6a2db0d9d8a650c5021c739cef4a63f",
+      "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/reconstruction/repeat1/ct/L143.nii",
+      "changed_planes_vs_raw": [
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    "repeat2": {
+      "nifti_sha256": "ec1af442832bc50ca4a67b732b840d166c3bd8a30d32217b47e583ace97cb5e2",
+      "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/reconstruction/repeat2/ct/L143.nii",
+      "changed_planes_vs_raw": [
+        128,
+        129,
+        130,
+        131
+      ]
+    }
+  },
+  "packet_count": 20,
+  "covered_planes": 234,
+  "raw_check": "Every newly rendered raw JPEG is byte-identical to original blind read.",
+  "geometry": "34 scored planes per slab; one plane on either side as context, clipped at volume ends. Every plane is shown at 512 native pixels before model ingestion, liver window WL70 WW180, 3x3 sheets. All arms have same slabs. Images are the registered, windowed CT fed to AtlasNet.",
+  "sharing": "Byte-identical 230 native planes shared across raw and six enhanced volumes. Fresh reads only, no previous candidate reuse. Each full-dose slab independently rendered and read."
+}

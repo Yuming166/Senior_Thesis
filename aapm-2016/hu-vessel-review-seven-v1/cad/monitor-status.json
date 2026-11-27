@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "full_volume_counts": {
+    "review/liver_lesions": 10,
+    "review/liver_vessels": 10,
+    "review/clip_universal": 10
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scenes": 720,
+  "actions": 2880,
+  "patients": 10,
+  "conditions": [
+    "empty",
+    "nodules",
+    "vessel"
+  ],
+  "all_center_equal": 240,
+  "equal_proposals": 240,
+  "max_change_HU": 99.4434,
+  "max_beyond7_HU": 0.4974,
+  "max_beyond12_HU": 0.0275,
+  "max_beyond20_HU": 0.0,
+  "avg_beyond7_HU": 0.002335,
+  "scene_hash": "d51093afca6004f0cfd91b9e53b5f388143c5081570e28dcfb1a8ced76e20c29",
+  "result_hash": "75a430300471c301b02c220f5a7f715ef9fb7bb3166c7ce974feb370e2edc16f",
+  "salt": "loc-evidence-v2-paired-primary-1"
+}

@@ -1,0 +1,4 @@
+﻿k,candidates,tp,fp,fn,recall,fp_per_case,cysts_matched,cysts_total,pair_both_distinct,gained_from_previous_k,lost_from_previous_k
+5,50,8,42,23,0.25806451612903225,4.2,,3,0,,
+10,100,10,90,21,0.3225806451612903,9.0,,3,0,L096_3|L506_2,
+20,200,12,188,19,0.3870967741935484,18.8,L143_2,3,0,L143_2|L143_3,

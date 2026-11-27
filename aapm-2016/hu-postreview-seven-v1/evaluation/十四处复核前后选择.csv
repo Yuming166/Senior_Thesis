@@ -1,0 +1,15 @@
+﻿位置编号,位置类别,复核前,复核后,是否更改,匿名编号
+L067_4,sham,base,new,1,B2EE09C1
+L067_4,target,new,new,0,3B24FEF6
+L067_5,sham,old,old,0,FC98D95B
+L067_5,target,new,new,0,4FC1F099
+L096_3,sham,base,base,0,AC589473
+L096_3,target,old,old,0,B76C453D
+L143_4,sham,old,old,0,D8E3AE35
+L143_4,target,old,new,1,1D8FAA0F
+L291_3,sham,base,base,0,7E3AD556
+L291_3,target,new,new,0,F3A8139E
+L291_5,sham,old,new,1,F86E00B1
+L291_5,target,base,new,1,88189E70
+L291_8,sham,old,old,0,3BBFEDF0
+L291_8,target,old,new,1,593A7CB2

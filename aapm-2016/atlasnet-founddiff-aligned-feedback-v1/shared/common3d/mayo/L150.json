@@ -1,0 +1,84 @@
+{
+  "case": "L150",
+  "points": [
+    {
+      "lesion": "L150_1",
+      "xyz": [
+        87.45597696437713,
+        73.31658766822936,
+        63.265822784810126
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.6136859375000006,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L150_2",
+      "xyz": [
+        130.1154372977672,
+        38.46580981206425,
+        75.31645569620254
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 3.0535054687500005,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L150_3",
+      "xyz": [
+        41.61247131772243,
+        89.68575159766742,
+        69.29113924050633
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L150_4",
+      "xyz": [
+        69.27784023427174,
+        56.51194602442201,
+        88.87341772151899
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.402026171875,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L150_5",
+      "xyz": [
+        60.10679248694405,
+        78.26760009620396,
+        87.36708860759494
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 3.0985195312500005,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L150_6",
+      "xyz": [
+        59.69301109912448,
+        68.12650710409532,
+        99.41772151898735
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Cancer (metastasis)"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "5aa46dafefdf3cafe756e0cdf4efcfee271bb7858264ad94e3b3cddec429f430",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "e0bbc0b21bcabc1dbc71cca57593a796428a801a57e6a0d0b84463a6ab410f1a",
+    "founddiff": "8107e1524b2eb9814c3d40cc941a575f30d6d3d56b01f1c876a9d911077cff29",
+    "fidelity": "8552e35baca6c81ec1e1d38f583ca78e861b715c2d15aefd0730748d25f09423"
+  }
+}

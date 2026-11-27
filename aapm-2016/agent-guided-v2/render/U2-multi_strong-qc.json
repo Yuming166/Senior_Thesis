@@ -1,0 +1,89 @@
+{
+  "alias": "U2",
+  "variant": "multi_strong",
+  "input_sha256": "42bd8034abbfec5de138a048492661234fc99220ef3e435edde5acd6e6291b0d",
+  "output_sha256": "d37ec2d5e561777cac9af397e716944bcfecec97ac2f01795771b4a60c0d0db6",
+  "control_sha256": "508afe0910b49d5b3027f906671efe0c24f23f0adf5ebbc1e97f96b35c7c6ec6",
+  "method_lock_sha256": "71d42f7236f1791c12c6ab7896f457ab74476476575f13f4aa26f2480217cb17",
+  "geometry": {
+    "reported_spacing_z_mm": [
+      2.0
+    ],
+    "pixel_spacing_x_y_mm": [
+      0.9765625,
+      0.9765625
+    ],
+    "z_geometry_supplied": true
+  },
+  "planes": [
+    {
+      "relative_plane": -2,
+      "seed": 1630830397,
+      "reviewed_pixels": 0,
+      "changed_pixels": 0,
+      "max_absolute_delta_hu": 0.0,
+      "off_support_changed_pixels": 0,
+      "max_off_support_delta_hu": 0.0,
+      "max_bound_overshoot_hu": 0.0,
+      "pixels_moving_away_or_past_source": 0,
+      "mean_absolute_delta_hu_on_support": null,
+      "off_support_bitwise_identical": true
+    },
+    {
+      "relative_plane": -1,
+      "seed": 3941024036,
+      "reviewed_pixels": 0,
+      "changed_pixels": 0,
+      "max_absolute_delta_hu": 0.0,
+      "off_support_changed_pixels": 0,
+      "max_off_support_delta_hu": 0.0,
+      "max_bound_overshoot_hu": 0.0,
+      "pixels_moving_away_or_past_source": 0,
+      "mean_absolute_delta_hu_on_support": null,
+      "off_support_bitwise_identical": true
+    },
+    {
+      "relative_plane": 0,
+      "seed": 3971588368,
+      "reviewed_pixels": 0,
+      "changed_pixels": 0,
+      "max_absolute_delta_hu": 0.0,
+      "off_support_changed_pixels": 0,
+      "max_off_support_delta_hu": 0.0,
+      "max_bound_overshoot_hu": 0.0,
+      "pixels_moving_away_or_past_source": 0,
+      "mean_absolute_delta_hu_on_support": null,
+      "off_support_bitwise_identical": true
+    },
+    {
+      "relative_plane": 1,
+      "seed": 589805272,
+      "reviewed_pixels": 0,
+      "changed_pixels": 0,
+      "max_absolute_delta_hu": 0.0,
+      "off_support_changed_pixels": 0,
+      "max_off_support_delta_hu": 0.0,
+      "max_bound_overshoot_hu": 0.0,
+      "pixels_moving_away_or_past_source": 0,
+      "mean_absolute_delta_hu_on_support": null,
+      "off_support_bitwise_identical": true
+    },
+    {
+      "relative_plane": 2,
+      "seed": 2834598081,
+      "reviewed_pixels": 0,
+      "changed_pixels": 0,
+      "max_absolute_delta_hu": 0.0,
+      "off_support_changed_pixels": 0,
+      "max_off_support_delta_hu": 0.0,
+      "max_bound_overshoot_hu": 0.0,
+      "pixels_moving_away_or_past_source": 0,
+      "mean_absolute_delta_hu_on_support": null,
+      "off_support_bitwise_identical": true
+    }
+  ],
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "torch": "2.8.0+cu128",
+  "cudnn": 91002
+}

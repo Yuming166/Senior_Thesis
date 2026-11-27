@@ -1,0 +1,7 @@
+diagnosis,reference,liver_lesions,liver_vessels,clip_universal,astra,sol
+Benign cyst,3,0,0,1,0,0
+Cancer (metastasis),20,8,5,9,7,5
+Focal fat/focal fatty sparing,3,0,0,0,0,0
+Hemangioma,3,1,1,1,1,1
+Post op/Post RFA defect,1,0,0,0,0,0
+Vascular - Perfusion defect,1,0,0,1,0,0

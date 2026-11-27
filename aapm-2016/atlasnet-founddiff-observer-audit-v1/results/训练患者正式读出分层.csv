@@ -1,0 +1,12 @@
+﻿case,lesion,diagnosis,raw,founddiff,routine
+L067,L067_1,Hemangioma,1,1,1
+L067,L067_2,Hemangioma,0,0,0
+L067,L067_3,Post op/Post RFA defect,0,0,0
+L067,L067_4,Benign cyst,0,0,1
+L067,L067_5,Benign cyst,0,0,1
+L143,L143_1,Cancer (metastasis),1,1,1
+L143,L143_2,Benign cyst,0,0,1
+L143,L143_3,Cancer (metastasis),0,1,1
+L143,L143_4,Cancer (metastasis),0,0,0
+L286,L286_1,Cancer (metastasis),1,1,1
+L310,L310_1,Cancer (metastasis),1,1,1

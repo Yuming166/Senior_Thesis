@@ -1,0 +1,8 @@
+{
+  "files": {
+    "interface_逐灶对照.csv": "e8cf3c8de83bca3935bfa7bb319a763c3926981a9ec1a7a8508bf9caa7b1410f",
+    "interface_所有参考命中.csv": "3a0bee880741e6dce3ba9e0b42a439a6b4cb49a7ef363e5507263eb258771b3b",
+    "interface_所有候选.csv": "a78b74044c3e12ee7d7efffdf4bfc9c6c6b3ac5900ca52aec977f453ae1484d9"
+  },
+  "candidates_sha256": "746e7c98907c799c411db71ca0c726433c0e3e77f4bae779a37101e8712c1d63"
+}

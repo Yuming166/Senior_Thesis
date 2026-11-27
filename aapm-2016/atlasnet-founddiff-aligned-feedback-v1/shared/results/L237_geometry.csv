@@ -1,0 +1,3 @@
+﻿case,lesion,diagnosis,split,workbook_x,workbook_y,workbook_z,workbook_radius,matched,native_x,native_y,native_z,dicom_instance,z_mm,marker_to_workbook_mm,correlation,next_plane_margin,inliers,registration_error_px,marker_angular_coverage,reason
+L237,L237_1,Benign Cyst,train,113.5,231.0,43,4.03113,True,119.28158070514101,231.5505771534083,97,43,-224.85,4.310429906330452,0.9806222946749117,0.011973588552036785,448,0.54201494669105,8,screen marker used; official viewer differs
+L237,L237_2,Focal Fat/ focal fatty sparing,train,114.81,204.23,40,9.13,True,120.70125908660783,204.62972656782736,100,40,-215.85,4.382472012627685,0.982028234651325,0.02547231681591089,491,0.5291849380108127,8,screen marker used; official viewer differs

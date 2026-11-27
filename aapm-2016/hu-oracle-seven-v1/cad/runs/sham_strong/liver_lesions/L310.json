@@ -1,0 +1,13 @@
+{
+  "arm": "sham_strong",
+  "model": "liver_lesions",
+  "case": "L310",
+  "execution": "reuse",
+  "input_nifti_sha256": "25e3590cc905ca6695c7ac36e6ffa2835b77bd12cffbb571dab2fa23c668d9db",
+  "mask_sha256": "eeab0cc3ef3c1011c4e665c5fe5b77a1aab7e47ea4440021c88541d08b5cbe6a",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_lesions/L310.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_lesions/L310.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T11:22:35+0800"
+}

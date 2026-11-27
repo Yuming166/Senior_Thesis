@@ -1,0 +1,30 @@
+{
+  "case": "L221",
+  "arm": "selective",
+  "weights_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07",
+  "input_sha256": "f52ab979348ae628dfc192251de8e397796afdf79860df51847e0d0658dfb31e",
+  "existing_default_mask_matched": false,
+  "correction_location_used": false,
+  "candidates": [
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0001",
+      "x": 107.26153846153846,
+      "y": 268.62307692307695,
+      "z_mm": -69.25,
+      "volume_mm3": 359.3353271484375,
+      "score": 4.2650532722473145
+    },
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0002",
+      "x": 306.5,
+      "y": 192.5,
+      "z_mm": -69.25,
+      "volume_mm3": 8.074951171875,
+      "score": -0.09397558122873306
+    }
+  ]
+}

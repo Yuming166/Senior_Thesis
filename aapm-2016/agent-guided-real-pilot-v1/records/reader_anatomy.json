@@ -1,0 +1,76 @@
+{
+  "reader": "anatomy / independent blinded read",
+  "inputs": "Only A/B anonymous low-dose five-plane images and their HU arrays. Reviewed original images, also used mild in-plane averaging for comparison and sampled original HU.",
+  "coordinate_system": "original 512 by 512, x right, y down; plane index -2 through +2 in 2 mm steps. Radius is an approximate in-plane extent.",
+  "cases": {
+    "A": {
+      "summary": "一个可重复的肝实质内低密度焦点。另有一个肝缘高密度点，性质不同。",
+      "candidates": [
+        {
+          "x": 170,
+          "y": 163,
+          "radius_mm": 9.0,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "classification": "strong",
+          "action": "保护",
+          "cross_plane_evidence": "五层均呈独立、近圆低密度区，中心仅轻微移动，未见连接管道。固定中心半径6像素圆形均值按层为31、32、23、18、25 HU，14–20像素背景环为75、72、65、64、71 HU。",
+          "alternative": "低强化血管横断面亦可低密度；当前五层所见无明显管状延伸或分支。仅针对可见性，不定性。"
+        },
+        {
+          "x": 302,
+          "y": 180,
+          "radius_mm": 3.0,
+          "planes": [
+            -1,
+            0,
+            1
+          ],
+          "classification": "mimic",
+          "action": "保守",
+          "cross_plane_evidence": "肝左缘与邻近软组织交界有细小锐利高密度点。半径3像素圆形均值从−1至+1层为345、549、292 HU，在两端层降至约61及66 HU。",
+          "alternative": "局灶钙质或邻近高密度物与部分容积效应。保留高密度点，不计作肝内软组织目标。"
+        }
+      ]
+    },
+    "B": {
+      "summary": "未发现具有持续占位形态的肝实质焦点。前部可见多发很低密度的点、短线；后部有较亮的血管样结构。",
+      "candidates": [
+        {
+          "x": 255,
+          "y": 171,
+          "radius_mm": 3.5,
+          "planes": [
+            -2,
+            -1,
+            0
+          ],
+          "classification": "mimic",
+          "action": "保护",
+          "cross_plane_evidence": "代表性小黑点在−2、−1及0层逐层缩小。同中心半径3像素均值为−184、−119、9 HU，至+1、+2层升至77、97 HU。−2及−1层局部最低达−660、−430 HU。相邻肝内另有走向相近的点线状低密度结构。",
+          "alternative": "与含气管道的横截面或局部部分容积相符，不能由这五层指定其管道来源。应保留这种真实低密度细节，但不作为实质占位提交。"
+        },
+        {
+          "x": 208,
+          "y": 239,
+          "radius_mm": 5.0,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1
+          ],
+          "classification": "mimic",
+          "action": "保守",
+          "cross_plane_evidence": "肝后内侧的高密度椭圆断面沿肝缘延续，与附近走行一致的较亮线状结构相邻。原图半径4像素均值按前四层为146、151、149、134 HU；末层亮区偏离固定中心。",
+          "alternative": "肝内强化血管斜切伴边界部分容积，五层不足以确定血管命名。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿case,arm,lesion,diagnosis,hit_top5,hit_top50,best_eligible_rank,best_eligible_score,native_probability_in_annotation,fixed_threshold,unmatched_top5,unmatched_top50,all_top5_hits
+L160,founddiff,L160_3,Cancer (metastasis),1,1,5,0.9805806875228882,0.9805806875228882,0.5754687786102295,4,6,L160_3
+L160,response_300,L160_3,Cancer (metastasis),0,0,7,0.46189650893211365,0.46189650893211365,0.5754687786102295,4,5,L160_1
+L160,multi_mech_local,L160_3,Cancer (metastasis),0,1,8,0.8054792284965515,0.8054792284965515,0.5754687786102295,5,7,
+L160,multi_mech_outer,L160_3,Cancer (metastasis),0,1,6,0.7478001117706299,0.7478001117706299,0.5754687786102295,4,5,L160_1

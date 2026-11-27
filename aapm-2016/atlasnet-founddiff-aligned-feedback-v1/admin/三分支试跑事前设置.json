@@ -1,0 +1,15 @@
+{
+  "case": "L143",
+  "lesion": "L143_2",
+  "roi": "lesion_region/L143/261/168/119",
+  "role": "recovery_positive_known_cyst",
+  "same_eligibility_for_B_C": true,
+  "warmup_steps": 20,
+  "steps_per_arm": 3,
+  "paired_feedback_reference": 5.961774826049805,
+  "aligned_baseline": -9.381138801574707,
+  "old_observer_reference": -4.368134021759033,
+  "taper": "same for all arms",
+  "patient_grouping": "previous train split, one training patient only",
+  "formal_variant_used_for_eligibility": "scope-matched replacement formally found L143_2, FoundDiff did not"
+}

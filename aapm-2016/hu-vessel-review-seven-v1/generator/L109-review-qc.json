@@ -1,0 +1,19 @@
+{
+  "case": "L109",
+  "arm": "review",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L109-baseline.nii.gz",
+  "baseline_sha256": "de7f8ced0d47bc956ee20d6c0b9566b54dfde8f0a8c271144b4d29db4c529858",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/generator/L109-review.nii.gz",
+  "selection_sha256": null,
+  "site_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "method_sha256": "336d59fd386c39e9ce9499ff4e605c83b067c2e196319c8cf869b83218c6bce9",
+  "changed_voxels_outside_control_support": 0,
+  "changed_voxels": 0,
+  "max_abs_delta_hu": 0,
+  "site_actions": {},
+  "sites": [],
+  "storage": "fully identical to source volume",
+  "identity_source": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L109-baseline.nii.gz",
+  "actions": 0,
+  "output_sha256": "de7f8ced0d47bc956ee20d6c0b9566b54dfde8f0a8c271144b4d29db4c529858"
+}

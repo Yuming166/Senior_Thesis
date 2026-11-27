@@ -1,0 +1,156 @@
+﻿comparison,target_fp_per_scan,pid,lesion,diagnosis,baseline_hit,head_hit,change,baseline_candidate,head_candidate,eligible_candidates
+pooled_matched_1.0,1.0,L067,L067_1,Hemangioma,1,0,lost,L067-H0001,,L067-H0001
+pooled_matched_1.0,1.0,L067,L067_2,Hemangioma,0,0,neither,,,
+pooled_matched_1.0,1.0,L067,L067_3,Post op/Post RFA defect,0,0,neither,,,
+pooled_matched_1.0,1.0,L067,L067_4,Benign cyst,0,0,neither,,,
+pooled_matched_1.0,1.0,L067,L067_5,Benign cyst,0,0,neither,,,
+pooled_matched_1.0,1.0,L096,L096_1,Cancer (metastasis),1,1,retained,L096-H0001,L096-H0001,L096-H0001|L096-H0002
+pooled_matched_1.0,1.0,L096,L096_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L096,L096_3,Hemangioma,0,0,neither,,,
+pooled_matched_1.0,1.0,L096,L096_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L096,L096_5,Vascular - Perfusion defect,0,0,neither,,,
+pooled_matched_1.0,1.0,L143,L143_1,Cancer (metastasis),1,1,retained,L143-H0001,L143-H0001,L143-H0001|L143-P0001
+pooled_matched_1.0,1.0,L143,L143_2,Benign cyst,0,0,neither,,,
+pooled_matched_1.0,1.0,L143,L143_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L143,L143_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L192,L192_1,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L192,L192_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L192,L192_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L192,L192_4,Cancer (metastasis),0,0,neither,,,L192-P0001
+pooled_matched_1.0,1.0,L192,L192_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L286,L286_1,Cancer (metastasis),1,1,retained,L286-H0001,L286-H0001,L286-H0001
+pooled_matched_1.0,1.0,L291,L291_1,Cancer (metastasis),0,0,neither,,,L291-P0003
+pooled_matched_1.0,1.0,L291,L291_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L291,L291_3,Cancer (metastasis),0,0,neither,,,L291-P0003
+pooled_matched_1.0,1.0,L291,L291_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L291,L291_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_1.0,1.0,L291,L291_6,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_1.0,1.0,L291,L291_7,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_1.0,1.0,L291,L291_8,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_1.0,1.0,L310,L310_1,Cancer (metastasis),1,1,retained,L310-H0001,L310-H0001,L310-H0001
+pooled_matched_1.0,1.0,L506,L506_1,Cancer (metastasis),1,1,retained,L506-H0001,L506-H0001,L506-H0001|L506-P0001
+pooled_matched_1.0,1.0,L506,L506_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L067,L067_1,Hemangioma,1,0,lost,L067-H0001,,L067-H0001
+pooled_matched_0.5,0.5,L067,L067_2,Hemangioma,0,0,neither,,,
+pooled_matched_0.5,0.5,L067,L067_3,Post op/Post RFA defect,0,0,neither,,,
+pooled_matched_0.5,0.5,L067,L067_4,Benign cyst,0,0,neither,,,
+pooled_matched_0.5,0.5,L067,L067_5,Benign cyst,0,0,neither,,,
+pooled_matched_0.5,0.5,L096,L096_1,Cancer (metastasis),1,1,retained,L096-H0001,L096-H0001,L096-H0001|L096-H0002
+pooled_matched_0.5,0.5,L096,L096_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L096,L096_3,Hemangioma,0,0,neither,,,
+pooled_matched_0.5,0.5,L096,L096_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L096,L096_5,Vascular - Perfusion defect,0,0,neither,,,
+pooled_matched_0.5,0.5,L143,L143_1,Cancer (metastasis),1,1,retained,L143-H0001,L143-H0001,L143-H0001|L143-P0001
+pooled_matched_0.5,0.5,L143,L143_2,Benign cyst,0,0,neither,,,
+pooled_matched_0.5,0.5,L143,L143_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L143,L143_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L192,L192_1,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L192,L192_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L192,L192_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L192,L192_4,Cancer (metastasis),0,0,neither,,,L192-P0001
+pooled_matched_0.5,0.5,L192,L192_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L286,L286_1,Cancer (metastasis),1,0,lost,L286-H0001,,L286-H0001
+pooled_matched_0.5,0.5,L291,L291_1,Cancer (metastasis),0,0,neither,,,L291-P0003
+pooled_matched_0.5,0.5,L291,L291_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L291,L291_3,Cancer (metastasis),0,0,neither,,,L291-P0003
+pooled_matched_0.5,0.5,L291,L291_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L291,L291_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_0.5,0.5,L291,L291_6,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_0.5,0.5,L291,L291_7,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_0.5,0.5,L291,L291_8,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_0.5,0.5,L310,L310_1,Cancer (metastasis),1,1,retained,L310-H0001,L310-H0001,L310-H0001
+pooled_matched_0.5,0.5,L506,L506_1,Cancer (metastasis),1,1,retained,L506-H0001,L506-H0001,L506-H0001|L506-P0001
+pooled_matched_0.5,0.5,L506,L506_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L067,L067_1,Hemangioma,1,0,lost,L067-H0001,,L067-H0001
+pooled_matched_2.0,2.0,L067,L067_2,Hemangioma,0,0,neither,,,
+pooled_matched_2.0,2.0,L067,L067_3,Post op/Post RFA defect,0,0,neither,,,
+pooled_matched_2.0,2.0,L067,L067_4,Benign cyst,0,0,neither,,,
+pooled_matched_2.0,2.0,L067,L067_5,Benign cyst,0,0,neither,,,
+pooled_matched_2.0,2.0,L096,L096_1,Cancer (metastasis),1,1,retained,L096-H0001,L096-H0001,L096-H0001|L096-H0002
+pooled_matched_2.0,2.0,L096,L096_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L096,L096_3,Hemangioma,0,0,neither,,,
+pooled_matched_2.0,2.0,L096,L096_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L096,L096_5,Vascular - Perfusion defect,0,0,neither,,,
+pooled_matched_2.0,2.0,L143,L143_1,Cancer (metastasis),1,1,retained,L143-H0001,L143-H0001,L143-H0001|L143-P0001
+pooled_matched_2.0,2.0,L143,L143_2,Benign cyst,0,0,neither,,,
+pooled_matched_2.0,2.0,L143,L143_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L143,L143_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L192,L192_1,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L192,L192_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L192,L192_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L192,L192_4,Cancer (metastasis),1,1,retained,L192-P0001,L192-P0001,L192-P0001
+pooled_matched_2.0,2.0,L192,L192_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L286,L286_1,Cancer (metastasis),1,1,retained,L286-H0001,L286-H0001,L286-H0001
+pooled_matched_2.0,2.0,L291,L291_1,Cancer (metastasis),0,1,gained,,L291-P0003,L291-P0003
+pooled_matched_2.0,2.0,L291,L291_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L291,L291_3,Cancer (metastasis),0,0,neither,,,L291-P0003
+pooled_matched_2.0,2.0,L291,L291_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L291,L291_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_2.0,2.0,L291,L291_6,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_2.0,2.0,L291,L291_7,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_2.0,2.0,L291,L291_8,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_2.0,2.0,L310,L310_1,Cancer (metastasis),1,1,retained,L310-H0001,L310-H0001,L310-H0001
+pooled_matched_2.0,2.0,L506,L506_1,Cancer (metastasis),1,1,retained,L506-H0001,L506-H0001,L506-H0001|L506-P0001
+pooled_matched_2.0,2.0,L506,L506_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L067,L067_1,Hemangioma,1,1,retained,L067-H0001,L067-H0001,L067-H0001
+pooled_matched_4.2,4.2,L067,L067_2,Hemangioma,0,0,neither,,,
+pooled_matched_4.2,4.2,L067,L067_3,Post op/Post RFA defect,0,0,neither,,,
+pooled_matched_4.2,4.2,L067,L067_4,Benign cyst,0,0,neither,,,
+pooled_matched_4.2,4.2,L067,L067_5,Benign cyst,0,0,neither,,,
+pooled_matched_4.2,4.2,L096,L096_1,Cancer (metastasis),1,1,retained,L096-H0001,L096-H0001,L096-H0001|L096-H0002
+pooled_matched_4.2,4.2,L096,L096_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L096,L096_3,Hemangioma,0,0,neither,,,
+pooled_matched_4.2,4.2,L096,L096_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L096,L096_5,Vascular - Perfusion defect,0,0,neither,,,
+pooled_matched_4.2,4.2,L143,L143_1,Cancer (metastasis),1,1,retained,L143-H0001,L143-H0001,L143-H0001|L143-P0001
+pooled_matched_4.2,4.2,L143,L143_2,Benign cyst,0,0,neither,,,
+pooled_matched_4.2,4.2,L143,L143_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L143,L143_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L192,L192_1,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L192,L192_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L192,L192_3,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L192,L192_4,Cancer (metastasis),1,1,retained,L192-P0001,L192-P0001,L192-P0001
+pooled_matched_4.2,4.2,L192,L192_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L286,L286_1,Cancer (metastasis),1,1,retained,L286-H0001,L286-H0001,L286-H0001
+pooled_matched_4.2,4.2,L291,L291_1,Cancer (metastasis),1,1,retained,L291-P0003,L291-P0003,L291-P0003
+pooled_matched_4.2,4.2,L291,L291_2,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L291,L291_3,Cancer (metastasis),0,0,neither,,,L291-P0003
+pooled_matched_4.2,4.2,L291,L291_4,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L291,L291_5,Cancer (metastasis),0,0,neither,,,
+pooled_matched_4.2,4.2,L291,L291_6,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_4.2,4.2,L291,L291_7,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_4.2,4.2,L291,L291_8,Focal fat/focal fatty sparing,0,0,neither,,,
+pooled_matched_4.2,4.2,L310,L310_1,Cancer (metastasis),1,1,retained,L310-H0001,L310-H0001,L310-H0001
+pooled_matched_4.2,4.2,L506,L506_1,Cancer (metastasis),1,1,retained,L506-H0001,L506-H0001,L506-H0001|L506-P0001
+pooled_matched_4.2,4.2,L506,L506_2,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L067,L067_1,Hemangioma,1,0,lost,L067-H0001,,L067-H0001
+training_calibrated_1.0,1.0,L067,L067_2,Hemangioma,0,0,neither,,,
+training_calibrated_1.0,1.0,L067,L067_3,Post op/Post RFA defect,0,0,neither,,,
+training_calibrated_1.0,1.0,L067,L067_4,Benign cyst,0,0,neither,,,
+training_calibrated_1.0,1.0,L067,L067_5,Benign cyst,0,0,neither,,,
+training_calibrated_1.0,1.0,L096,L096_1,Cancer (metastasis),1,1,retained,L096-H0001,L096-H0001,L096-H0001|L096-H0002
+training_calibrated_1.0,1.0,L096,L096_2,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L096,L096_3,Hemangioma,0,0,neither,,,
+training_calibrated_1.0,1.0,L096,L096_4,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L096,L096_5,Vascular - Perfusion defect,0,0,neither,,,
+training_calibrated_1.0,1.0,L143,L143_1,Cancer (metastasis),1,1,retained,L143-H0001,L143-H0001,L143-H0001|L143-P0001
+training_calibrated_1.0,1.0,L143,L143_2,Benign cyst,0,0,neither,,,
+training_calibrated_1.0,1.0,L143,L143_3,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L143,L143_4,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L192,L192_1,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L192,L192_2,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L192,L192_3,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L192,L192_4,Cancer (metastasis),0,1,gained,,L192-P0001,L192-P0001
+training_calibrated_1.0,1.0,L192,L192_5,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L286,L286_1,Cancer (metastasis),1,1,retained,L286-H0001,L286-H0001,L286-H0001
+training_calibrated_1.0,1.0,L291,L291_1,Cancer (metastasis),0,1,gained,,L291-P0003,L291-P0003
+training_calibrated_1.0,1.0,L291,L291_2,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L291,L291_3,Cancer (metastasis),0,0,neither,,,L291-P0003
+training_calibrated_1.0,1.0,L291,L291_4,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L291,L291_5,Cancer (metastasis),0,0,neither,,,
+training_calibrated_1.0,1.0,L291,L291_6,Focal fat/focal fatty sparing,0,0,neither,,,
+training_calibrated_1.0,1.0,L291,L291_7,Focal fat/focal fatty sparing,0,0,neither,,,
+training_calibrated_1.0,1.0,L291,L291_8,Focal fat/focal fatty sparing,0,0,neither,,,
+training_calibrated_1.0,1.0,L310,L310_1,Cancer (metastasis),1,1,retained,L310-H0001,L310-H0001,L310-H0001
+training_calibrated_1.0,1.0,L506,L506_1,Cancer (metastasis),1,1,retained,L506-H0001,L506-H0001,L506-H0001|L506-P0001
+training_calibrated_1.0,1.0,L506,L506_2,Cancer (metastasis),0,0,neither,,,

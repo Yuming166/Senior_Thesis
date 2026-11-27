@@ -1,0 +1,2 @@
+﻿case,lesion,diagnosis,split,workbook_x,workbook_y,workbook_z,workbook_radius,matched,native_x,native_y,native_z,dicom_instance,z_mm,marker_to_workbook_mm,correlation,next_plane_margin,inliers,registration_error_px,marker_angular_coverage,reason
+L006,L006_1,Benign Cyst,train,193.0,206.5,27,4.272,True,208.00861738095614,202.46810354495082,118,97,-291.75,11.53414738547567,0.9654474447804129,0.022558687201673866,267,0.5718572947437219,8,screen marker used; official viewer differs

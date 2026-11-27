@@ -1,0 +1,16 @@
+﻿case,arm,hits,unmatched,detected_lesions
+L205,raw,3,2,L205_1|L205_2|L205_3
+L205,founddiff,3,6,L205_1|L205_2|L205_3
+L205,legacy,3,7,L205_1|L205_2|L205_3
+L205,fidelity,3,7,L205_1|L205_2|L205_3
+L205,detection_sft,3,7,L205_1|L205_2|L205_3
+L554,raw,0,9,
+L554,founddiff,0,2,
+L554,legacy,0,1,
+L554,fidelity,0,2,
+L554,detection_sft,0,2,
+L581,raw,2,4,L581_1|L581_2
+L581,founddiff,2,3,L581_1|L581_2
+L581,legacy,2,3,L581_1|L581_2
+L581,fidelity,2,3,L581_1|L581_2
+L581,detection_sft,2,3,L581_1|L581_2

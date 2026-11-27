@@ -1,0 +1,170 @@
+[
+  {
+    "case": "L291",
+    "id": "L291_3",
+    "place": "target",
+    "anon_id": "C76B2356",
+    "options": {
+      "A": "old",
+      "B": "base",
+      "C": "new"
+    },
+    "pending": "C"
+  },
+  {
+    "case": "L291",
+    "id": "L291_8",
+    "place": "target",
+    "anon_id": "F8992630",
+    "options": {
+      "A": "new",
+      "B": "old",
+      "C": "base"
+    },
+    "pending": "A"
+  },
+  {
+    "case": "L291",
+    "id": "L291_8",
+    "place": "sham",
+    "anon_id": "5F14A123",
+    "options": {
+      "A": "base",
+      "B": "old",
+      "C": "new"
+    },
+    "pending": "B"
+  },
+  {
+    "case": "L096",
+    "id": "L096_3",
+    "place": "sham",
+    "anon_id": "76B3B011",
+    "options": {
+      "A": "new",
+      "B": "base",
+      "C": "old"
+    },
+    "pending": "B"
+  },
+  {
+    "case": "L096",
+    "id": "L096_3",
+    "place": "target",
+    "anon_id": "3C11DA89",
+    "options": {
+      "A": "new",
+      "B": "old",
+      "C": "base"
+    },
+    "pending": "B"
+  },
+  {
+    "case": "L067",
+    "id": "L067_5",
+    "place": "target",
+    "anon_id": "FAE80B63",
+    "options": {
+      "A": "base",
+      "B": "old",
+      "C": "new"
+    },
+    "pending": "C"
+  },
+  {
+    "case": "L291",
+    "id": "L291_5",
+    "place": "sham",
+    "anon_id": "8CDFB875",
+    "options": {
+      "A": "old",
+      "B": "new",
+      "C": "base"
+    },
+    "pending": "B"
+  },
+  {
+    "case": "L143",
+    "id": "L143_4",
+    "place": "target",
+    "anon_id": "905651A1",
+    "options": {
+      "A": "new",
+      "B": "old",
+      "C": "base"
+    },
+    "pending": "A"
+  },
+  {
+    "case": "L291",
+    "id": "L291_3",
+    "place": "sham",
+    "anon_id": "32E4DAD6",
+    "options": {
+      "A": "base",
+      "B": "old",
+      "C": "new"
+    },
+    "pending": "A"
+  },
+  {
+    "case": "L291",
+    "id": "L291_5",
+    "place": "target",
+    "anon_id": "47537750",
+    "options": {
+      "A": "base",
+      "B": "old",
+      "C": "new"
+    },
+    "pending": "C"
+  },
+  {
+    "case": "L067",
+    "id": "L067_5",
+    "place": "sham",
+    "anon_id": "CAC02412",
+    "options": {
+      "A": "old",
+      "B": "new",
+      "C": "base"
+    },
+    "pending": "A"
+  },
+  {
+    "case": "L067",
+    "id": "L067_4",
+    "place": "target",
+    "anon_id": "4A9E3788",
+    "options": {
+      "A": "new",
+      "B": "base",
+      "C": "old"
+    },
+    "pending": "A"
+  },
+  {
+    "case": "L143",
+    "id": "L143_4",
+    "place": "sham",
+    "anon_id": "9BA6AD61",
+    "options": {
+      "A": "old",
+      "B": "base",
+      "C": "new"
+    },
+    "pending": "A"
+  },
+  {
+    "case": "L067",
+    "id": "L067_4",
+    "place": "sham",
+    "anon_id": "3C36A07C",
+    "options": {
+      "A": "old",
+      "B": "base",
+      "C": "new"
+    },
+    "pending": "C"
+  }
+]

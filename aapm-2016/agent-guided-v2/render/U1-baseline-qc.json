@@ -1,0 +1,49 @@
+{
+  "alias": "U1",
+  "variant": "baseline",
+  "input_sha256": "a3361f34c47e69f4a7ef8205ff67d2420cdd348bed9913e0ffbb16e87d1dba9a",
+  "output_sha256": "ffdeb6d9752fb92b9ae736f59f1c33d2fcd24fd7b325efd8b74043d88d23bc4a",
+  "control_sha256": null,
+  "method_lock_sha256": "71d42f7236f1791c12c6ab7896f457ab74476476575f13f4aa26f2480217cb17",
+  "geometry": {
+    "reported_spacing_z_mm": [
+      2.0
+    ],
+    "pixel_spacing_x_y_mm": [
+      0.7421875,
+      0.7421875
+    ],
+    "z_geometry_supplied": true
+  },
+  "planes": [
+    {
+      "relative_plane": -2,
+      "seed": 2818597936,
+      "empty_raw_and_final_bitwise_identical": true
+    },
+    {
+      "relative_plane": -1,
+      "seed": 601053737,
+      "empty_raw_and_final_bitwise_identical": true
+    },
+    {
+      "relative_plane": 0,
+      "seed": 630045213,
+      "empty_raw_and_final_bitwise_identical": true
+    },
+    {
+      "relative_plane": 1,
+      "seed": 3927158229,
+      "empty_raw_and_final_bitwise_identical": true
+    },
+    {
+      "relative_plane": 2,
+      "seed": 1640010700,
+      "empty_raw_and_final_bitwise_identical": true
+    }
+  ],
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "torch": "2.8.0+cu128",
+  "cudnn": 91002
+}

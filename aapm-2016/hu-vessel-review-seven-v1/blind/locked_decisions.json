@@ -1,0 +1,102 @@
+{
+  "decisions": [
+    {
+      "anon_id": "9B86F4A0E0",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "三个候选在双尺度实际路径状态逐阈值相同，高阈值共同丢失端点。另两组高信号和三组低信号亦无可重复的版本间边界偏移。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行A。"
+    },
+    {
+      "anon_id": "55353CB14F",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "A/B/C在主假设的细尺度截面衰落相同，粗尺度仅百分位小数有别；两尺度走廊各阈值均同判。高阈值时三个候选共同减弱。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    },
+    {
+      "anon_id": "E1CFADA339",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "中心0层同点原始HU按LD/A/B/C为36/52/50/47。候选强度有变动，但多层图不能将其定位为两处独立非血管组织间的填平或分开；保留A/B/C。 按封存集合保留现行B。"
+    },
+    {
+      "anon_id": "F0E5813DA7",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "三版细尺度局部走廊先J后S再丢端，粗尺度均没有S。另两对也没有以保住双端为条件的版本间连通改变。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行B。"
+    },
+    {
+      "anon_id": "184449D8C3",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "三版在所选两尺度和走廊均同判。low_zminus的中段比弱端更强，low_nearz的粗尺度亦无截面低谷，无法另立双灶。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    },
+    {
+      "anon_id": "132FAF222F",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "粗尺度局部走廊最低阈值A连通而B/C分开；开放域没有这项差异，其余仍同时保有双端的阈值也不复现。细尺度三条截面和通路近似。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行A。"
+    },
+    {
+      "anon_id": "9A0E3C482E",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "low_zplus三个候选在五个阈值两尺度均丢端，不能判任何一版把两灶接通。两组近邻的差别也主要在端点是否过阈。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    },
+    {
+      "anon_id": "88BB1035AF",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "C更好地保留P的强度；在最高阈值C仍为S而A/B为X。在同时有双端的阈值三版均S，细尺度开放鞍部三版都是11.14 HU，走廊鞍部约1.47 HU。截面差多由端片改变，未见A或B比C填平中间组织。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    },
+    {
+      "anon_id": "AE0ABA61D8",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "low_nearz的主差异是细尺度端片/截面衰落轻微变动，开放和走廊均同判；粗尺度的三条截面更加接近。三组高信号路径也没有一致的版本区别。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行B。"
+    },
+    {
+      "anon_id": "31034F162E",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "中心0层同点原始HU按LD/A/B/C为52/62/66/66。候选强度有变动，但多层图不能将其定位为两处独立非血管组织间的填平或分开；保留A/B/C。 按封存集合保留现行A。"
+    },
+    {
+      "anon_id": "DE0D5D1D5F",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "C的细尺度P较强，0.80阈值C为S、A/B为X。开放鞍部三者约10.35 HU，第二尺度三者阈值状态相同且截面差极小。high_nearz的粗尺度原生中段没有截面低谷。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    },
+    {
+      "anon_id": "C1DB403F58",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "细尺度A比C较能保留P，多一个阈值仍有双端；粗尺度三版开放和走廊状态相同，截面衰落排序改换。另一个近邻Q距肝缘约3 mm，仅两层支持，粗尺度谷浅。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    },
+    {
+      "anon_id": "DDE954638F",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "精、粗尺度下主假设A/B/C通路状态相同，细小截面差无双端多层依据。低信号对也没有能确认的中心形态。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行B。"
+    },
+    {
+      "anon_id": "C423E36C7B",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "A对两端强度保护较好，同时精尺度低阈和粗尺度0.65处较LD更易接通；B/C在高阈值失去弱端，较低鞍部伴随双端均下降。截面衰落C较接近LD但不能解释为保住两个独立灶；无一版同时满足端点与可辨双灶的要求。 双端独立性或跨阈值边界改变的证据不足，A/B/C同等保留。 按封存集合保留现行C。"
+    }
+  ]
+}

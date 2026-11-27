@@ -1,0 +1,57 @@
+{
+  "frozen_utc": "2026-11-21T08:48:37.969291+00:00",
+  "inner_oof_sha256": "9a49a0ca38ee15b6fec32164774c6b6772f2eac5c6308eb53c8a2e647098bf17",
+  "files": {
+    "inner_oof.csv": "9a49a0ca38ee15b6fec32164774c6b6772f2eac5c6308eb53c8a2e647098bf17",
+    "folds.json": "019c26f86dadf91368a9cdc80095d71a6b75b472f2b29cd1fbb221bb01899fc1"
+  },
+  "cohort": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "inner_rows": 450,
+  "logical_inner_folds": 90,
+  "distinct_pairwise_fits": 45,
+  "training_patients_per_pair": 8,
+  "train_candidates_per_pair": 40,
+  "fit_recipe": "Original candidate eligibility and positive lesion-center embeddings. Training-only standardization, 8 unwhitened full-SVD PCs, balanced L2 logistic regression (C=1). Baseline score excluded from estimator inputs.",
+  "isolation": "Only training-patient shards are available in each fit directory. The two excluded patients are scored separately following fit, emitting five candidates for the inner validation patient of each orientation.",
+  "outer_replay": {
+    "outer_heads": 10,
+    "tested_candidates": 50,
+    "max_absolute_difference": 0.0,
+    "bitwise_score_equality": true,
+    "frozen_outer_sha256": "24f46baed33fc7326a594bca2b1d4ba2fa811d5b1d5bb62ff5560b7df490e4ec",
+    "prior_scores_used_to_generate_inner_rows": false
+  },
+  "inputs_sha256": {
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/heads/protocol.json": "38ad19312673d55e47b31296ab8f1ed58bf69a946a39240889d02bd754a35ec7",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/heads/amendment.json": "be5cab36ff8346dd40790855274fe34a26229e2914ec79b161d16c23e23d53d0",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/candidates/primary.csv": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+    "/mnt/data/ymgao/aapm-2016/blind-astra-v1/results/reference.csv": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+    "/mnt/data/ymgao/aapm-2016/blind-astra-v1/code/score.py": "70374314bb1e25a551902f259bb914927aae9802b586623f46db3e0278fde2c5",
+    "/mnt/data/ymgao/aapm-2016/blind-astra-v1/code/lock.py": "eafa1e525ab7a70d06ebdfd7b67c51cbf67b2bb95dbb6e78a608cdfef8976f79",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/features/embeddings.npz": "aa89b4762a3a6a4d21ad7f8b061b7e6e88907526814f9406a30596a8f9b6a820",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/features/frozen.json": "2429345297fcc5724e40ba5db2fcd3ba691d9c14e41ebada4fc936bb2a0dfb9a",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/training_sites/embeddings.npz": "1c2c8a2d93dcc5f1aff5950fbfa5523838ae0e532fcb82ba230a7cab335ee4f3",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/training_sites/frozen.json": "984d1c4f3a758c5f4728ae70fca2d559a758a242a9e4e30e58f3d3a5a2e8ab1b",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/candidates/frozen.json": "61b02b169ee6f5c2d82f8bdd76732c0bf5ae364ebb2e63331174d579837f26db",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-lopo-head-v1/heads/train.py": "46c3179219c6812a3028c508f0ffb808b1710a2f2b4ff102896fef43f55e04ac"
+  },
+  "previous_heads_receipt_sha256": "cf2b6aa71fc4e1e3f04f769f33611514bee0ed3a79a350370c7522f8a63d73f6",
+  "implementation_sha256": "ea8c9474bf3061e205eda11a1709bd0d32a4ec755583793a2376d8f80e905743",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

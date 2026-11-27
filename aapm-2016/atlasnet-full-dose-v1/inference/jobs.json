@@ -1,0 +1,96 @@
+[
+  {
+    "name": "gpu0",
+    "pid": 1641411,
+    "gpu": "0",
+    "args": [
+      "infer",
+      "L067",
+      "L096",
+      "L109",
+      "L143",
+      "--device",
+      "cuda"
+    ]
+  },
+  {
+    "name": "gpu3",
+    "pid": 1641412,
+    "gpu": "3",
+    "args": [
+      "infer",
+      "L192",
+      "L286",
+      "L291",
+      "L310",
+      "--device",
+      "cuda"
+    ]
+  },
+  {
+    "name": "gpu2",
+    "pid": 1641413,
+    "gpu": "2",
+    "args": [
+      "infer",
+      "L333",
+      "L506",
+      "--device",
+      "cuda"
+    ]
+  },
+  {
+    "name": "exportA",
+    "pid": 1641414,
+    "gpu": "",
+    "args": [
+      "export",
+      "L067",
+      "L096",
+      "L109",
+      "L143",
+      "L333",
+      "--watch"
+    ]
+  },
+  {
+    "name": "exportB",
+    "pid": 1641415,
+    "gpu": "",
+    "args": [
+      "export",
+      "L192",
+      "L286",
+      "L291",
+      "L310",
+      "L506",
+      "--watch"
+    ]
+  },
+  {
+    "name": "exportC",
+    "pid": 1644963,
+    "gpu": "",
+    "args": [
+      "export",
+      "L333",
+      "L506",
+      "L291",
+      "L143",
+      "--watch"
+    ]
+  },
+  {
+    "name": "exportD",
+    "pid": 1644964,
+    "gpu": "",
+    "args": [
+      "export",
+      "L286",
+      "L096",
+      "L109",
+      "L310",
+      "--watch"
+    ]
+  }
+]

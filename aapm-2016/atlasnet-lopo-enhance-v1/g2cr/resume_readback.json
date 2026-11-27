@@ -1,0 +1,37 @@
+{
+  "checked_utc": "2026-11-21T09:11:42.011091+00:00",
+  "folds": [
+    {
+      "boundary_indices_verified": [
+        5,
+        135,
+        136,
+        26999
+      ],
+      "expected_next_batch": 6,
+      "expected_next_epoch": 1,
+      "held_out": "L067",
+      "per_epoch": 135,
+      "restored_optimizer_parameter_tensors": 666,
+      "resume_from_step": 5,
+      "single_parameter_Adam_continuation": "inconv.double_conv.1.weight"
+    },
+    {
+      "boundary_indices_verified": [
+        5,
+        136,
+        137,
+        27199
+      ],
+      "expected_next_batch": 6,
+      "expected_next_epoch": 1,
+      "held_out": "L506",
+      "per_epoch": 136,
+      "restored_optimizer_parameter_tensors": 666,
+      "resume_from_step": 5,
+      "single_parameter_Adam_continuation": "inconv.double_conv.1.weight"
+    }
+  ],
+  "production_workers_interrupted": false,
+  "validation": "Strict CPU model/AMSGrad checkpoint restore, one parameter numerical optimizer step, shuffle continuity across epoch boundaries"
+}

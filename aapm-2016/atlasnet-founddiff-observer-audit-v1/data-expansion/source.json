@@ -1,0 +1,29 @@
+{
+  "dataset": "TCIA LDCT-and-Projection-data via NCI IDC public S3",
+  "idc_index_release": "https://github.com/ImagingDataCommons/idc-index-data/releases/tag/25.0.5",
+  "siemens_paired_patients": 50,
+  "abdomen_patients": 100,
+  "official_aapm_test_crosswalk": {
+    "L014": "L008",
+    "L145": "L136",
+    "L187": "L631",
+    "L123": "L548",
+    "L186": "L433",
+    "L056": "L593",
+    "L219": "L072",
+    "L075": "L541",
+    "L241": "L061",
+    "L209": "L254",
+    "L266": "L123",
+    "L277": "L106",
+    "L058": "L057"
+  },
+  "eligible_after_crosswalk": 37,
+  "selected_for_initial_geometry_check": [
+    "L004",
+    "L006",
+    "L019",
+    "L033"
+  ],
+  "image_download_proxy": false
+}

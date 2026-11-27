@@ -1,0 +1,8 @@
+{
+  "baseline/liver_lesions": "b1e153608722c70a02a7e1a52eeb9097019f12dd04d2d7b48805bb830672b604",
+  "baseline/liver_vessels": "e050fc7ee1b7a1facf048f588a4185d786845c7520400f0726122ba29e6abe13",
+  "baseline/clip_universal": "42e77041e012047dd8496d1fa4ea151f01b32c50070c8cb3ffee91231c795a6f",
+  "guided/liver_lesions": "dc9727158ebd143454226680fba62b26f9d21bf734ea5fb4ea3b81d3084a9b2c",
+  "guided/liver_vessels": "f6c5e156e84f69ab2f154d2508ee232ba542a426e945e0fb8e79fcc6dbeb1bf0",
+  "guided/clip_universal": "0a606b21d43694f00dc0547ba49dfff15ca3e5c4097f3ec1e04b4eb17ba8b204"
+}

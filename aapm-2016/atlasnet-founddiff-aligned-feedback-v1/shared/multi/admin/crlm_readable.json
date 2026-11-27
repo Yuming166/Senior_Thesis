@@ -1,0 +1,12 @@
+{
+  "collection_count": 197,
+  "case": "CRLM-CT-1015",
+  "ct_slices": 48,
+  "native_reference_verified": true,
+  "lesions": 1,
+  "s3_direct": true,
+  "seg_sha256": "7d6a948c0ffc6e2aa53d279ffed6643ec109989ff80a7ef836e7f3edffaa81c9",
+  "data_root": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/external_public/CRLM-CT-1015",
+  "low_dose_pairs": 0,
+  "scope": "public conventional acquisition only"
+}

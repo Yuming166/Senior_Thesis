@@ -1,0 +1,5 @@
+﻿arm,auc,site_order,uninserted_alarm,uninserted_localized,one_alarm,one_localized,two_alarm,two_localized,y_dark_alarm,y_dark_localized,y_bright_alarm,y_bright_localized,two_exact24_localized,y_dark_exact24_localized
+center,0.5708333333333334,0.7583333333333333,28,0,25,1,16,2,14,1,42,0,2,0
+neighbor,0.6203125,0.7583333333333333,24,0,14,1,9,0,10,0,27,0,0,0
+matched,0.6296875,0.8,26,0,19,0,20,2,16,0,24,0,2,0
+wrong,0.5791666666666667,0.75,21,0,11,0,12,1,10,1,20,0,2,1

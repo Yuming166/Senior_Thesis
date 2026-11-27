@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-11-21T07:42:39.669007+00:00",
+  "sha256": {
+    "rules.txt": "6a72403a4f3bdfa1ad76af90e5074e8a540f63900c416ede72f5f35e744c2e29",
+    "evaluate.py": "a3b42a461d970a2ef71317eb891909371e5ce600a3fc3a48097694f4a006357b",
+    "../../blind-astra-v1/results/reference.csv": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+    "../../atlasnet-ld-blind-v1/candidates/primary.csv": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+    "../../atlasnet-ld-blind-v1/evaluation/scored_candidates.csv": "1befe31798102a93159f1ab7b99e016b3507cb67e04e49533ef229e3acaa589a"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arm_pass": true,
+  "case": "L143",
+  "method": "exact native whole-plane reference replacement",
+  "routine_instances": [
+    128,
+    129,
+    130,
+    131
+  ],
+  "nifti_index_by_instance": {
+    "128": 106,
+    "129": 105,
+    "130": 104,
+    "131": 103
+  },
+  "unchanged_plane_count": 230,
+  "geometry": {
+    "case": "L143",
+    "slices": "234",
+    "rows": "512",
+    "columns": "512",
+    "kernel": "B30f",
+    "thickness_mm": "3.0",
+    "z_increment_mm": "2.0",
+    "max_geometry_delta": "0.0",
+    "identical_pixel_slices": "0"
+  },
+  "ld_sha256": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+  "routine_sha256": "ca90ca2b727b2ea691c519eb06af2137a374e74c79dbd101084c271e71f97cad",
+  "output_sha256": "da11a70e725cd0c904d7304dfbad2d0a751d904e13bb2b1e87940bc5d571a7e9"
+}

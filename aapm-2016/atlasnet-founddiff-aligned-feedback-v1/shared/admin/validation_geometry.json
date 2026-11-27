@@ -1,0 +1,42 @@
+{
+  "L033": {
+    "annotated": 2,
+    "verified": 2,
+    "metastases_verified": 2
+  },
+  "L049": {
+    "annotated": 6,
+    "verified": 6,
+    "metastases_verified": 5
+  },
+  "L081": {
+    "annotated": 8,
+    "verified": 8,
+    "metastases_verified": 0
+  },
+  "L125": {
+    "annotated": 1,
+    "verified": 1,
+    "metastases_verified": 0
+  },
+  "L160": {
+    "annotated": 4,
+    "verified": 4,
+    "metastases_verified": 3
+  },
+  "L193": {
+    "annotated": 0,
+    "verified": 0,
+    "label_status": "unknown_without_workbook_rows"
+  },
+  "L212": {
+    "annotated": 6,
+    "verified": 5,
+    "metastases_verified": 0
+  },
+  "L221": {
+    "annotated": 0,
+    "verified": 0,
+    "label_status": "unknown_without_workbook_rows"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "case": "L299",
+  "points": [
+    {
+      "lesion": "L299_1",
+      "xyz": [
+        76.475409400964,
+        24.057021377999014,
+        55.5
+      ],
+      "is_metastasis": false,
+      "center_radius_mm": 3.3672929296875003,
+      "diagnosis": "Focal Fat/ focal fatty sparing"
+    },
+    {
+      "lesion": "L299_2",
+      "xyz": [
+        75.87677454232208,
+        71.49397506272422,
+        52.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.99514466796875,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L299_3",
+      "xyz": [
+        32.901120310395434,
+        99.62079093340625,
+        37.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 3.8523095703125,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L299_4",
+      "xyz": [
+        49.90428565002483,
+        54.80880920841568,
+        33.0
+      ],
+      "is_metastasis": false,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Benign Cyst"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "ae53ff14689a3a8953a7b23e6162569d3c2ba20827cdc83c4e82f9c00f586f36",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "23984994aa72cb5e7659fa378e91b5600fa805ad0e247f134cce0ab7469cc5b5",
+    "founddiff": "164b195edc564e7b07b0cc9ccf01907e7984faacbcd45f51406fb8de4965b59f",
+    "fidelity": "fccd534fb82619a47cf49bfa57838a42b1df07a8f4cf42c817e41db75fd2b491"
+  }
+}

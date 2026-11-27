@@ -1,0 +1,51 @@
+{
+  "case": "L273",
+  "points": [
+    {
+      "lesion": "L273_1",
+      "xyz": [
+        55.66971249030976,
+        99.96244707202031,
+        78.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.55943359375,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L273_2",
+      "xyz": [
+        57.742897798156335,
+        26.489095088429032,
+        69.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.9435935546875003,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L273_3",
+      "xyz": [
+        90.43740458681647,
+        24.450177062234214,
+        72.0
+      ],
+      "is_metastasis": false,
+      "center_radius_mm": 3.592187500000001,
+      "diagnosis": "Focal Fat/ focal fatty sparing"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "59b8d1cbeaa1d9ea136f815caa087e8547378ed574a78b8fc91d1df6d7bf7975",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "10a4369dc7b3263179d54616a05525bde9cb3ab7dd28cfd19a48d1990d22cd20",
+    "founddiff": "7f209b0f2141bca2b4d341ee8742a0fb6fc731c5888ee57913caa0c346e03227",
+    "fidelity": "9d166f12b671e5891983ea1206d698bef0af2980131984df3405c3b5e3b57e06"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "aliases": {
+    "M01": "be6d4e929682dab6c905335c6ce24d576f0a71d8c016d18000ab57008342adb9",
+    "M02": "308b89bc4c9114f5863f0218cc0128fd9b9d401a2c4997b485135e29c3dd3e2d",
+    "M03": "e3acac8feb5b918b1d04250da07e51a1866e753ca3a591052b05612f1b3f21ec",
+    "M04": "1cf2d53b509868494a0dd45c29e7a180664fdbc56607a243cf8b71ec33281009"
+  },
+  "checkpoint": {
+    "official_file_id": "1DbTQ9CBA2zka13d0i6YhiaiokBiCk8kJ",
+    "official_file_bytes": 2091301356,
+    "checkpoint_step": 300000,
+    "selected_tensors": 1284,
+    "selected_storage_bytes": 942601740,
+    "range_payload_bytes": 943033504,
+    "this_run_range_payload_bytes": 943033504,
+    "download_via_proxy": true,
+    "all_member_crc_verified": true,
+    "ema_state_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782"
+  }
+}

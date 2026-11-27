@@ -1,0 +1,9 @@
+﻿arm,old_reference,old_component,intersecting_component,overlapping_voxels,new_component_volume_mm3,new_component_scored_as,center_xy_error_from_this_lesion_mm,z_error_from_this_lesion_mm
+baseline,L291_1,7,7,21,27.54,L291_1,1.435,6.0
+baseline,L291_3,8,8,20,22.03,L291_3,1.338,0.0
+old,L291_1,7,7,22,24.24,L291_1,1.386,6.0
+old,L291_3,8,8,73,80.42,L291_3,1.259,0.0
+uniform,L291_1,7,7,20,161.95,L291_3,2.31,10.0
+uniform,L291_3,8,7,73,161.95,L291_3,0.974,2.0
+adaptive,L291_1,7,7,20,161.95,L291_3,2.31,10.0
+adaptive,L291_3,8,7,73,161.95,L291_3,0.974,2.0

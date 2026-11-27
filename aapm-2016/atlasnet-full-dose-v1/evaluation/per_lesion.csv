@@ -1,0 +1,32 @@
+﻿patient,lesion,diagnosis,raw_hit,raw_candidate,routine_hit,routine_candidate,routine_vs_raw
+L506,L506_1,Cancer (metastasis),1,L506-H0001,1,L506-H0001,retained
+L506,L506_2,Cancer (metastasis),0,,1,L506-H0003,gained
+L291,L291_1,Cancer (metastasis),0,,0,,missed
+L291,L291_2,Cancer (metastasis),0,,0,,missed
+L291,L291_3,Cancer (metastasis),0,,1,L291-H0002,gained
+L291,L291_4,Cancer (metastasis),0,,1,L291-H0003,gained
+L291,L291_5,Cancer (metastasis),0,,1,L291-H0001,gained
+L291,L291_6,Focal fat/focal fatty sparing,0,,0,,missed
+L291,L291_7,Focal fat/focal fatty sparing,0,,0,,missed
+L291,L291_8,Focal fat/focal fatty sparing,0,,0,,missed
+L310,L310_1,Cancer (metastasis),1,L310-H0001,1,L310-H0001,retained
+L067,L067_1,Hemangioma,1,L067-H0001,1,L067-H0001,retained
+L067,L067_2,Hemangioma,0,,0,,missed
+L067,L067_3,Post op/Post RFA defect,0,,0,,missed
+L067,L067_4,Benign cyst,0,,1,L067-H0003,gained
+L067,L067_5,Benign cyst,0,,1,L067-H0002,gained
+L286,L286_1,Cancer (metastasis),1,L286-H0001,1,L286-H0001,retained
+L192,L192_1,Cancer (metastasis),0,,0,,missed
+L192,L192_2,Cancer (metastasis),0,,0,,missed
+L192,L192_3,Cancer (metastasis),0,,1,L192-H0003,gained
+L192,L192_4,Cancer (metastasis),0,,1,L192-H0001,gained
+L192,L192_5,Cancer (metastasis),0,,0,,missed
+L143,L143_1,Cancer (metastasis),1,L143-H0001,1,L143-H0003,retained
+L143,L143_2,Benign cyst,0,,1,L143-H0002,gained
+L143,L143_3,Cancer (metastasis),0,,1,L143-H0001,gained
+L143,L143_4,Cancer (metastasis),0,,0,,missed
+L096,L096_1,Cancer (metastasis),1,L096-H0001,1,L096-H0001,retained
+L096,L096_2,Cancer (metastasis),0,,0,,missed
+L096,L096_3,Hemangioma,0,,1,L096-H0002,gained
+L096,L096_4,Cancer (metastasis),0,,0,,missed
+L096,L096_5,Vascular - Perfusion defect,0,,0,,missed

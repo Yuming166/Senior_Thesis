@@ -1,0 +1,8 @@
+{
+  "steps": 500,
+  "validation_sha256": "cc57995d0f07a9b5a7af02b119dd747b71b7b1a5181991b06c9bd38c3fe494a2",
+  "checkpoints": {
+    "paired_hu": "ebf4167d2ea40568c14424bfb57ff38c8c517d76d96eadab8b42859bd2146741",
+    "balanced_hu_z": "a8170ed875ce7a38219a48ddb438ad7fda744e26b5afcf446cff00738d6ae9c3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "lesion_annotations_used_for_extraction": false,
+  "primary_sha256": "1aea862d1f721ceec9ae2b2dcd2d1647f9fe988f2816444d95b677ac7f5ddc4e",
+  "native_receipt_sha256": "4412791b20858640616b34a1190df53a945fd6679eb1d534189f25b96af2c8ec",
+  "input_sha256": "dc193545857c860ea0791a0f55bcb8a6cbc2f2e2f1305c470251bfe7c0e10838",
+  "checkpoint_sha256": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+  "extractor_sha256": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df"
+}

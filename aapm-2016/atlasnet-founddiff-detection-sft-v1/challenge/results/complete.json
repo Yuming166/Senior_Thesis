@@ -1,0 +1,11 @@
+{
+  "files": {
+    "官方测试独立模型.csv": "f289623601dc5c8352e26c1e1adeb61053970871015505604074cbb2b6618fed",
+    "官方测试AtlasNet候选.csv": "b6dee368230c095b0340b77b9430bde7ae5c9d0fd34ec7545c923c112b003f99",
+    "官方测试逐患者.csv": "9a741678e70531b8e823a9351ddb4c813a48876a7a16acccc3e8cec061739d98",
+    "官方测试逐病灶.csv": "f47d58ad036a5c6a0eb5c5b94c01aa1c8504920af58f2333a5dafc385aaa9391",
+    "官方测试对照报告.txt": "7f2c1ee49a84621f87a36854554fc48d1684dfd251e8d6be0e3f40079b59448f"
+  },
+  "references_sha256": "28172df8a3e8b176bfac42cce521281066232f2b5a6a0e39fe2868afe2472923",
+  "candidates_sha256": "4d1c7a13b8e80283e7d9b011f8cf73cd9d9fccb2bd1a4606bb0070e8d7c4d52b"
+}

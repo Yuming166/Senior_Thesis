@@ -1,0 +1,10 @@
+﻿candidate,alias,z,x,y,confidence,observation,z_mm,sx,sy,merged_into
+Q01.1,Q01,129,184,240,3,"Small ovoid hypoattenuating focus in the posteromedial right hepatic lobe, visible at the same site on all four slices.",-278.9,0.8203125,0.8203125,
+Q02.1,Q02,129,186,242,3,"A small rounded low-attenuation focus persists across Z128–131 in the medial right hepatic lobe, without visible continuity with a vessel or fissure.",-278.9,0.8203125,0.8203125,
+Q04.1,Q04,129,185,241,3,"Rounded hypoattenuating focus in the medial right hepatic lobe, visible across Z128–131 without clear continuity with a vessel.",-278.9,0.8203125,0.8203125,
+Q05.1,Q05,129,183,242,3,A rounded hypoattenuating focus in the medial right hepatic lobe persists across Z128–131 without clear continuity with a vessel or fissure.,-278.9,0.8203125,0.8203125,
+Q06.1,Q06,129,186,241,3,"Rounded hypoattenuating focus in the medial right hepatic lobe, visible at the same location on Z128–131 without clear branching or tubular continuity.",-278.9,0.8203125,0.8203125,
+Q07.1,Q07,129,185,242,3,A rounded low-attenuation focus in the medial right hepatic lobe persists across Z128–131 without visible branching or continuity with a fissure.,-278.9,0.8203125,0.8203125,
+Q03.1,Q03,129,185,241,2,"Small, rounded hypoattenuating focus in the medial right hepatic lobe, visible at the same site on adjacent slices. Its margins are indistinct, with no clear branching continuity.",-278.9,0.8203125,0.8203125,
+Q08.1,Q08,129,185,243,2,"Small rounded hypoattenuating focus in the medial right hepatic lobe, visible at a similar location on adjacent slices without clear branching continuity.",-278.9,0.8203125,0.8203125,
+Q01.2,Q01,131,107,241,1,"Punctate hyperattenuating focus in the right hepatic lobe, most conspicuous on this slice. A vessel in cross-section is possible.",-282.9,0.8203125,0.8203125,

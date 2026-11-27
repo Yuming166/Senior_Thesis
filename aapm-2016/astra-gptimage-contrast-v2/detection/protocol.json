@@ -1,0 +1,28 @@
+{
+  "case": "L143",
+  "arms": [
+    "ref1",
+    "ref2",
+    "quant1",
+    "quant2"
+  ],
+  "references": [
+    "raw",
+    "routine"
+  ],
+  "inference": "Each QC-passed complete 234-plane hybrid input. Frozen nnU-Net, eight mirrored views, native export, five new independent candidates. Labels opened for scoring only.",
+  "decision_threshold": 0.5754687786102295,
+  "threshold_origin": "L143 held out; original raw calibration on the other nine cases.",
+  "descriptive": "Maximum native liver-lesion output within previously defined AAPM target matching cylinder, 6597 voxels; separate from top-five localization.",
+  "hashes": {
+    "astra-gptimage-contrast-v2/detection/run.py": "b6959d260db3674044edb5cfd377dd6642904b3bd4602cf983c61e169751b238",
+    "astra-gptimage-contrast-v2/detection/atlas_native.py": "185c5c3a6f5585b6358005f2cb0990abaa5049041ab5d4be326b7be83998a2f6",
+    "astra-gptimage-contrast-v2/detection/score.py": "30e78334fad51b3a09a785fb1f30ca62906d5d60590b4ff956d09f3a59d79f78",
+    "astra-gptimage-paired-pilot-v1/detection/assess.py": "f95cf83a819e4575905853733e9ac42329d98c4d84b82f9a96cd0a2d36589a28",
+    "atlasnet-ld-blind-v1/inference/settings.lock.json": "68b0842174f984fe6afc38e9d8dc7a056984c5820b68e4ed2056b9d7003b158c",
+    "atlasnet-ld-blind-v1/inference/run.py": "ad7987461a3372287b397c449ecf14f4360facb50264e31263c638d01d790f53",
+    "atlasnet-ld-blind-v1/candidates/extract.py": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df",
+    "atlasnet-ld-blind-v1/evaluation/score_atlas.py": "3b2af0758a93d10265ad60d6395cc6fa0203ee2dd470ef82e4ce9b63cacbbc6c",
+    "atlasnet-full-dose-v1/evaluation/\u7559\u4e00\u9608\u503c\u590d\u6838.csv": "6d6bf88094e94f9e22c343ef08c1e94fd838f0ed2592d536da0962c3624d9b07"
+  }
+}

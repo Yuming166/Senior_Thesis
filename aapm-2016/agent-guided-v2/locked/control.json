@@ -1,0 +1,225 @@
+{
+  "cases": {
+    "U1": {
+      "single": [
+        {
+          "x": 117.0,
+          "y": 228.0,
+          "radius_mm": 7.4,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "protect"
+        }
+      ],
+      "multi_strong": [
+        {
+          "x": 117.0,
+          "y": 228.0,
+          "radius_mm": 7.5,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "protect"
+        }
+      ],
+      "multi_review": [
+        {
+          "x": 117.0,
+          "y": 228.0,
+          "radius_mm": 7.5,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "protect"
+        }
+      ]
+    },
+    "U2": {
+      "single": [
+        {
+          "x": 122.0,
+          "y": 282.0,
+          "radius_mm": 6.0,
+          "planes": [
+            -2,
+            -1,
+            0
+          ],
+          "action": "weak"
+        }
+      ],
+      "multi_strong": [],
+      "multi_review": [
+        {
+          "x": 122.0,
+          "y": 282.0,
+          "radius_mm": 6.0,
+          "planes": [
+            -2,
+            -1,
+            0
+          ],
+          "action": "weak"
+        },
+        {
+          "x": 161.0,
+          "y": 270.0,
+          "radius_mm": 4.5,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "weak"
+        },
+        {
+          "x": 239.0,
+          "y": 215.0,
+          "radius_mm": 4.0,
+          "planes": [
+            -2,
+            -1
+          ],
+          "action": "weak"
+        }
+      ]
+    },
+    "U3": {
+      "single": [
+        {
+          "x": 166.0,
+          "y": 282.0,
+          "radius_mm": 10.0,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "protect"
+        },
+        {
+          "x": 120.0,
+          "y": 265.0,
+          "radius_mm": 4.6,
+          "planes": [
+            -1,
+            0,
+            1
+          ],
+          "action": "weak"
+        }
+      ],
+      "multi_strong": [
+        {
+          "x": 167.0,
+          "y": 281.0,
+          "radius_mm": 10.0,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "protect"
+        }
+      ],
+      "multi_review": [
+        {
+          "x": 167.0,
+          "y": 281.0,
+          "radius_mm": 10.0,
+          "planes": [
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "protect"
+        },
+        {
+          "x": 120.0,
+          "y": 265.0,
+          "radius_mm": 4.6,
+          "planes": [
+            -1,
+            0,
+            1
+          ],
+          "action": "weak"
+        }
+      ]
+    },
+    "U4": {
+      "single": [
+        {
+          "x": 191.0,
+          "y": 260.0,
+          "radius_mm": 5.2,
+          "planes": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "weak"
+        },
+        {
+          "x": 142.0,
+          "y": 256.0,
+          "radius_mm": 3.3,
+          "planes": [
+            -1,
+            0,
+            1
+          ],
+          "action": "weak"
+        }
+      ],
+      "multi_strong": [],
+      "multi_review": [
+        {
+          "x": 190.0,
+          "y": 259.0,
+          "radius_mm": 5.5,
+          "planes": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "action": "weak"
+        },
+        {
+          "x": 142.0,
+          "y": 256.0,
+          "radius_mm": 3.3,
+          "planes": [
+            -1,
+            0,
+            1
+          ],
+          "action": "weak"
+        }
+      ]
+    }
+  }
+}

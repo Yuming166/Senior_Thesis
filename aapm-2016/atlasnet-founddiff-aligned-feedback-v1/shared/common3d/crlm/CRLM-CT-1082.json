@@ -1,0 +1,78 @@
+{
+  "case": "CRLM-CT-1082",
+  "role": "train",
+  "valid": true,
+  "sha256": "3b2084d97285c6ac777db257921e5c26c82f5ab8a92480e0625f856ab7b0a5a6",
+  "ct_frames": 99,
+  "segmentation_sha256": "6b91d24e27529b8d5a08e2cf712cc618a2eeff19485f05802a4d257a0fe4738b",
+  "native_spacing": [
+    0.800781,
+    0.800781,
+    2.5
+  ],
+  "native_geometry_residual_mm": 0.0,
+  "vessel_label_present": true,
+  "lesion_count": 5,
+  "lesions": [
+    {
+      "case": "CRLM-CT-1082",
+      "role": "train",
+      "lesion": "tumor_1",
+      "volume_mm3": 3227.091681628732,
+      "equivalent_diameter_mm": 18.33457696295379,
+      "contrast_hu": -20.0,
+      "vessel_distance_mm": 8.73498821258545,
+      "slice_thickness_mm": 2.5,
+      "planes": 5,
+      "ring_voxels": 6176
+    },
+    {
+      "case": "CRLM-CT-1082",
+      "role": "train",
+      "lesion": "tumor_2",
+      "volume_mm3": 3268.7729452761973,
+      "equivalent_diameter_mm": 18.41317627524031,
+      "contrast_hu": -26.0,
+      "vessel_distance_mm": 9.398405075073242,
+      "slice_thickness_mm": 2.5,
+      "planes": 7,
+      "ring_voxels": 5839
+    },
+    {
+      "case": "CRLM-CT-1082",
+      "role": "train",
+      "lesion": "tumor_3",
+      "volume_mm3": 1816.3412197145324,
+      "equivalent_diameter_mm": 15.1379223147447,
+      "contrast_hu": -11.0,
+      "vessel_distance_mm": 1.6015620231628418,
+      "slice_thickness_mm": 2.5,
+      "planes": 4,
+      "ring_voxels": 4909
+    },
+    {
+      "case": "CRLM-CT-1082",
+      "role": "train",
+      "lesion": "tumor_4",
+      "volume_mm3": 12722.404165626238,
+      "equivalent_diameter_mm": 28.963887721900573,
+      "contrast_hu": -18.0,
+      "vessel_distance_mm": 15.712179183959961,
+      "slice_thickness_mm": 2.5,
+      "planes": 10,
+      "ring_voxels": 13091
+    },
+    {
+      "case": "CRLM-CT-1082",
+      "role": "train",
+      "lesion": "tumor_5",
+      "volume_mm3": 22129.54474575411,
+      "equivalent_diameter_mm": 34.83303256259003,
+      "contrast_hu": -16.0,
+      "vessel_distance_mm": 7.669094085693359,
+      "slice_thickness_mm": 2.5,
+      "planes": 15,
+      "ring_voxels": 23277
+    }
+  ]
+}

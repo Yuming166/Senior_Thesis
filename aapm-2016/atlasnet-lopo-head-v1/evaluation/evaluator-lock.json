@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-11-21T08:39:57.145749+00:00",
+  "sha256": {
+    "atlasnet-lopo-head-v1/evaluation/protocol.txt": "005527f4a5d7b87ca0c6110c1314da84ac121a103aaf2cdc8b956aa08f39e7d0",
+    "atlasnet-lopo-head-v1/evaluation/evaluate.py": "b846fbe1b85a6120196309cb14e9817dfe05abf021b8f4d518ade82a550fd195",
+    "atlasnet-ld-blind-v1/evaluation/score_atlas.py": "3b2af0758a93d10265ad60d6395cc6fa0203ee2dd470ef82e4ce9b63cacbbc6c",
+    "blind-astra-v1/code/score.py": "70374314bb1e25a551902f259bb914927aae9802b586623f46db3e0278fde2c5",
+    "atlasnet-ld-blind-v1/candidates/frozen.json": "61b02b169ee6f5c2d82f8bdd76732c0bf5ae364ebb2e63331174d579837f26db",
+    "atlasnet-ld-blind-v1/candidates/primary.csv": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+    "blind-astra-v1/results/reference.csv": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14"
+  },
+  "rule": "Evaluation plan and code locked before opening any head predictions."
+}

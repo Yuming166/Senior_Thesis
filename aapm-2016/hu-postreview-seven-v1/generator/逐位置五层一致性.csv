@@ -1,0 +1,15 @@
+﻿case,site,action,cylinder_voxels,changed_voxels,max_abs_delta_hu,unequal_to_chosen_voxels,chosen_max_abs_error_hu
+L067,L067_4@target,new,225,150,19,0,0
+L067,L067_4@sham,new,225,150,19,0,0
+L067,L067_5@target,new,485,321,16,0,0
+L067,L067_5@sham,old,485,331,8,0,0
+L096,L096_3@target,old,1205,783,8,0,0
+L096,L096_3@sham,base,1205,0,0,0,0
+L143,L143_4@target,new,1305,592,20,0,0
+L143,L143_4@sham,old,1305,902,8,0,0
+L291,L291_3@target,new,4025,2108,17,0,0
+L291,L291_3@sham,base,4025,0,0,0,0
+L291,L291_5@target,new,4225,1957,17,0,0
+L291,L291_5@sham,new,4225,2254,14,0,0
+L291,L291_8@target,new,2105,1102,12,0,0
+L291,L291_8@sham,old,2105,1410,8,0,0

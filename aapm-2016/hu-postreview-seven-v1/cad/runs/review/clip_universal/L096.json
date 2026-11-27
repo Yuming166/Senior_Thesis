@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "clip_universal",
+  "case": "L096",
+  "execution": "reuse",
+  "input_nifti_sha256": "f3ed98f03d1d51083d8d38c802ec00616fe5cd91c6934017f22d0dacf70df5e1",
+  "mask_sha256": "0ed79d004c1c11bdb62320e9c78d5cd524b4ec9df871829efaa0ec1baf9e0da8",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/cad/runs/target_strong/clip_universal/L096.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/cad/runs/target_strong/clip_universal/L096.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T13:01:51+0800"
+}

@@ -1,0 +1,10 @@
+arm,model,cases,reference,candidates,tp,fn,fp,fp_per_case,metastases_tp,metastases_total
+old,liver_lesions,10,31,45,12,19,33,3.3,11,20
+old,liver_vessels,10,31,19,11,20,8,0.8,10,20
+old,clip_universal,10,31,156,16,15,140,14.0,12,20
+uniform,liver_lesions,10,31,46,13,18,33,3.3,10,20
+uniform,liver_vessels,10,31,19,11,20,8,0.8,10,20
+uniform,clip_universal,10,31,157,17,14,140,14.0,12,20
+adaptive,liver_lesions,10,31,46,13,18,33,3.3,10,20
+adaptive,liver_vessels,10,31,19,11,20,8,0.8,10,20
+adaptive,clip_universal,10,31,156,17,14,139,13.9,12,20

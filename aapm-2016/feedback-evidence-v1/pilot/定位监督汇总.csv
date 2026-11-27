@@ -1,0 +1,4 @@
+﻿arm,all_auc,background,two_any,two_localized,y_dark_any,y_dark_localized,one_any,y_bright_any,two_exact24_localized,y_dark_exact24_localized
+center,0.6527831596620558,43,57,18,66,23,51,45,14,19
+matched,0.6323505210284855,33,36,10,42,15,31,37,10,14
+wrong,0.6311318755816729,28,50,14,60,22,45,40,13,15

@@ -1,0 +1,21 @@
+{
+  "case": "L203",
+  "fold": 4,
+  "excluded": [
+    "L150",
+    "L203"
+  ],
+  "trained_on": [
+    "L057",
+    "L071",
+    "L077",
+    "L175",
+    "L210",
+    "L229",
+    "L273",
+    "L299"
+  ],
+  "weights": "2b28c353a14df7d1d65c64f1c7ac138b0f72724f2b9e68b6434fd2d8b1c4f77b",
+  "sha256": "873cd75f13aa6e1f9fc01f765e1fb0ccdeb9da63f29ba54d1820ebc8e92b6182",
+  "modified": 954449
+}

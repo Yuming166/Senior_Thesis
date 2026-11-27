@@ -1,0 +1,50 @@
+{
+  "sites_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "key_sha256": "ae54a0742463cc310afb3d4cedbcca2731a7406fc77af25b4f34f70526051ab9",
+  "native_sources_sha256": {
+    "L067": {
+      "detectors-v1/ct/L067.nii": "a0e7fb1c5ac2d79c6bc22ca3aa9033762d1dc0cbe101ed11d2daa8777dafe9bd",
+      "feedback-study-v2/whole/organ/L067.nii.gz": "9e56cf3206273defe5f07f8c738c1f5ca08fef449172f1af6a755a8069bae0e4",
+      "detectors-v1/runs/liver_vessels/L067.nii.gz": "730d3da355aa83ebcc5352acb9de249fd567ae4dbfb55a7fe6918d021571e618",
+      "atlasnet-ld-blind-v1/inference/L067/segmentation.nii.gz": "be71b0dff22ddd54cb39b75b29bb43e486c6a779e78c22b7133d6be45fcade0c",
+      "atlasnet-ld-blind-v1/inference/L067/liver_lesion_probability.nii.gz": "9e20e8b46f249a9fb97d03b812a37f179b6aede280850dcd5e856bbc00ab2d64"
+    },
+    "L096": {
+      "detectors-v1/ct/L096.nii": "32ea8be6d9e03fa926a970cd7b8080d5a0ecdc5fd07f87fe791ededb974e6a56",
+      "feedback-study-v2/whole/organ/L096.nii.gz": "2f698893d06fd6e4bca40ad177240c97ca8cdbf8acdad2df4d17bc51c000d765",
+      "detectors-v1/runs/liver_vessels/L096.nii.gz": "ce76a8f4cb83666ea25a9fb633cc8fc6b2f1e5a12321461aac0c989df53f973d",
+      "atlasnet-ld-blind-v1/inference/L096/segmentation.nii.gz": "b0a1bef7ea36d5d357e2319b5dc01ef3b350458ce6683dfd77ac623346853e93",
+      "atlasnet-ld-blind-v1/inference/L096/liver_lesion_probability.nii.gz": "68d0cdbfa0aa65c6dfd8bedaf199fb8b9244d76ad897c758bc1e30cde29a3d5b"
+    },
+    "L143": {
+      "detectors-v1/ct/L143.nii": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+      "feedback-study-v2/whole/organ/L143.nii.gz": "897693ff76defe2ce6e3c74ae1d739bbd982865cd767c7bc0710e1b79cddcfa2",
+      "detectors-v1/runs/liver_vessels/L143.nii.gz": "03053154cbfce48da648dfca83a6286fedf47ce1c6417a880e75e227c88a89ee",
+      "atlasnet-ld-blind-v1/inference/L143/segmentation.nii.gz": "250035a79b6c1791363575923db5faa2743d3f8e77ffb241f8d637b89006f022",
+      "atlasnet-ld-blind-v1/inference/L143/liver_lesion_probability.nii.gz": "fc5b6deae009f377cfdf6778ea8fbe37fa42a1b4f9abafd73fef1fdf25a61476"
+    },
+    "L291": {
+      "detectors-v1/ct/L291.nii": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+      "feedback-study-v2/whole/organ/L291.nii.gz": "9b20476c2a19300edcd1a5a8fde604afc2db397574e154c4bf7b3342d020a24d",
+      "detectors-v1/runs/liver_vessels/L291.nii.gz": "68e1386ec21789f0200c4f2d9788ebadfceac83f4a223bb80547a8aa3bd6fb78",
+      "atlasnet-ld-blind-v1/inference/L291/segmentation.nii.gz": "af681574d0add756b9941d79218aae187d1b540486c4c3215a711c737389aea2",
+      "atlasnet-ld-blind-v1/inference/L291/liver_lesion_probability.nii.gz": "f6ce64a9bec699a6d5cdc3502ab5f11d4fcb81f2525c15bec133aa9ab9b75b50"
+    }
+  },
+  "packet": {
+    "0b8fa3a66d38e015.npz": "c7baf317c2fe6fac64120ebbaf39309e43ec4a12fcbfb328d4483cd20e5d6247",
+    "496c437e1d2f9193.npz": "ef1a7ad7a299c731d15c4c1929bf15ac325a811c27225ed3b245de3f368915dc",
+    "586519055862a1c3.npz": "77ab99fbd24f841659b407337b9b3a3dbc7e92105df015c2a05fcff64829105a",
+    "594a2bdbbb70157f.npz": "78b19b61219841e4b8eb4a0194759520af4c2305083a23477b2f7154d76f527d",
+    "5bdb4768f1eb1b27.npz": "b6a9b1a823bb4b89be398f708c3e31442416ea0026f87f3ecc857df491ea7594",
+    "891cb24f572b01ad.npz": "d1ed1025aad7ad7df9f7d4615ad2b46eaade4d4c49450be4e8cfbdf703b8b1eb",
+    "a12ad19d99aa944c.npz": "4083cf420d5bc40e1c287b3836dfe6f0b4232e5f699f61b95559dce9527e3cb0",
+    "a336c1ed0df0bbdd.npz": "9ce4b50a9db920432da7fb2e3604132241624364045f97b6d6f63f9a243fedab",
+    "a43c6d492f8b2e4b.npz": "99c41474e6e695c63a50e275438d6663f443f6e19d986aa1bff3b63781034983",
+    "a8024d82d60d32fb.npz": "30c680221c4fbc698d97201f8acc306513e93aa1d7ff198024f72f3336ee2d63",
+    "b728434c5bddc7c6.npz": "3be5c42ca49613ba4a67be68be262ed3267d060b8cf3be94db5d63101c672e37",
+    "d1b8c5c32cd1057d.npz": "01690f8513b39407336a1fe7077a34b0bf22940e40c852d280d19d803e327847",
+    "effb2a14d7399899.npz": "22616649ec1a423cb846072494bf8450834c2893f8794dc7a31e3632dfc910b2",
+    "f430515c43d5ed5f.npz": "87bb6c9126ed80c012f28d68fae827352b66cf988df609fe4741bf7f38ff8b1c"
+  }
+}

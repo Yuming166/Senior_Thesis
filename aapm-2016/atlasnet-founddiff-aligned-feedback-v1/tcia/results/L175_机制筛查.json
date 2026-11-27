@@ -1,0 +1,21 @@
+{
+  "case": "L175",
+  "known_findings": 5,
+  "geometry_verified": 5,
+  "verified_metastases": 5,
+  "matched_f": [
+    "L175_1",
+    "L175_3",
+    "L175_5"
+  ],
+  "matched_rd": [
+    "L175_1",
+    "L175_3",
+    "L175_4",
+    "L175_5"
+  ],
+  "complete_routine_only_metastases": [
+    "L175_4"
+  ],
+  "first_for_scope_test": "L175_4"
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    "L049",
+    "L125",
+    "L193"
+  ],
+  "arms": [
+    "multi_A",
+    "multi_B",
+    "multi_C",
+    "multi_D",
+    "multi_A_time"
+  ]
+}

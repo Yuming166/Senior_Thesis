@@ -1,0 +1,119 @@
+{
+  "accumulation_device": "cpu",
+  "case": "L506",
+  "checkpoint": "fold_all/checkpoint_final.pth",
+  "completed_utc": "2026-11-21T15:05:22.706115+00:00",
+  "configuration": "3d_fullres",
+  "cpu_threads_inference": 3,
+  "cuda_autocast": true,
+  "cudnn": 91002,
+  "cudnn_benchmark": false,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "export_runner_sha256": "11f3191ab3f089efa99d2dc063a8f3ef36bed007b4fe66c3c6ccd5a28b0596f7",
+  "gaussian": true,
+  "hard_equals_probability_gt_0.5": true,
+  "infer_runner_sha256": "11f3191ab3f089efa99d2dc063a8f3ef36bed007b4fe66c3c6ccd5a28b0596f7",
+  "inference_finished_utc": "2026-11-21T15:03:48.648164+00:00",
+  "input": "native low-dose grid with four generated planes; standard nnU-Net nonzero crop, normalization and planned resampling",
+  "input_preprocessed_czyx": [
+    1,
+    422,
+    380,
+    380
+  ],
+  "lesion_channel_zero_based": 17,
+  "lesion_native_hard_label": 23,
+  "logit_dtype": "torch.float16",
+  "logit_shape": [
+    18,
+    422,
+    380,
+    380
+  ],
+  "mirror_axes": [
+    0,
+    1,
+    2
+  ],
+  "mirror_ensemble_size": 8,
+  "model_dir": "/mnt/data/ymgao/aapm-2016/models/AtlasNet-Tumors/nnUnet_resencM_trained_lesion_3_organs",
+  "model_sha256": {
+    "dataset.json": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+    "fold_all/checkpoint_final.pth": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+    "plans.json": "a3f3793f3ed53679f81f3c8fa5ffc0072aa951c54d7ad6c3d514ea83ed94188f"
+  },
+  "model_spacing_zyx_mm": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "native_affine": [
+    [
+      -0.7421875,
+      0.0,
+      0.0,
+      189.62890625
+    ],
+    [
+      0.0,
+      -0.7421875,
+      0.0,
+      334.12890625
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -651.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "native_affine_validated": true,
+  "native_segmentation_export": "nnU-Net region conversion and model reader/writer",
+  "native_shape_xyz": [
+    512,
+    512,
+    211
+  ],
+  "native_spacing_xyz_mm": [
+    0.7421875,
+    0.7421875,
+    2.0
+  ],
+  "outputs_sha256": {
+    "liver_lesion_probability.nii.gz": "d22c39421e765a170ade2fcbb3a10eef790d6f85d0ec68567e851513dfa814d0",
+    "segmentation.nii.gz": "1aeed77a95ec00c71deb4e818cffa4fd4c204cfaebeb7145f35a8e682c6fbc43"
+  },
+  "patch_size": [
+    160,
+    112,
+    128
+  ],
+  "physical_gpu": "0",
+  "probability_dtype": "float32",
+  "probability_export": "nnU-Net native-grid sigmoid region channel; inverse NibabelIOWithReorient spatial orientation",
+  "probability_range": [
+    9.806704873074196e-14,
+    0.8964328765869141
+  ],
+  "pytorch_cuda": "12.8",
+  "source_file": "/mnt/data/ymgao/aapm-2016/atlasnet-interface-recovery-v1/runs/M02/reconstruction/diff_hu/ct/L506.nii",
+  "source_sha256": "1b93fc4463fe27d149f5f218bea618bb1412e168a26f000765aea7f3e2867d96",
+  "started_utc": "2026-11-21T15:01:59.519522+00:00",
+  "tile_step_size": 0.5,
+  "trainer": "nnUNetTrainer",
+  "versions": {
+    "dynamic-network-architectures": "0.4.4",
+    "nibabel": "5.5.0",
+    "nnunetv2": "2.8.1",
+    "numpy": "2.5.5",
+    "torch": "2.8.0"
+  },
+  "vram_cap_gib": 5.5
+}

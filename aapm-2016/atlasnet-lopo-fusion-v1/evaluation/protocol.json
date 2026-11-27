@@ -1,0 +1,31 @@
+{
+  "registered_utc": "2026-11-21T08:48:44.062066+00:00",
+  "fusion_manifest_available_at_registration": false,
+  "cohort": "Use all original 50 candidate locations, five per scan. Verify every original score and coordinate, every unique candidate/scan ID, and the frozen reference file. No additional coordinates.",
+  "methods": [
+    "baseline",
+    "head",
+    "fusion"
+  ],
+  "operating_points": "Use all outer held-out scores. Include empty set and all complete equal-score groups. Reassign selected coordinates casewise using original matching. For each budget select highest common achieved unmatched count up to budget. Then take maximum TP at that count for each arm. No interpolation.",
+  "primary_unmatched": 10,
+  "secondary_unmatched": [
+    5,
+    20,
+    42
+  ],
+  "matching": "Maximize count of distinct matched references, then minimize sum of original normalized costs. Exhaustively verify each subset against original scorer.",
+  "calibrated": "Take outer calls as frozen, report actual FP and matched lesion IDs for each arm. No adjustment to test budgets.",
+  "detail": "Report per-case, per-lesion, per-candidate decisions and pairwise gained/lost sets. For the named targets and the three cysts, give all eligible coordinates with pooled and patient ranks including full score ties, score/cutoff/matched status.",
+  "input_sha256": {
+    "atlasnet-lopo-head-v1/evaluation/evaluate.py": "b846fbe1b85a6120196309cb14e9817dfe05abf021b8f4d518ade82a550fd195",
+    "atlasnet-lopo-head-v1/evaluation/evaluator-lock.json": "f6d89a6ea2546ffed4cab2c81722cdd23e3c6506174500517da412d51377ffe5",
+    "atlasnet-lopo-head-v1/heads/frozen.json": "cf2b6aa71fc4e1e3f04f769f33611514bee0ed3a79a350370c7522f8a63d73f6",
+    "atlasnet-lopo-head-v1/heads/oof.csv": "24f46baed33fc7326a594bca2b1d4ba2fa811d5b1d5bb62ff5560b7df490e4ec",
+    "atlasnet-lopo-head-v1/evaluation/summary.json": "e90efcc45e2c0c21cbe24d2d54c9c66ae756674940dca872133a8b43a8171893",
+    "atlasnet-ld-blind-v1/candidates/primary.csv": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+    "blind-astra-v1/results/reference.csv": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+    "atlasnet-ld-blind-v1/evaluation/score_atlas.py": "3b2af0758a93d10265ad60d6395cc6fa0203ee2dd470ef82e4ce9b63cacbbc6c",
+    "blind-astra-v1/code/score.py": "70374314bb1e25a551902f259bb914927aae9802b586623f46db3e0278fde2c5"
+  }
+}

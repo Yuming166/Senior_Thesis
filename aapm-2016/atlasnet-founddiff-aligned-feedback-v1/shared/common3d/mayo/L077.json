@@ -1,0 +1,95 @@
+{
+  "case": "L077",
+  "points": [
+    {
+      "lesion": "L077_1",
+      "xyz": [
+        27.276656785047756,
+        106.85241834551788,
+        66.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L077_2",
+      "xyz": [
+        30.078470018380443,
+        67.87307773191627,
+        55.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L077_3",
+      "xyz": [
+        101.25287466397745,
+        25.76891872511117,
+        57.0
+      ],
+      "is_metastasis": false,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Focal Fat/ focal fatty sparing"
+    },
+    {
+      "lesion": "L077_4",
+      "xyz": [
+        30.86409168327897,
+        109.0319773751195,
+        76.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 3.57571328125,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L077_5",
+      "xyz": [
+        135.33315441441584,
+        79.57460005946938,
+        72.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.132601171875001,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L077_6",
+      "xyz": [
+        34.78960017720222,
+        65.46976790705254,
+        70.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L077_7",
+      "xyz": [
+        90.1617341382201,
+        44.0954488643026,
+        70.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "ecc3ccf00998dcbcc5cd2086b0dc42fa5718942e33b0a699b40dd395aad44d52",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "a9a8b8004ab49ab04cbf43b489c4919c635bc4d705dd3e4e6f00d774e2e6d78f",
+    "founddiff": "09fbfc30b554552124b5a2fc5dedd8ded250ecac78cd3069ac19d9d19d1acfd9",
+    "fidelity": "dda65b58295f891da75d594030848e7502da7d856f82fdc68ce9d28236dc1b6c"
+  }
+}

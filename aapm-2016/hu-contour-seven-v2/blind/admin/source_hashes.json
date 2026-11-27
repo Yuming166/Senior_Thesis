@@ -1,0 +1,22 @@
+{
+  "positions": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "inputs": {
+    "L067": {
+      "detectors-v1/ct/L067.nii": "a0e7fb1c5ac2d79c6bc22ca3aa9033762d1dc0cbe101ed11d2daa8777dafe9bd",
+      "feedback-study-v2/whole/organ/L067.nii.gz": "9e56cf3206273defe5f07f8c738c1f5ca08fef449172f1af6a755a8069bae0e4"
+    },
+    "L096": {
+      "detectors-v1/ct/L096.nii": "32ea8be6d9e03fa926a970cd7b8080d5a0ecdc5fd07f87fe791ededb974e6a56",
+      "feedback-study-v2/whole/organ/L096.nii.gz": "2f698893d06fd6e4bca40ad177240c97ca8cdbf8acdad2df4d17bc51c000d765"
+    },
+    "L143": {
+      "detectors-v1/ct/L143.nii": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+      "feedback-study-v2/whole/organ/L143.nii.gz": "897693ff76defe2ce6e3c74ae1d739bbd982865cd767c7bc0710e1b79cddcfa2"
+    },
+    "L291": {
+      "detectors-v1/ct/L291.nii": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+      "feedback-study-v2/whole/organ/L291.nii.gz": "9b20476c2a19300edcd1a5a8fde604afc2db397574e154c4bf7b3342d020a24d"
+    }
+  },
+  "mask_generation": "bad974cd6a060550e54b7b28e109d03466e487596f04362921d57d2f60ffaef5"
+}

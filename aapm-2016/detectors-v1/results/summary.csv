@@ -1,0 +1,4 @@
+model,tp,fn,fp,metastases_tp,metastases_total
+liver_lesions,9,22,17,8,20
+liver_vessels,6,25,4,5,20
+clip_universal,12,19,87,9,20

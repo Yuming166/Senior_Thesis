@@ -1,0 +1,69 @@
+{
+  "cases": [
+    "L109",
+    "L286",
+    "L310"
+  ],
+  "patches": [
+    {
+      "item_id": "lesion_region/L286/177/140/191",
+      "case": "L286",
+      "stratum": "lesion_region",
+      "xyz": [
+        177,
+        140,
+        191
+      ],
+      "lesion_id": "L286_1",
+      "diagnosis": "Cancer (metastasis)",
+      "base_peak": -5.340413570404053,
+      "routine_peak": -3.592532157897949
+    },
+    {
+      "item_id": "lesion_region/L310/146/314/186",
+      "case": "L310",
+      "stratum": "lesion_region",
+      "xyz": [
+        146,
+        314,
+        186
+      ],
+      "lesion_id": "L310_1",
+      "diagnosis": "Cancer (metastasis)",
+      "base_peak": -8.119706153869629,
+      "routine_peak": -6.954807758331299
+    },
+    {
+      "item_id": "vessel/L109/125/224/60",
+      "case": "L109",
+      "stratum": "vessel",
+      "xyz": [
+        125,
+        224,
+        60
+      ],
+      "lesion_id": "",
+      "diagnosis": "",
+      "base_peak": -7.954738616943359,
+      "routine_peak": -7.177674293518066
+    },
+    {
+      "item_id": "normal_liver/L109/96/293/98",
+      "case": "L109",
+      "stratum": "normal_liver",
+      "xyz": [
+        96,
+        293,
+        98
+      ],
+      "lesion_id": "",
+      "diagnosis": "",
+      "base_peak": -6.557717323303223,
+      "routine_peak": -5.404834747314453
+    }
+  ],
+  "warmup_max": 240,
+  "comparison_max": 480,
+  "early_stop_rule": "300+ comparison updates and two successive relative fidelity changes below 0.5% in both arms",
+  "original_sft_weighted_feedback": true
+}

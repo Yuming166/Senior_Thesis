@@ -1,0 +1,27 @@
+{
+  "case": "L221",
+  "arm": "founddiff",
+  "input_hash": "7c3fb180d049b37774928a141c4c06abcdd9625a215b9fff8ddebbf43ea702b1",
+  "mask_hash": "576272d338b1ffcf45313ea27b3872255f563391c586de147be6cfdfe47adc86",
+  "candidates": [
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0001",
+      "x": 107.26153846153846,
+      "y": 268.62307692307695,
+      "z_mm": -69.25,
+      "volume_mm3": 359.3353271484375
+    },
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0002",
+      "x": 306.5,
+      "y": 192.5,
+      "z_mm": -69.25,
+      "volume_mm3": 8.074951171875
+    }
+  ],
+  "model_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07"
+}

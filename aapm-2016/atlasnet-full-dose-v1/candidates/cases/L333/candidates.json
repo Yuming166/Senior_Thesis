@@ -1,0 +1,143 @@
+{
+  "pid": "L333",
+  "frozen_utc": "2026-11-21T09:33:28.607302+00:00",
+  "primary": [
+    {
+      "x": 184,
+      "y": 264,
+      "z": 189,
+      "score": 0.02784845046699047,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 1,
+      "candidate_id": "L333-P0001",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -55.859375,
+      "lps_y_mm": -143.359375,
+      "lps_z_mm": -172.0999755859375,
+      "slice_z_mm": -172.1,
+      "dicom_instance": 55
+    },
+    {
+      "x": 201,
+      "y": 253,
+      "z": 177,
+      "score": 0.0204885546118021,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 2,
+      "candidate_id": "L333-P0002",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -42.578125,
+      "lps_y_mm": -151.953125,
+      "lps_z_mm": -196.0999755859375,
+      "slice_z_mm": -196.1,
+      "dicom_instance": 67
+    },
+    {
+      "x": 342,
+      "y": 187,
+      "z": 209,
+      "score": 0.01609087362885475,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 3,
+      "candidate_id": "L333-P0003",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": 67.578125,
+      "lps_y_mm": -203.515625,
+      "lps_z_mm": -132.0999755859375,
+      "slice_z_mm": -132.1,
+      "dicom_instance": 35
+    },
+    {
+      "x": 154,
+      "y": 264,
+      "z": 191,
+      "score": 0.010944577865302563,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 4,
+      "candidate_id": "L333-P0004",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -79.296875,
+      "lps_y_mm": -143.359375,
+      "lps_z_mm": -168.0999755859375,
+      "slice_z_mm": -168.1,
+      "dicom_instance": 53
+    },
+    {
+      "x": 204,
+      "y": 264,
+      "z": 187,
+      "score": 0.0064882696606218815,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 5,
+      "candidate_id": "L333-P0005",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -40.234375,
+      "lps_y_mm": -143.359375,
+      "lps_z_mm": -176.0999755859375,
+      "slice_z_mm": -176.1,
+      "dicom_instance": 57
+    }
+  ],
+  "hard_all": [],
+  "rules_sha256": "844b6c242e7ecd4d4e46234daf5945a66495bf23d2a1b754cfdc063b7f33a143",
+  "code_sha256": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df",
+  "native_shape_xyz": [
+    512,
+    512,
+    244
+  ],
+  "native_affine_ras_mm": [
+    [
+      -0.78125,
+      0.0,
+      0.0,
+      199.609375
+    ],
+    [
+      0.0,
+      -0.78125,
+      0.0,
+      349.609375
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -550.0999755859375
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "input_sha256": {
+    "/mnt/data/ymgao/aapm-2016/detectors-full-v1/ct/L333.nii": "78f93fd38c39f02880774a8a7f8200b8fc6099c0abbf8913036f8149899ce690",
+    "/mnt/data/ymgao/aapm-2016/detectors-full-v1/ct/L333.json": "72aaef9a2fbf79dbc7fd18a7b417da347ffa7babc5bc099ec8572e090115a4f0",
+    "/mnt/data/ymgao/aapm-2016/models/AtlasNet-Tumors/nnUnet_resencM_trained_lesion_3_organs/dataset.json": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-full-dose-v1/inference/L333/segmentation.nii.gz": "b9e43cea38855c2891f67a6e81a0bffdfb90138f9dff640064f263d40a9e8340",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-full-dose-v1/inference/L333/liver_lesion_probability.nii.gz": "d2ceca7f51a050bf92b3b597d41278d18d21a9b6e5ad93900cef2ad570939ff8",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-full-dose-v1/inference/L333/complete.json": "9e0fabb766597925500b65924713165d16b2651d7df71af689b5ad3ad98fb9ca"
+  }
+}

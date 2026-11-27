@@ -1,0 +1,54 @@
+{
+  "actions_fraction_cap_hu": {
+    "protect": [
+      0.35,
+      8.0
+    ],
+    "weak": [
+      0.5,
+      12.0
+    ]
+  },
+  "last_two_steps_strength": [
+    0.5,
+    1.0
+  ],
+  "overlap": "maximum active bounded displacement at each voxel",
+  "noise_salt": "loc-evidence-v2-paired-primary-1",
+  "sampler_alpha": [
+    0.00025,
+    0.22,
+    0.68,
+    0.96
+  ],
+  "output_planes_relative_to_middle": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "baseline",
+    "single",
+    "multi_strong",
+    "multi_review"
+  ],
+  "checkpoint": "strong_fold0.pt",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "checkpoint_training_count": 5,
+  "checkpoint_training_id_sha256": [
+    "22afa587658ae9f7c7f78afeb133e36d33183c8c2fabe14d293bfb796d8a6d8a",
+    "af352cd623d1f87866742cba28462dc1859f056b4aeb8cf860e6291f3c6330c5",
+    "cf01544350b2f4469f53c7eb7b03c9bce32417e733f9f4bb4e74908b6e972ff0",
+    "d41554d556174af070c870a008c0dd2c08b82eab596505869b80005799db8593",
+    "f90815918d5a5dc45b92581637b8a5cf9f043115cac7eac20dbc397148710fa6"
+  ],
+  "checkpoint_held_count": 5,
+  "training_steps": 1300,
+  "model_code_sha256": "312c5ac9e33533da3db70f18ff6ee42ad70f9e1049bb62d3b38cb45553beb48d",
+  "train_code_sha256": "36af79c0f23fe3654c0c8efb1444eba5db46baec735e27056c95398d843940c5",
+  "sampler_code_sha256": "cafbd0a8892ac59da6c946688286f6bb24157479bcb0d5e93c0cdd87103c55c7",
+  "v2_code_sha256": "9ead39a33426ec22edef7c50b01833fef7ec63b16b36bdd552f251ccca0ac916",
+  "method_text_sha256": "4de7078dea7ee5212a57de1b330b009ad36cdef00fbdb8f160c46098845e7ed3"
+}

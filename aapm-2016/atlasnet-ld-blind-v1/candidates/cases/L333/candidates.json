@@ -1,0 +1,143 @@
+{
+  "pid": "L333",
+  "frozen_utc": "2026-11-21T07:19:53.024810+00:00",
+  "primary": [
+    {
+      "x": 114,
+      "y": 243,
+      "z": 227,
+      "score": 0.0768222063779831,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 1,
+      "candidate_id": "L333-P0001",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -110.546875,
+      "lps_y_mm": -159.765625,
+      "lps_z_mm": -96.0999755859375,
+      "slice_z_mm": -96.1,
+      "dicom_instance": 17
+    },
+    {
+      "x": 289,
+      "y": 145,
+      "z": 192,
+      "score": 0.0468120314180851,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 2,
+      "candidate_id": "L333-P0002",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": 26.171875,
+      "lps_y_mm": -236.328125,
+      "lps_z_mm": -166.0999755859375,
+      "slice_z_mm": -166.1,
+      "dicom_instance": 52
+    },
+    {
+      "x": 128,
+      "y": 310,
+      "z": 202,
+      "score": 0.022672438994050026,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 3,
+      "candidate_id": "L333-P0003",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -99.609375,
+      "lps_y_mm": -107.421875,
+      "lps_z_mm": -146.0999755859375,
+      "slice_z_mm": -146.1,
+      "dicom_instance": 42
+    },
+    {
+      "x": 202,
+      "y": 254,
+      "z": 177,
+      "score": 0.021409768611192703,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 4,
+      "candidate_id": "L333-P0004",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -41.796875,
+      "lps_y_mm": -151.171875,
+      "lps_z_mm": -196.0999755859375,
+      "slice_z_mm": -196.1,
+      "dicom_instance": 67
+    },
+    {
+      "x": 118,
+      "y": 319,
+      "z": 214,
+      "score": 0.014559519477188587,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L333",
+      "rank": 5,
+      "candidate_id": "L333-P0005",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -107.421875,
+      "lps_y_mm": -100.390625,
+      "lps_z_mm": -122.0999755859375,
+      "slice_z_mm": -122.1,
+      "dicom_instance": 30
+    }
+  ],
+  "hard_all": [],
+  "rules_sha256": "844b6c242e7ecd4d4e46234daf5945a66495bf23d2a1b754cfdc063b7f33a143",
+  "code_sha256": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df",
+  "native_shape_xyz": [
+    512,
+    512,
+    244
+  ],
+  "native_affine_ras_mm": [
+    [
+      -0.78125,
+      0.0,
+      0.0,
+      199.609375
+    ],
+    [
+      0.0,
+      -0.78125,
+      0.0,
+      349.609375
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -550.0999755859375
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "input_sha256": {
+    "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L333.nii": "91944038c61ecea0eb32414acd7a32e6cd02625d4188d8a2bc1b8f6f9c70bfc3",
+    "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L333.json": "72aaef9a2fbf79dbc7fd18a7b417da347ffa7babc5bc099ec8572e090115a4f0",
+    "/mnt/data/ymgao/aapm-2016/models/AtlasNet-Tumors/nnUnet_resencM_trained_lesion_3_organs/dataset.json": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/inference/L333/segmentation.nii.gz": "15a9da57b0be6f665b9b10ae3585f0990ba6e12e70922801db66fc6337d6b1d2",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/inference/L333/liver_lesion_probability.nii.gz": "7af9a42096e3bd99675e24bc970ba9faf11953b72580b4b7c666ca6afe8f8f38",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/inference/L333/complete.json": "77074cacc9d61715011364ec78b1de6537299feed477b2cb89871334c3399087"
+  }
+}

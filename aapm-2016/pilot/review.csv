@@ -1,0 +1,7 @@
+case,method,contrast_decision,status
+L143,gpt,retry,within_band input_supported_attenuation
+L143,gpt-retry,hold_original,within_band input_supported_attenuation
+L192,gpt,retry,input_supported_attenuation ungradable
+L192,gpt-retry,manual_review,within_band ungradable
+L286,gpt,retry,input_supported_attenuation
+L286,gpt-retry,hold_original,input_supported_attenuation

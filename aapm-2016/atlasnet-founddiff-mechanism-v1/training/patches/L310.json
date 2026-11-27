@@ -1,0 +1,27 @@
+{
+  "case": "L310",
+  "spacing_mm": [
+    0.7421875,
+    0.7421875,
+    2.0
+  ],
+  "native_side": 70,
+  "input_planes": 5,
+  "output_planes": 3,
+  "total_training_patches": 41,
+  "stratum_counts": {
+    "lesion_region": 5,
+    "normal_liver": 18,
+    "vessel": 18
+  },
+  "frozen_founddiff_slices": 47,
+  "vessel_label": 1,
+  "source_sha256": {
+    "ld": "181a13a1ee347e1eab1f4e9e7a0a322b205506367f917919f3c9b9795e54e5b8",
+    "routine": "df284a77e15c65096bc92c5bcd36e5959676d0f3e741fa22fa610d05a3ab120a",
+    "liver": "97fb6cfe2df23adff0e0cfd0e5007681796cf896c3a693dc846fdf6584703e84",
+    "vessels": "16fbb1d0ba6de7d0a07a99e7b487c6074e2d81888f506f557be798782b83f707"
+  },
+  "founddiff_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "sha256": "ff6e5b139a4ffdf4f2882562ca6a6ec724f352d38c87e29b5cc9cb1a1dd0e549"
+}

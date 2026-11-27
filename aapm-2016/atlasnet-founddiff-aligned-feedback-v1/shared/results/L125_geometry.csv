@@ -1,0 +1,2 @@
+﻿case,lesion,diagnosis,split,workbook_x,workbook_y,workbook_z,workbook_radius,matched,native_x,native_y,native_z,dicom_instance,z_mm,marker_to_workbook_mm,correlation,next_plane_margin,inliers,registration_error_px,marker_angular_coverage,reason
+L125,L125_1,Benign Cyst,validation,85.5,345.5,28,3.53553,True,80.80160864494938,345.6179770056365,120,85,-247.5,3.4881864934038,0.966037656708937,0.008065837327348446,263,0.5566688002091665,8,screen marker used; official viewer differs

@@ -1,0 +1,15 @@
+﻿case,lesion,place,choice,n_vox,n_local_difference_same_choice,max_difference,n_uniform_difference_baseline
+L067,L067_4,target,uniform,245,0,0,150
+L067,L067_4,sham,baseline,245,0,0,150
+L067,L067_5,target,uniform,485,0,0,321
+L067,L067_5,sham,old,485,0,0,167
+L096,L096_3,target,old,1205,0,0,735
+L096,L096_3,sham,baseline,1205,0,0,618
+L143,L143_4,target,old,1305,0,0,592
+L143,L143_4,sham,old,1305,0,0,689
+L291,L291_3,target,uniform,4025,0,0,2108
+L291,L291_3,sham,baseline,4025,0,0,2059
+L291,L291_5,target,baseline,4225,0,0,1957
+L291,L291_5,sham,old,4225,0,0,2254
+L291,L291_8,target,old,2105,0,0,1102
+L291,L291_8,sham,old,2105,0,0,1125

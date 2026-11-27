@@ -1,0 +1,11 @@
+{
+  "old/clip_universal": "0298f41e8dec7bb40f7ba62593944ff8aaad8f47a584cc867e2a0a80ec095da4",
+  "uniform/clip_universal": "e332f61aae7b3cb6de88bc4135a5c5e66f68496b84f24606ecd1114e7c9fbe70",
+  "old/liver_lesions": "b307d86a98ce7b58fda8062e0a245c0e9a45f762be3b57f72e9ee20610632732",
+  "old/liver_vessels": "1d8f1d0ab3b2feb0163426356cc98a9f6d49f4d2f962dfd36d65665509f322e3",
+  "uniform/liver_vessels": "a5e19e5c95bc9f995ca4778d22896f1eb3f3793446eee248a85b446c67dbd0cb",
+  "uniform/liver_lesions": "e2fb91604a7f53fb49bbb805af56b21e35f7b57ffbffeaba7be8839e04a7a24a",
+  "adaptive/clip_universal": "b04a2508a6c42184a838428c587bef6abe4c7c66618494c3f60bc2b37d189bc1",
+  "adaptive/liver_vessels": "c61cf24e510cf9b3b44d7d558bc8be198a799d502b53cbc2c5bef81182d95edf",
+  "adaptive/liver_lesions": "053a47bcd3e5318d7202934a5557fc7b3b1aa80cabd94b4bc36fbfadcb257164"
+}

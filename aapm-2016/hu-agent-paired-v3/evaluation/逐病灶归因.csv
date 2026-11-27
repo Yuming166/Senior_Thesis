@@ -1,0 +1,32 @@
+﻿case,lesion,diagnosis,proposed,authorized,actions_on_center,unenhanced_low_miss,routine_recoverable,low,baseline,guided,routine,ring_fraction,low_ring_minus_core_HU,baseline_ring_minus_core_HU,guided_ring_minus_core_HU,routine_ring_minus_core_HU,guided_changed_core_voxels
+L067,L067_1,Hemangioma,,,,0,0,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.633,54.735,54.294,54.294,53.573,0
+L067,L067_2,Hemangioma,,,,1,0,,,,,0.234,31.55,29.562,29.562,28.275,0
+L067,L067_3,Post op/Post RFA defect,,,,1,0,,,,,0.335,47.063,43.675,43.675,47.116,0
+L067,L067_4,Benign cyst,,,,1,1,,,,clip_universal|liver_lesions,1.0,60.368,37.329,37.329,80.631,0
+L067,L067_5,Benign cyst,,,,1,1,,clip_universal|liver_lesions,clip_universal|liver_lesions,liver_lesions,1.0,62.587,48.377,48.377,77.183,0
+L096,L096_1,Cancer (metastasis),,,,0,0,clip_universal,clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.697,-1.04,-2.028,-2.028,-0.056,0
+L096,L096_2,Cancer (metastasis),,,,0,0,clip_universal,clip_universal|liver_lesions,clip_universal|liver_lesions,clip_universal,0.861,20.131,17.611,17.611,17.523,0
+L096,L096_3,Hemangioma,,,,1,1,,,,clip_universal,0.64,-17.532,-19.151,-19.151,-14.615,0
+L096,L096_4,Cancer (metastasis),,,,1,0,,,,,1.0,22.44,13.027,13.027,19.512,0
+L096,L096_5,Vascular - Perfusion defect,,,,0,0,clip_universal,clip_universal,clip_universal,clip_universal,0.367,-1.015,-0.492,-0.492,1.783,0
+L143,L143_1,Cancer (metastasis),L143-C02,L143-C02,protect,0,0,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,1.0,45.017,41.306,41.848,46.694,181
+L143,L143_2,Benign cyst,,,,0,0,clip_universal,,,clip_universal|liver_lesions,1.0,43.782,14.816,14.816,44.938,0
+L143,L143_3,Cancer (metastasis),L143-C17,L143-C17,protect,0,0,clip_universal|liver_lesions,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.897,39.041,31.81,32.795,39.032,178
+L143,L143_4,Cancer (metastasis),,,,1,1,,,,liver_lesions,0.595,23.122,17.195,17.195,22.49,0
+L192,L192_1,Cancer (metastasis),,,,1,0,,,,,1.0,18.751,10.594,10.594,18.956,0
+L192,L192_2,Cancer (metastasis),,,,1,0,,,,,0.831,33.401,30.66,30.66,40.13,0
+L192,L192_3,Cancer (metastasis),,,,1,0,,,,,1.0,30.989,14.859,14.859,28.576,0
+L192,L192_4,Cancer (metastasis),,,,0,0,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,1.0,28.51,27.648,27.648,29.502,0
+L192,L192_5,Cancer (metastasis),,,,1,0,,,,,0.727,30.542,23.916,23.916,27.304,0
+L286,L286_1,Cancer (metastasis),,,,0,0,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.844,29.749,21.322,21.322,28.169,0
+L291,L291_1,Cancer (metastasis),L291-C14,,,1,0,,liver_lesions,liver_lesions,,0.935,-60.53,-63.498,-63.498,-60.81,0
+L291,L291_2,Cancer (metastasis),,,,0,0,liver_lesions,liver_lesions,liver_lesions,liver_lesions,0.737,-25.829,-25.112,-25.112,-28.099,0
+L291,L291_3,Cancer (metastasis),,,,1,1,,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,1.0,5.34,3.129,3.129,6.891,0
+L291,L291_4,Cancer (metastasis),,,,0,0,liver_lesions,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.822,-8.121,-8.836,-8.836,-7.489,0
+L291,L291_5,Cancer (metastasis),,,,1,1,,clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.561,-0.781,-1.825,-1.825,1.008,0
+L291,L291_6,Focal fat/focal fatty sparing,,,,1,0,,,,,0.66,-23.085,-19.834,-19.834,-31.116,0
+L291,L291_7,Focal fat/focal fatty sparing,,,,1,0,,,,,0.599,28.237,28.603,28.603,29.196,0
+L291,L291_8,Focal fat/focal fatty sparing,,,,1,1,,clip_universal,clip_universal,clip_universal,0.941,7.39,1.216,1.216,1.134,0
+L310,L310_1,Cancer (metastasis),L310-C14,L310-C14,protect,0,0,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.982,38.399,37.81,37.756,40.879,58
+L506,L506_1,Cancer (metastasis),L506-C02,L506-C02,protect,0,0,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,0.851,49.291,45.797,46.099,52.675,257
+L506,L506_2,Cancer (metastasis),,,,0,0,clip_universal,clip_universal,clip_universal,clip_universal,0.507,-7.257,-6.661,-6.661,-2.675,0

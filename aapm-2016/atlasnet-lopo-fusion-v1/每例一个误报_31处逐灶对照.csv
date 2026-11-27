@@ -1,0 +1,32 @@
+﻿患者,标注病灶,诊断,原模型命中,判别头命中,融合命中,融合相对原模型,融合匹配候选,本折判别头权重
+L067,L067_1,Hemangioma,1,0,0,丢失,,0.75
+L067,L067_2,Hemangioma,0,0,0,均漏,,0.75
+L067,L067_3,Post op/Post RFA defect,0,0,0,均漏,,0.75
+L067,L067_4,Benign cyst,0,0,0,均漏,,0.75
+L067,L067_5,Benign cyst,0,0,0,均漏,,0.75
+L096,L096_1,Cancer (metastasis),1,1,1,保住,L096-H0001,0.0
+L096,L096_2,Cancer (metastasis),0,0,0,均漏,,0.0
+L096,L096_3,Hemangioma,0,0,0,均漏,,0.0
+L096,L096_4,Cancer (metastasis),0,0,0,均漏,,0.0
+L096,L096_5,Vascular - Perfusion defect,0,0,0,均漏,,0.0
+L143,L143_1,Cancer (metastasis),1,1,1,保住,L143-H0001,0.0
+L143,L143_2,Benign cyst,0,0,0,均漏,,0.0
+L143,L143_3,Cancer (metastasis),0,0,0,均漏,,0.0
+L143,L143_4,Cancer (metastasis),0,0,0,均漏,,0.0
+L192,L192_1,Cancer (metastasis),0,0,0,均漏,,0.0
+L192,L192_2,Cancer (metastasis),0,0,0,均漏,,0.0
+L192,L192_3,Cancer (metastasis),0,0,0,均漏,,0.0
+L192,L192_4,Cancer (metastasis),0,0,0,均漏,,0.0
+L192,L192_5,Cancer (metastasis),0,0,0,均漏,,0.0
+L286,L286_1,Cancer (metastasis),1,1,1,保住,L286-H0001,0.0
+L291,L291_1,Cancer (metastasis),0,0,0,均漏,,0.0
+L291,L291_2,Cancer (metastasis),0,0,0,均漏,,0.0
+L291,L291_3,Cancer (metastasis),0,0,0,均漏,,0.0
+L291,L291_4,Cancer (metastasis),0,0,0,均漏,,0.0
+L291,L291_5,Cancer (metastasis),0,0,0,均漏,,0.0
+L291,L291_6,Focal fat/focal fatty sparing,0,0,0,均漏,,0.0
+L291,L291_7,Focal fat/focal fatty sparing,0,0,0,均漏,,0.0
+L291,L291_8,Focal fat/focal fatty sparing,0,0,0,均漏,,0.0
+L310,L310_1,Cancer (metastasis),1,1,1,保住,L310-H0001,0.0
+L506,L506_1,Cancer (metastasis),1,1,1,保住,L506-H0001,0.85
+L506,L506_2,Cancer (metastasis),0,0,0,均漏,,0.85

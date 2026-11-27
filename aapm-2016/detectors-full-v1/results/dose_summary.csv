@@ -1,0 +1,5 @@
+﻿model,quarter_tp,routine_tp,both,routine_only,quarter_only,neither,quarter_fp,routine_fp,target17_routine_detected,target9_metastases_routine_detected
+clip_universal,12,18,12,6,0,13,87,54,5,2
+liver_lesions,9,16,9,7,0,15,17,15,5,3
+liver_vessels,6,11,6,5,0,20,4,2,2,2
+any,14,21,14,7,0,10,,,7,3

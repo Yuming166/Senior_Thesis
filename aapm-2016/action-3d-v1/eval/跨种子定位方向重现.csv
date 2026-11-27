@@ -1,0 +1,7 @@
+﻿arm,sites,repeat_rescues,repeat_losses,gain_turns_loss,loss_turns_gain
+center,240,4,7,0,0
+matched,240,3,6,1,0
+old,240,11,24,0,0
+standard,240,0,0,0,0
+twin,240,3,6,0,0
+wrong,240,5,4,0,0

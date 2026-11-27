@@ -1,0 +1,8 @@
+{
+  "case": "L221",
+  "sha256": "7c3fb180d049b37774928a141c4c06abcdd9625a215b9fff8ddebbf43ea702b1",
+  "ld_sha256": "07df98a21cb7cc5f68bd69d94019465d6781c1afce6faf614821abc32f3fd2ce",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "input_only": "low-dose CT in native HU",
+  "instance_metadata_source": "low"
+}

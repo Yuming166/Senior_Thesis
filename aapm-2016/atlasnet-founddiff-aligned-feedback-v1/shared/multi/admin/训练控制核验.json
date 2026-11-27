@@ -1,0 +1,36 @@
+{
+  "bitwise_common_initial_model_and_optimizer": true,
+  "same_sample_and_task_schedule": true,
+  "updates_by_factor": {
+    "A": {
+      "active": {},
+      "nonzero": {}
+    },
+    "B": {
+      "active": {
+        "R": 20
+      },
+      "nonzero": {
+        "R": 20
+      }
+    },
+    "C": {
+      "active": {
+        "K": 20
+      },
+      "nonzero": {
+        "K": 2
+      }
+    },
+    "D": {
+      "active": {
+        "R": 20,
+        "K": 20
+      },
+      "nonzero": {
+        "R": 20,
+        "K": 2
+      }
+    }
+  }
+}

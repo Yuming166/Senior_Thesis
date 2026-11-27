@@ -1,0 +1,11 @@
+{
+  "batch_in_epoch": 90,
+  "batch_loss": 0.01791207864880562,
+  "batches_per_epoch": 136,
+  "epoch": 1,
+  "gpu": "2",
+  "held_out": "L506",
+  "step": 90,
+  "total_steps": 27200,
+  "updated_utc": "2026-11-21T09:20:04.143949+00:00"
+}

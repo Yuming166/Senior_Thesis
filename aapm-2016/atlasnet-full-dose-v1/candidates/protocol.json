@@ -1,0 +1,29 @@
+{
+  "dose": "regular",
+  "ct_root": "/mnt/data/ymgao/aapm-2016/detectors-full-v1/ct",
+  "inference_root": "/mnt/data/ymgao/aapm-2016/atlasnet-full-dose-v1/inference",
+  "model_sha256": {
+    "fold_all/checkpoint_final.pth": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+    "dataset.json": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+    "plans.json": "a3f3793f3ed53679f81f3c8fa5ffc0072aa951c54d7ad6c3d514ea83ed94188f"
+  },
+  "paired_geometry_sha256": "957ae3907b0c87c025e035cf1eae5bf45ef348f3d7424ca11dc40d656f8571b6",
+  "original_rule_sha256": "844b6c242e7ecd4d4e46234daf5945a66495bf23d2a1b754cfdc063b7f33a143",
+  "original_extractor_sha256": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df",
+  "driver_sha256": "127e6d3ac0653a0cff69ff79c1b4e4ca00c4b227789a26e78cb1230c61977d69",
+  "cohort": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "primary_k": 5,
+  "matches_low_dose_geometry": true,
+  "generation": "Per-case regular-dose label and native probability only. Reference lesions and low-dose candidates are not used."
+}

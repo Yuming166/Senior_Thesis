@@ -1,0 +1,15 @@
+{
+  "case": "L067",
+  "lesion": "L067_4",
+  "patch": "lesion_region/L067/83/276/178",
+  "warmup": 3,
+  "updates_per_arm": 9,
+  "ratio_cap": 1.0,
+  "old_task_weight": 0.08,
+  "reader_windows": 12,
+  "reader_mirrors": 8,
+  "baseline_logit": -10.550071716308594,
+  "scope_matched_logit": 2.84130859375,
+  "same_init_and_optimizer_state": true,
+  "known_location_training_only": true
+}

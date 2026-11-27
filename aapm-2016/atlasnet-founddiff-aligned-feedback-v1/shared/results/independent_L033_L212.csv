@@ -1,0 +1,17 @@
+﻿case,arm,metastases_found,known_metastases,unmatched,hit_ids
+L033,founddiff,2,2,7,L033_1|L033_2
+L033,fidelity_time,2,2,8,L033_1|L033_2
+L033,response_300,2,2,6,L033_1|L033_2
+L033,features_300,2,2,7,L033_1|L033_2
+L081,founddiff,0,0,3,L081_1|L081_3|L081_7
+L081,fidelity_time,0,0,4,L081_1|L081_3|L081_7
+L081,response_300,0,0,2,L081_1|L081_3|L081_7
+L081,features_300,0,0,3,L081_1|L081_3|L081_7
+L160,founddiff,2,3,6,L160_1|L160_3|L160_4
+L160,fidelity_time,2,3,6,L160_1|L160_3|L160_4
+L160,response_300,3,3,10,L160_1|L160_2|L160_3|L160_4
+L160,features_300,2,3,8,L160_1|L160_3|L160_4
+L212,founddiff,0,0,5,L212_2|L212_3
+L212,fidelity_time,0,0,9,L212_2|L212_3
+L212,response_300,0,0,4,L212_1|L212_2|L212_3
+L212,features_300,0,0,4,L212_1|L212_2|L212_3

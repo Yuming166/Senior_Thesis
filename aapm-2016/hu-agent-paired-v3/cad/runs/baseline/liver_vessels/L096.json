@@ -1,0 +1,13 @@
+{
+  "arm": "baseline",
+  "model": "liver_vessels",
+  "case": "L096",
+  "seconds": 35.22,
+  "gpu": "3",
+  "free_mib_at_start": 23596,
+  "input_nifti_sha256": "f13f761864b62a572a67c4f06f760443583df2a79ecdc9876e5d09dbfb53ef9c",
+  "mask_sha256": "6d8173902a2beede7ad78b58091bec58c115351e23315932518d218aff04cf1e",
+  "torch_version": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 4090",
+  "completed_local": "2026-11-21T10:47:51+0800"
+}

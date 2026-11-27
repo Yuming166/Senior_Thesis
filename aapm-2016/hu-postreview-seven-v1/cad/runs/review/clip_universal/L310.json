@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "clip_universal",
+  "case": "L310",
+  "execution": "reuse",
+  "input_nifti_sha256": "25e3590cc905ca6695c7ac36e6ffa2835b77bd12cffbb571dab2fa23c668d9db",
+  "mask_sha256": "531a47cfb8ccc045309ec6f9fa03427d350a8fd07b052d7ee23af7827f69d816",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/clip_universal/L310.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/clip_universal/L310.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T12:52:02+0800"
+}

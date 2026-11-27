@@ -1,0 +1,14 @@
+{
+  "target_strong/clip_universal": "8632b3191e57c38f9f5addfcc51b794c0385786a6e85552f657298fa5fcad2eb",
+  "target_weak/clip_universal": "7291eaaecbe4edfc7fd10cc470022245c388a76b1b0905b6d5804e7f855939f4",
+  "sham_strong/clip_universal": "6d2a9bf92ffce27cdc5aa63a47b672865a2da456a077d9664314b34b8a4ed8f6",
+  "sham_weak/clip_universal": "6215794d4a19deb63d210f5353f3b24cfdf0bfb79894c3cb8a2406db7d1ec221",
+  "target_strong/liver_vessels": "423651065764fdf9941d61dd6f9b678b742c7fcb0b2bcbf1ef11b201d0f3dd7c",
+  "target_strong/liver_lesions": "0f6b705ba2f24ab6debbaa6aa4ce22f9b9f2ff1f803ff87539b8d1338f5a6d8a",
+  "target_weak/liver_vessels": "05bb23570e35c0dce10e0102a1ad49c1e2aa4eb028b325a8124983a8513110cc",
+  "sham_strong/liver_vessels": "983aadda3d691adc54fa2bcfcb22ba569f066f8659286d0b162dfd249f6ece94",
+  "target_weak/liver_lesions": "d07e4e2a3f63daa6377e1c6853ff66e6a26cfaa25a8d0a21c9bb762458601550",
+  "sham_weak/liver_vessels": "8a8fcd04b63631e685bebfbd24dd5b2e7d6a327701d40ecf482f88cad3a360f7",
+  "sham_strong/liver_lesions": "5ef453df8849ad8df7ebb355428c28b12fb5d6f17d73fa395fef21cc6456697a",
+  "sham_weak/liver_lesions": "35d51bde1bfff9ccc74f831fa1e13a8a275d8f74436661260a08c90fc5dc80e9"
+}

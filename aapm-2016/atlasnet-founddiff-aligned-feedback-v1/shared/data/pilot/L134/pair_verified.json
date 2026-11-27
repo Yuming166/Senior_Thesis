@@ -1,0 +1,39 @@
+{
+  "case": "L134",
+  "study_uid": "1.2.840.113713.4.100.1.2.193583832119458967384053980403088",
+  "series_uids": {
+    "low": {
+      "uid": "1.2.840.113713.4.100.1.2.238970415511440716918806498891984",
+      "study_uid": "1.2.840.113713.4.100.1.2.193583832119458967384053980403088",
+      "listed_files": 217,
+      "bytes": 114272290,
+      "prefix": "s3://idc-open-data/ece41a81-f062-44b2-a542-336789c804d3/*"
+    },
+    "routine": {
+      "uid": "1.2.840.113713.4.100.1.2.280720491612597289919952784713018",
+      "study_uid": "1.2.840.113713.4.100.1.2.193583832119458967384053980403088",
+      "listed_files": 217,
+      "bytes": 114271872,
+      "prefix": "s3://idc-open-data/4e06e3c7-b86b-4086-961c-4994df0c0f13/*"
+    }
+  },
+  "shape": [
+    512,
+    512,
+    217
+  ],
+  "maximum_matching_origin_delta_mm": 0.0,
+  "voxel_spacing_mm": [
+    0.6640625,
+    0.6640625,
+    3.0
+  ],
+  "kernel": "B30f",
+  "slice_thickness_mm": 5.0,
+  "source_proxy": false,
+  "archive_sha256": {
+    "low": "c61247e23ea1cd8b7b258daa95922c8b1f3d63601cc76a0707869ddf51b5e837",
+    "routine": "6bf81a40b996a60c00d2d2fafc61f068d986eed85f25b5cb7467401a75d5fb04"
+  },
+  "training_use": "paired HU only until the official clinical annotation is available"
+}

@@ -1,0 +1,9 @@
+{
+  "selection_sha256": "b1d576a419ea5a5f6a0f81ecfcb7cb2304411405792a1a111e061918ed535086",
+  "tables_sha256": {
+    "all.json": "f4302e574d4df8b8435d2e9f3c2a551064bed000c5e1f3afab8585dba6f8140a",
+    "all_candidates.csv": "3fcf61cd0ac2f1f79e333460127da258c4c270da64e52351297b3572cda52387",
+    "all_lesions.csv": "2b3485869ceb63cf753a917a2123aaed677a78aaaf922f645658d6643a04bf3d",
+    "target_cylinder_scores.csv": "3290bb5084491e836c82798f96c1118364962ef91fee6d4ab65c48ced3b23d08"
+  }
+}

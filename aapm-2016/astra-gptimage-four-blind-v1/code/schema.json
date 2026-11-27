@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"properties":{"candidates":{"type":"array","items":{"type":"object","additionalProperties":false,"properties":{"z":{"type":"integer"},"x":{"type":"integer"},"y":{"type":"integer"},"confidence":{"type":"integer"},"observation":{"type":"string"}},"required":["z","x","y","confidence","observation"]}}},"required":["candidates"]}

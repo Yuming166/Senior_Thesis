@@ -1,0 +1,57 @@
+{
+  "case": "L291",
+  "checkpoint_sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+  "training_cases": [
+    "L096",
+    "L143",
+    "L286",
+    "L310",
+    "L506"
+  ],
+  "held_out_cases": [
+    "L067",
+    "L109",
+    "L192",
+    "L291",
+    "L333"
+  ],
+  "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+  "native_output_slices": [
+    162,
+    161,
+    160,
+    159
+  ],
+  "native_input_slices": {
+    "162": [
+      161,
+      162,
+      163
+    ],
+    "161": [
+      160,
+      161,
+      162
+    ],
+    "160": [
+      159,
+      160,
+      161
+    ],
+    "159": [
+      158,
+      159,
+      160
+    ]
+  },
+  "model_code_sha256": "312c5ac9e33533da3db70f18ff6ee42ad70f9e1049bb62d3b38cb45553beb48d",
+  "execution": "CPU float32",
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-interface-recovery-v1/runs/M03/reconstruction/mean_hu/ct/L291.nii",
+  "volume_sha256": "adba8201fbd7056fd76596117358885019de88565e2c2f7c967d40f9ca128d69",
+  "normalization": "native HU, shared low-dose edge taper on model residual",
+  "input_modalities": [
+    "original low-dose HU"
+  ],
+  "plane_count_changed": 4
+}

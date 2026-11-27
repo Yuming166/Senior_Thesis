@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-11-21T07:19:55.586401+00:00",
+  "sha256_algorithm": "sha256",
+  "cohort": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "primary_k": 5,
+  "primary_rows": 50,
+  "hard_rows": 16,
+  "files": {
+    "primary.csv": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+    "hard_all.csv": "85b95b096e598a5ddd806abab471b3139732fa2b8ca5c26e4bfc9e5b2801c1dc",
+    "rules.json": "844b6c242e7ecd4d4e46234daf5945a66495bf23d2a1b754cfdc063b7f33a143",
+    "rules.sha256": "661042c5ff43e95c5299de0028b41ea8f57aa00dee79858574cd48daa5eee8a6",
+    "extract.py": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df",
+    "code.sha256": "45c00302e9a162bab3066041af4bf9d0cd7dee801add8167f259ab807be006ac",
+    "cases/L067/candidates.json": "41f46e79dddbe092736c098c069dc9537f34bb2fa17fe1907e05e811e923b03b",
+    "cases/L096/candidates.json": "a1d466a843dfeb4bcf381e9fa0f243e2f8d6bc849e1f43d0db1eae02d16ce349",
+    "cases/L109/candidates.json": "0dad2d4f837625946269f32bd0537e7f50dc60557165553d622cfab92f3f5845",
+    "cases/L143/candidates.json": "82c508efb4275adc1b3e5e02754a6aa34c9b0eba8eeddea7da44fb39068a415a",
+    "cases/L192/candidates.json": "aa4b249d86fc2d2ba1d1331c161c70fd21b0b3c1eb9c4533cdbf41e503a1c84b",
+    "cases/L286/candidates.json": "836c330c5da0bcbf4f019a801b8d80cc720f96d428bf6fdf64a6ef2c89b743ed",
+    "cases/L291/candidates.json": "e1d64899ad4fdc2498ed5793f937cda34cf99232e177bad23e76d7c9eb7fc3b7",
+    "cases/L310/candidates.json": "67cfcc851c7ba24ecddf25e28dbce9ad4618faed16ae65ffd69400b0da346871",
+    "cases/L333/candidates.json": "6525144c8963ed70540d09bb75374e5b585c3d9f03801fc9285971b788727671",
+    "cases/L506/candidates.json": "5250f96470b1cae66f4ecbc47a60e085799ee0234ea9d070e31c2ca6ea7d83c1"
+  }
+}

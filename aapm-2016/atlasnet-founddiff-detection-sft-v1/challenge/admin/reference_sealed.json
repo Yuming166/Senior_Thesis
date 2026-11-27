@@ -1,0 +1,12 @@
+{
+  "sha256": "28172df8a3e8b176bfac42cce521281066232f2b5a6a0e39fe2868afe2472923",
+  "n": 6,
+  "confirmed_positive": [
+    "L205",
+    "L581"
+  ],
+  "official_normal": [
+    "L554"
+  ],
+  "indeterminate_unscored": 1
+}

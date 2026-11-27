@@ -1,0 +1,13 @@
+{
+  "arm": "adaptive",
+  "model": "liver_vessels",
+  "case": "L310",
+  "execution": "reuse",
+  "input_nifti_sha256": "25e3590cc905ca6695c7ac36e6ffa2835b77bd12cffbb571dab2fa23c668d9db",
+  "mask_sha256": "3046e36b61b1326e791384beb27105feb878f19fb711ba2614389a95f8cd1666",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_vessels/L310.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_vessels/L310.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T12:34:10+0800"
+}

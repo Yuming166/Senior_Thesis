@@ -1,0 +1,11 @@
+{
+  "case": "L229",
+  "arm": "fidelity_300",
+  "channels": [
+    0,
+    1,
+    17
+  ],
+  "origin_label_logit": "signed official staged inputs",
+  "exact": true
+}

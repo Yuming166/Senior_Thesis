@@ -1,0 +1,4 @@
+﻿condition,site_peak_abs_median,site_peak_abs_p95,site_peak_abs_max,peaks_over_half_HU,peaks_over_one_HU
+empty,0.0,0.0,0.0,0,0
+nodules,0.5240249633789062,1.5911304950714111,2.6740264892578125,129,47
+vessel,0.5231552124023438,1.594855546951294,2.5350723266601562,128,45

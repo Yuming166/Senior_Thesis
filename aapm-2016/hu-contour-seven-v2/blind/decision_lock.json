@@ -1,0 +1,8 @@
+{
+  "decision_file": "locked_decisions.json",
+  "decision_sha256": "3d809e33196d7f1af81baf223970789a711334f286f5db65bcd5df87b37b2584",
+  "number_of_positions": 14,
+  "materials_sha256": "8914e95b3720d2184dac651ae659b47845f97ce04d2013ac380268f803b330ab",
+  "rules_sha256": "fef54403b97b742227ad5d65d66ada3eb16461d0777116f442890804295f266a",
+  "map_sha256": "48dbffbc1397447e80f0e19649f1f415b3057b7f23117663f2b36bf033e21ba3"
+}

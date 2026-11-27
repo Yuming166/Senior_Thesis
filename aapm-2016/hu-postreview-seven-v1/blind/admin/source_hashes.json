@@ -1,0 +1,30 @@
+{
+  "sites": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "prior_decisions": "7e03ecaf08139f2e2acbe1001b52a76d16806958f08bef97e86bbb30e714f025",
+  "volumes": {
+    "L067": {
+      "detectors-v1/ct/L067.nii": "a0e7fb1c5ac2d79c6bc22ca3aa9033762d1dc0cbe101ed11d2daa8777dafe9bd",
+      "hu-agent-paired-v3/generator/L067-baseline.nii.gz": "628a005bae3c89f27abd50c5d888ff2e671f77b13bae41245fcdeb2eee3efaf1",
+      "hu-contour-seven-v2/generator/L067-old.nii.gz": "eeeb6ddad1d7aab94638d66ac8d5190ae8c1ccb82b5e4e3d43b49d96712c1b45",
+      "hu-contour-seven-v2/generator/L067-uniform.nii.gz": "dc259d61ef480f18ff3f27bbe5fba4e90cfd14043d9225ff598a763e07df1fa9"
+    },
+    "L096": {
+      "detectors-v1/ct/L096.nii": "32ea8be6d9e03fa926a970cd7b8080d5a0ecdc5fd07f87fe791ededb974e6a56",
+      "hu-agent-paired-v3/generator/L096-baseline.nii.gz": "7c9cabc0178d5435206bb0b59eed9154555edb473e351b7eb81c89fc8529c16b",
+      "hu-contour-seven-v2/generator/L096-old.nii.gz": "04c0a972ba528a5ca4b7e4a995c816ffbc3fa93f158a59d6546577130d398a3e",
+      "hu-contour-seven-v2/generator/L096-uniform.nii.gz": "1f2f402e5a10848700e1e745b98cb92d36fbd3551c28155ce1a152a4d2ef9d99"
+    },
+    "L143": {
+      "detectors-v1/ct/L143.nii": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+      "hu-agent-paired-v3/generator/L143-baseline.nii.gz": "91dcdc37f232dfcd073b20fd2b49c126beaf79834c4fdd335c817d284f684a5b",
+      "hu-contour-seven-v2/generator/L143-old.nii.gz": "6c124029a73d76bcac19bcd9d55a11499749ce2b64a95234abd66073f9a20376",
+      "hu-contour-seven-v2/generator/L143-uniform.nii.gz": "a3b3f434ddb4e2eb46e7a533d012cd5f75e4a0667324545cb116b4dfd15c5442"
+    },
+    "L291": {
+      "detectors-v1/ct/L291.nii": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+      "hu-agent-paired-v3/generator/L291-baseline.nii.gz": "854f549f5eb18a1e6e146a9ff8e51443be482eae29d7d2ffc3ae68b0c0bf16ae",
+      "hu-contour-seven-v2/generator/L291-old.nii.gz": "792b5d4820ede0cdd388a9fb44935613ae80749009c5d8aad846d7a4fb81195f",
+      "hu-contour-seven-v2/generator/L291-uniform.nii.gz": "dc43a10e8654aabd5a61e6667ae1164a148ec8f83ae1361496ed5930da1888c3"
+    }
+  }
+}

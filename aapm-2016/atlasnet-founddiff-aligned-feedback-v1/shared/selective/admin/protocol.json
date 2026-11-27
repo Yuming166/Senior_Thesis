@@ -1,0 +1,64 @@
+{
+  "folds": [
+    [
+      "L077",
+      "L299"
+    ],
+    [
+      "L175",
+      "L273"
+    ],
+    [
+      "L229",
+      "L057"
+    ],
+    [
+      "L071",
+      "L210"
+    ],
+    [
+      "L150",
+      "L203"
+    ]
+  ],
+  "train": [
+    "L057",
+    "L071",
+    "L077",
+    "L150",
+    "L175",
+    "L203",
+    "L210",
+    "L229",
+    "L273",
+    "L299"
+  ],
+  "development": [
+    "L033",
+    "L049",
+    "L081",
+    "L125",
+    "L160",
+    "L193",
+    "L212",
+    "L221"
+  ],
+  "locked": [
+    "L004",
+    "L064",
+    "L107",
+    "L131",
+    "L148",
+    "L170",
+    "L220",
+    "L232"
+  ],
+  "training_manifest": "43fc54a89ba0f9782911621fe6b755031651a71d67e6d8bb148725076fbd73ab",
+  "full_model_sha256": "2da75f616fe1d2b1766e4ec2d26d1e75202c45a7a2883cfb42ec75c7217c4c8e",
+  "updates": 22660,
+  "warmup": 10,
+  "selector": "patient-cross-fit ridge on paired local HU benefit",
+  "patch": "16 mm cells, 5 raw adjacent planes; soft taper only inside selected support",
+  "feature_input": "original low dose only; derived liver mask restricts coverage",
+  "criteria": "patient-balanced paired HU benefit; no development images or annotations for rule fit"
+}

@@ -1,0 +1,456 @@
+{
+  "sites_path": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/sites/sites.json",
+  "sites_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "baseline_method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "untouched_previous_sampler": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/paired.py",
+  "wrapper_sha256": "506a5ed22d2cacdb33e2d0e93eefaf22bc4146d659d38be93358908402fd7a72",
+  "cohort": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "affected_cases": [
+    "L067",
+    "L096",
+    "L143",
+    "L291"
+  ],
+  "arms": [
+    "target_strong",
+    "target_weak",
+    "sham_strong",
+    "sham_weak"
+  ],
+  "actions_fraction_cap_hu": {
+    "target_strong": [
+      0.35,
+      8.0
+    ],
+    "target_weak": [
+      0.5,
+      12.0
+    ],
+    "sham_strong": [
+      0.35,
+      8.0
+    ],
+    "sham_weak": [
+      0.5,
+      12.0
+    ]
+  },
+  "diffusion_updates_at_last_two_steps": [
+    0.5,
+    1.0
+  ],
+  "export_dtype": "int16 HU",
+  "records": [
+    {
+      "case": "L067",
+      "arm": "target_strong",
+      "actions": 2,
+      "changed_voxels": 507,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L067-target_strong.nii.gz",
+      "output_sha256": "b6cd41074aa9b0e31d9ab01e9366f085fdf0093fdf79b8e1c1f9bd6df85beda4",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L067",
+      "arm": "target_weak",
+      "actions": 2,
+      "changed_voxels": 564,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L067-target_weak.nii.gz",
+      "output_sha256": "c38b39189c5ee3fdb2e13280120667366fd82a63892775c94b56a234747eaee3",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L067",
+      "arm": "sham_strong",
+      "actions": 2,
+      "changed_voxels": 492,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L067-sham_strong.nii.gz",
+      "output_sha256": "197c41567d1539131c1f5b686a236f8110ec75bda3e5e085fa95341d403afad1",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L067",
+      "arm": "sham_weak",
+      "actions": 2,
+      "changed_voxels": 553,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L067-sham_weak.nii.gz",
+      "output_sha256": "3f1f192a05b607f73caad4d02505e86e04eb85c9052b909bbd4685ec9f069f75",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L096",
+      "arm": "target_strong",
+      "actions": 1,
+      "changed_voxels": 783,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L096-target_strong.nii.gz",
+      "output_sha256": "6a3c17a8d5236220efe2cc93e7304de2b83e9c6171f7e0c93743e03b807e6643",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L096",
+      "arm": "target_weak",
+      "actions": 1,
+      "changed_voxels": 873,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L096-target_weak.nii.gz",
+      "output_sha256": "7ca961c008b31995e1c78aa3e0a3558c9a08a1bbe6ac1094272690d6a256513a",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L096",
+      "arm": "sham_strong",
+      "actions": 1,
+      "changed_voxels": 789,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L096-sham_strong.nii.gz",
+      "output_sha256": "a7c28316c492a33ae77682c385863c2d80eda9d2c28af0814f38fcaefdcf6cb2",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L096",
+      "arm": "sham_weak",
+      "actions": 1,
+      "changed_voxels": 868,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L096-sham_weak.nii.gz",
+      "output_sha256": "569859e304fd5494df8bd46b8c2d5b970783c37cade1e0d1e82288ee65d550db",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L143",
+      "arm": "target_strong",
+      "actions": 1,
+      "changed_voxels": 922,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L143-target_strong.nii.gz",
+      "output_sha256": "41362c048fad524e3208d8715d0df0343fa7d5caec80e8a83a28e890ac3c38bd",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L143",
+      "arm": "target_weak",
+      "actions": 1,
+      "changed_voxels": 989,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L143-target_weak.nii.gz",
+      "output_sha256": "67c8c995fd26a3fab38b18efabf99ada04ed7f96de9942d5d086bb05e68cb3d9",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L143",
+      "arm": "sham_strong",
+      "actions": 1,
+      "changed_voxels": 902,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L143-sham_strong.nii.gz",
+      "output_sha256": "d4492312da1388f9b8cf17f08828522ddb28895d066630c6f4c5e161a2ecd894",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L143",
+      "arm": "sham_weak",
+      "actions": 1,
+      "changed_voxels": 987,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L143-sham_weak.nii.gz",
+      "output_sha256": "ee87f700924ca0c26a47d39a31d4390117bcb90ec0cff98168a2053fb8d7d3d6",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L291",
+      "arm": "target_strong",
+      "actions": 3,
+      "changed_voxels": 7036,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L291-target_strong.nii.gz",
+      "output_sha256": "3ec24a490a2abd2e8c37127f8cdb15dd2120ee54ae3efee2a677dc277e519846",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L291",
+      "arm": "target_weak",
+      "actions": 3,
+      "changed_voxels": 7548,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L291-target_weak.nii.gz",
+      "output_sha256": "8b9f6ee7c443d18412e8805adcdb270008826e6f3f4e554ec30c72e80e9db0d8",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L291",
+      "arm": "sham_strong",
+      "actions": 3,
+      "changed_voxels": 6909,
+      "max_abs_delta_hu": 8,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L291-sham_strong.nii.gz",
+      "output_sha256": "c18c8110a42e594ac8adc7a29d871b3fb31f49c0d529d06beb1dd445f6574cf9",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L291",
+      "arm": "sham_weak",
+      "actions": 3,
+      "changed_voxels": 7469,
+      "max_abs_delta_hu": 12,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L291-sham_weak.nii.gz",
+      "output_sha256": "e4416e6aa8e3ea0b74ef54a8883a27943ba12c5d786c390efa40341492e82160",
+      "storage": "generated NIfTI"
+    },
+    {
+      "case": "L109",
+      "arm": "target_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L109-target_strong.nii.gz",
+      "output_sha256": "de7f8ced0d47bc956ee20d6c0b9566b54dfde8f0a8c271144b4d29db4c529858",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L109",
+      "arm": "target_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L109-target_weak.nii.gz",
+      "output_sha256": "de7f8ced0d47bc956ee20d6c0b9566b54dfde8f0a8c271144b4d29db4c529858",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L109",
+      "arm": "sham_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L109-sham_strong.nii.gz",
+      "output_sha256": "de7f8ced0d47bc956ee20d6c0b9566b54dfde8f0a8c271144b4d29db4c529858",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L109",
+      "arm": "sham_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L109-sham_weak.nii.gz",
+      "output_sha256": "de7f8ced0d47bc956ee20d6c0b9566b54dfde8f0a8c271144b4d29db4c529858",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L192",
+      "arm": "target_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L192-target_strong.nii.gz",
+      "output_sha256": "163b1c606ea51813de81e979783bb4db56d911550be1863bb8a42eb8f0c8cf45",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L192",
+      "arm": "target_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L192-target_weak.nii.gz",
+      "output_sha256": "163b1c606ea51813de81e979783bb4db56d911550be1863bb8a42eb8f0c8cf45",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L192",
+      "arm": "sham_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L192-sham_strong.nii.gz",
+      "output_sha256": "163b1c606ea51813de81e979783bb4db56d911550be1863bb8a42eb8f0c8cf45",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L192",
+      "arm": "sham_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L192-sham_weak.nii.gz",
+      "output_sha256": "163b1c606ea51813de81e979783bb4db56d911550be1863bb8a42eb8f0c8cf45",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L286",
+      "arm": "target_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L286-target_strong.nii.gz",
+      "output_sha256": "6a8697a14daa28c3991188069ec8ec4c5810107fbdb8bad0a0848a56c1a04db7",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L286",
+      "arm": "target_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L286-target_weak.nii.gz",
+      "output_sha256": "6a8697a14daa28c3991188069ec8ec4c5810107fbdb8bad0a0848a56c1a04db7",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L286",
+      "arm": "sham_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L286-sham_strong.nii.gz",
+      "output_sha256": "6a8697a14daa28c3991188069ec8ec4c5810107fbdb8bad0a0848a56c1a04db7",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L286",
+      "arm": "sham_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L286-sham_weak.nii.gz",
+      "output_sha256": "6a8697a14daa28c3991188069ec8ec4c5810107fbdb8bad0a0848a56c1a04db7",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L310",
+      "arm": "target_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L310-target_strong.nii.gz",
+      "output_sha256": "3c682e1ff430b170e2286bc5780968c74aa7c0217d4613e1f6e1f0007e88581a",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L310",
+      "arm": "target_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L310-target_weak.nii.gz",
+      "output_sha256": "3c682e1ff430b170e2286bc5780968c74aa7c0217d4613e1f6e1f0007e88581a",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L310",
+      "arm": "sham_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L310-sham_strong.nii.gz",
+      "output_sha256": "3c682e1ff430b170e2286bc5780968c74aa7c0217d4613e1f6e1f0007e88581a",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L310",
+      "arm": "sham_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L310-sham_weak.nii.gz",
+      "output_sha256": "3c682e1ff430b170e2286bc5780968c74aa7c0217d4613e1f6e1f0007e88581a",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L333",
+      "arm": "target_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L333-target_strong.nii.gz",
+      "output_sha256": "008b141160ab6d07c635f068373da9fd9658790c397f5df463749b3dcb3892c3",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L333",
+      "arm": "target_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L333-target_weak.nii.gz",
+      "output_sha256": "008b141160ab6d07c635f068373da9fd9658790c397f5df463749b3dcb3892c3",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L333",
+      "arm": "sham_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L333-sham_strong.nii.gz",
+      "output_sha256": "008b141160ab6d07c635f068373da9fd9658790c397f5df463749b3dcb3892c3",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L333",
+      "arm": "sham_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L333-sham_weak.nii.gz",
+      "output_sha256": "008b141160ab6d07c635f068373da9fd9658790c397f5df463749b3dcb3892c3",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L506",
+      "arm": "target_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L506-target_strong.nii.gz",
+      "output_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L506",
+      "arm": "target_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L506-target_weak.nii.gz",
+      "output_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L506",
+      "arm": "sham_strong",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L506-sham_strong.nii.gz",
+      "output_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+      "storage": "symbolic link to original no-guidance baseline"
+    },
+    {
+      "case": "L506",
+      "arm": "sham_weak",
+      "actions": 0,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L506-sham_weak.nii.gz",
+      "output_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+      "storage": "symbolic link to original no-guidance baseline"
+    }
+  ]
+}

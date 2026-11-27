@@ -1,0 +1,11 @@
+﻿seed,arm,standard,oracle,reducible_misses,potentially_lost
+1,old,75,103,28,59
+1,matched,75,88,13,13
+1,wrong,75,89,14,12
+1,center,75,89,14,16
+1,twin,75,87,12,13
+2,old,78,104,26,62
+2,matched,78,87,9,15
+2,wrong,78,92,14,14
+2,center,78,89,11,18
+2,twin,78,87,9,15

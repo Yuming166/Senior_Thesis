@@ -1,0 +1,27 @@
+{
+  "case": "L143",
+  "spacing_mm": [
+    0.8203125,
+    0.8203125,
+    2.0
+  ],
+  "native_side": 64,
+  "input_planes": 5,
+  "output_planes": 3,
+  "total_training_patches": 48,
+  "stratum_counts": {
+    "lesion_region": 20,
+    "normal_liver": 18,
+    "vessel": 10
+  },
+  "frozen_founddiff_slices": 55,
+  "vessel_label": 1,
+  "source_sha256": {
+    "ld": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+    "routine": "ca90ca2b727b2ea691c519eb06af2137a374e74c79dbd101084c271e71f97cad",
+    "liver": "897693ff76defe2ce6e3c74ae1d739bbd982865cd767c7bc0710e1b79cddcfa2",
+    "vessels": "03053154cbfce48da648dfca83a6286fedf47ce1c6417a880e75e227c88a89ee"
+  },
+  "founddiff_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "sha256": "8f22a2c286419f53f81e5ad1d07fe227a2dea8d482835c7c0c30cecd64476661"
+}

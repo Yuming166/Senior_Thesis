@@ -1,0 +1,8 @@
+{
+  "case": "L160",
+  "sha256": "23b9713f3bf4bd27d31f29ce15aacc26d8f4dfbc909e21308bcdac5b551055b2",
+  "ld_sha256": "061278f8e5410ce4990d0ba0f353368adfecd49a9b40677702e8407bd5b8039f",
+  "checkpoint_sha256": "783e00a4597ef21acaeb683093fe5246d2c6ce83c5e4983263ab48c74e9cc782",
+  "input_only": "low-dose CT in native HU",
+  "instance_metadata_source": "low"
+}

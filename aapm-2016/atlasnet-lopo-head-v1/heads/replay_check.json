@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-11-21T08:43:30.583655+00:00",
+  "oof_sha256": "24f46baed33fc7326a594bca2b1d4ba2fa811d5b1d5bb62ff5560b7df490e4ec",
+  "all_frozen_member_hashes_valid": true,
+  "implementation_lock_sha256": "085c50902ecf9808f3897f42df35123f6a03fb36a9d4cab69e5cc3b254d0e98e",
+  "pre_fit_implementation_files_match": true,
+  "complete_fresh_second_fit": "Exactly reproduced all 10 saved readout files, folds.json and oof.csv byte for byte from the same hashed inputs. train.py checked the second run against the original freeze without rewriting it.",
+  "split_check": "Every fold used 45 original candidates from the other nine patients. All added center IDs were confined to those patients. Every held-out prediction ID matched only that patient's five original candidates. All 100 decisions reproduced from recorded thresholds and OOF scores.",
+  "synthetic_isolation_check": "A separate synthetic fold ran with the held-out reference and center files absent, a zero-reference training participant, and tied baseline scores.",
+  "fold_count": 10,
+  "oof_count": 50
+}

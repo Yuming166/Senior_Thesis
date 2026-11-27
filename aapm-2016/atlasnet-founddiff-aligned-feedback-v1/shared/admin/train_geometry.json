@@ -1,0 +1,107 @@
+{
+  "L006": {
+    "annotated": 1,
+    "verified": 1,
+    "metastases_verified": 0
+  },
+  "L019": {
+    "annotated": 0,
+    "verified": 0,
+    "label_status": "unknown_without_workbook_rows"
+  },
+  "L057": {
+    "annotated": 3,
+    "verified": 3,
+    "metastases_verified": 1
+  },
+  "L071": {
+    "annotated": 6,
+    "verified": 6,
+    "metastases_verified": 5
+  },
+  "L072": {
+    "annotated": 0,
+    "verified": 0,
+    "label_status": "unknown_without_workbook_rows"
+  },
+  "L077": {
+    "annotated": 7,
+    "verified": 7,
+    "metastases_verified": 6
+  },
+  "L110": {
+    "annotated": 3,
+    "verified": 3,
+    "metastases_verified": 0
+  },
+  "L114": {
+    "annotated": 3,
+    "verified": 3,
+    "metastases_verified": 0
+  },
+  "L116": {
+    "annotated": 0,
+    "verified": 0,
+    "label_status": "unknown_without_workbook_rows"
+  },
+  "L134": {
+    "annotated": 3,
+    "verified": 3,
+    "metastases_verified": 0
+  },
+  "L150": {
+    "annotated": 6,
+    "verified": 6,
+    "metastases_verified": 6
+  },
+  "L175": {
+    "annotated": 5,
+    "verified": 5,
+    "metastases_verified": 5
+  },
+  "L178": {
+    "annotated": 2,
+    "verified": 2,
+    "metastases_verified": 0
+  },
+  "L179": {
+    "annotated": 0,
+    "verified": 0,
+    "label_status": "unknown_without_workbook_rows"
+  },
+  "L203": {
+    "annotated": 5,
+    "verified": 5,
+    "metastases_verified": 4
+  },
+  "L210": {
+    "annotated": 4,
+    "verified": 4,
+    "metastases_verified": 4
+  },
+  "L229": {
+    "annotated": 4,
+    "verified": 4,
+    "metastases_verified": 4
+  },
+  "L237": {
+    "annotated": 2,
+    "verified": 2,
+    "metastases_verified": 0
+  },
+  "L248": {
+    "annotated": 4,
+    "verified": 4,
+    "metastases_verified": 0
+  },
+  "L273": {
+    "annotated": 3,
+    "verified": 3,
+    "metastases_verified": 2
+  },
+  "L299": {
+    "annotated": 4,
+    "verified": 4,
+    "metastases_verified": 2
+  }
+}

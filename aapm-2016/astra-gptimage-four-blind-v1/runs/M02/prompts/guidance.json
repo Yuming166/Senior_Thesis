@@ -1,0 +1,10 @@
+{
+  "nominations": 0,
+  "used": null,
+  "stats": [],
+  "direct_fallback": true,
+  "reader_asset_hashes": [
+    "5b5c23a54fea3fe93c9bb060c5ff30119d210fd0ad557c9f662d4c27cb1f79f3"
+  ],
+  "reader_raw_event_log": "M02.a1795270134890185412.jsonl"
+}

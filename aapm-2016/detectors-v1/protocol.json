@@ -1,0 +1,13 @@
+{
+  "cohort": "All 10 AAPM 2016 training cases, quarter-dose B30 3-mm reconstructions; all 2378 native DICOM slices",
+  "input": "Complete CT in HU, converted from DICOM to NIfTI. No full-dose scan, official lesion coordinate or case-specific prompt used for inference.",
+  "models": {
+    "liver_lesions": "TotalSegmentator 2.18.0 task liver_lesions, official checkpoint 591, liver crop 297, output label 1",
+    "liver_vessels": "TotalSegmentator 2.18.0 task liver_vessels, official checkpoint 008, liver crop 298, output label 2",
+    "clip_universal": "ICCV 2023 CLIP-Driven Universal Model, official Swin UNETR checkpoint, liver/liver tumor classes 6/27, probability >0.5, published liver mask postprocessing, local preprocessing and native-grid export"
+  },
+  "candidates": "Use every 26-connected component of the native-grid lesion mask; report its mean x and y on its largest axial cross-section; for tied slices take the lower median in ascending z. No additional minimum-volume cutoff.",
+  "primary": "Same one-to-one Hungarian matcher as Astra and Sol. XY center must be inside reference circle, absolute z difference <= max(3, min(8, reference circle radius in mm)). Unmatched candidate counted as FP.",
+  "secondary": "Descriptive only: check each official key-slice center voxel for membership in the predicted tumor mask. This is not an independent detection or contour-Dice endpoint.",
+  "fit": "Frozen pretrained weights and published model thresholds; no fitting to AAPM."
+}

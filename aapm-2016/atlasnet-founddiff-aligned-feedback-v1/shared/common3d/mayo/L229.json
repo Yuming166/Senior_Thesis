@@ -1,0 +1,62 @@
+{
+  "case": "L229",
+  "points": [
+    {
+      "lesion": "L229_1",
+      "xyz": [
+        61.56980746260698,
+        95.38948554472206,
+        58.83050847457627
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 3.7125000000000004,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L229_2",
+      "xyz": [
+        104.34283504626315,
+        25.059847993859222,
+        45.25423728813559
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L229_3",
+      "xyz": [
+        92.19196712449362,
+        39.648973549645504,
+        39.220338983050844
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L229_4",
+      "xyz": [
+        60.60205671750086,
+        36.359316890406696,
+        30.16949152542373
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "395b0ef558b10c76ab54c7d3d3bded5d6f959b880c434d87c62634814b4aef6a",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "13a432537242cf949b66a0eb600e3873d5399130d1a114c59f4bcc6b5e2b0b41",
+    "founddiff": "8839799f788229b17f33e1423659bc91b15e06676fd24bc843eb67271bd4ecad",
+    "fidelity": "1899603da5139a98fea8d59546984163dc53b15561626c50e9f06a76ef561f19"
+  }
+}

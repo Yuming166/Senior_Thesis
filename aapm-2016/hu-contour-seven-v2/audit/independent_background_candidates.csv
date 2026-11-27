@@ -1,0 +1,5 @@
+﻿arm,model,pair,candidate,xy,z,layer5,matchwide
+baseline,liver_vessels,L291_8,L291-5,0.043062073378841714,6.0,False,True
+old,liver_vessels,L291_8,L291-5,0.18634409343429886,6.0,False,True
+uniform,liver_vessels,L291_8,L291-5,0.4482494849267045,6.0,False,True
+adaptive,liver_vessels,L291_8,L291-5,0.18634409343429886,6.0,False,True

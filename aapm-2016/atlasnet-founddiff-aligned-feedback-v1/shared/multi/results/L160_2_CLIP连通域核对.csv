@@ -1,0 +1,2 @@
+﻿case,lesion,candidate,native_spacing_x,native_spacing_y,native_spacing_z,voxels,axial_planes,predicted_component_mm3,component_peak_logit,xy_error_mm,z_error_mm
+L160,L160_2,L160-C0003,0.859375,0.859375,3.0,8,1,17.724609375,0.24324434995651245,0.4962906284456279,3.0

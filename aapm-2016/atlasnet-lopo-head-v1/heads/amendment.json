@@ -1,0 +1,8 @@
+{
+  "locked_utc": "2026-11-21T08:38:47.452829+00:00",
+  "original_protocol_sha256": "38ad19312673d55e47b31296ab8f1ed58bf69a946a39240889d02bd754a35ec7",
+  "timing": "Before frozen feature scores, training or evaluation; triggered by task scope, not results.",
+  "rationale": "Use all available annotated lesion centers from the nine training patients, particularly lesions missed by the candidate generator, while preserving the candidate comparison.",
+  "change": "Fit the single predefined readout and its preprocessing to the combined examples: 45 original training candidates (their original binary geometric eligibility targets), plus one positive embedding per official reference center from the same nine patients. Verify equality of the per-fold reference IDs and added site IDs before fitting. The held-out patient supplies exactly its five original candidate embeddings for prediction and no site, label or example for fitting, and the encoder is frozen.",
+  "thresholds": "Choose both thresholds only on the 45 original training candidates, using the existing one-to-one scorer and the original rule. Exclude lesion-centered positive examples from threshold calibration and from inference. Predictions remain the original 50 out-of-fold candidate rows. All other protocol choices are retained."
+}

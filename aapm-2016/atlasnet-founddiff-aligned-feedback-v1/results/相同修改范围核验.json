@@ -1,0 +1,21 @@
+{
+  "case": "L143",
+  "roi": "lesion_region/L143/261/168/119",
+  "native_xyz_bounds": [
+    [
+      241,
+      281
+    ],
+    [
+      148,
+      188
+    ],
+    [
+      118,
+      121
+    ]
+  ],
+  "layers": 3,
+  "common_background_equal_outside": true,
+  "original_taper_max_hu_difference": 0.0
+}

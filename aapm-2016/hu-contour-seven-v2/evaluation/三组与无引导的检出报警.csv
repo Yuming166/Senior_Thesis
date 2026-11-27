@@ -1,0 +1,17 @@
+﻿arm,model,hit_7,added_from_three,retained_from_four,not_hit_among_original_four,model_target_losses_vs_baseline,all_31,other_gains,other_losses,unmatched_10,unmatched_4
+baseline,clip_universal,4,,L067_5|L291_3|L291_5|L291_8,,,16,,,139,64
+baseline,liver_lesions,2,,L067_5|L291_3,L291_5|L291_8,,13,,,33,16
+baseline,liver_vessels,2,,L291_3|L291_5,L067_5|L291_8,,11,,,8,4
+baseline,any,4,,L067_5|L291_3|L291_5|L291_8,,,18,,,,
+old,clip_universal,4,,L067_5|L291_3|L291_5|L291_8,,,16,,,140,65
+old,liver_lesions,1,,L291_3,L067_5|L291_5|L291_8,L067_5,12,,,33,16
+old,liver_vessels,2,,L291_3|L291_5,L067_5|L291_8,,11,,,8,4
+old,any,4,,L067_5|L291_3|L291_5|L291_8,,,18,,,,
+uniform,clip_universal,5,L067_4,L067_5|L291_3|L291_5|L291_8,,,17,,,140,65
+uniform,liver_lesions,3,L067_4,L067_5|L291_3,L291_5|L291_8,,13,,L291_1,33,16
+uniform,liver_vessels,2,,L291_3|L291_5,L067_5|L291_8,,11,,,8,4
+uniform,any,5,L067_4,L067_5|L291_3|L291_5|L291_8,,,18,,L291_1,,
+adaptive,clip_universal,5,L067_4,L067_5|L291_3|L291_5|L291_8,,,17,,,139,64
+adaptive,liver_lesions,3,L067_4,L067_5|L291_3,L291_5|L291_8,,13,,L291_1,33,16
+adaptive,liver_vessels,2,,L291_3|L291_5,L067_5|L291_8,,11,,,8,4
+adaptive,any,5,L067_4,L067_5|L291_3|L291_5|L291_8,,,18,,L291_1,,

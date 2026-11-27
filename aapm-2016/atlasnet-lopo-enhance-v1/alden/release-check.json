@@ -1,0 +1,41 @@
+{
+  "method": "ALDEN-DINOv2, MICCAI 2025",
+  "status": "awaiting_reproducible_training_implementation_or_patient_isolated_checkpoints",
+  "completed_folds": [],
+  "detection_results": null,
+  "verified_on": "2026-11-21",
+  "sources": {
+    "conference_and_author_feedback": "https://papers.miccai.org/miccai-2025/0066-Paper2266.html",
+    "methods": "https://papers.miccai.org/miccai-2025/paper/2266_paper.pdf",
+    "ESAU_Net_backbone": "https://github.com/hao1635/ASCON",
+    "DINOv2_base_weights_direct": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth"
+  },
+  "release_checks": {
+    "conference_code_field": "N/A",
+    "conference_supplement_field": "Not Submitted",
+    "accessible_author_ALDEN_generator_or_training_source_found": false,
+    "searches": "Exact paper title and ALDEN-denoising searches in GitHub repository metadata/README, public author preprint and scholarly web results, local model/cache directories.",
+    "externally_released_components": "ASCON ESAU-Net generator architecture and generic DINOv2 visual pretraining. DINOv2 official direct server responded HTTP 200, 346378731 bytes on HEAD. No weights downloaded.",
+    "missing": "Author-trained ALDEN generator with held-out patient provenance for each fold or the ALDEN training recipe and implementation, including CT preprocessing, DINO input conversion, feature-map resizing for AAD fusion, and the map from generator output back to HU."
+  },
+  "paper_training": {
+    "generator": "ESAU-Net",
+    "feature_extractor": "DINOv2 ViT-base layers 4, 8, 12",
+    "discriminator": "five convolution layers, three middle AAD attention fusion blocks",
+    "loss_weights": {
+      "L1": 1,
+      "adversarial": 0.01,
+      "semantic_contrastive": 0.5
+    },
+    "temperature": 0.1,
+    "sampled_coordinates_K": 256,
+    "negative_regions_M": 32,
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "batch_size": 8,
+    "updates_per_training_run": 300000,
+    "updates_for_10_full_folds": 3000000,
+    "published_training_device": "NVIDIA H20 96 GB",
+    "published_validation": "One patient held out, nine used for training. Artifacts of a single such fit, even if released with its split, qualify only for patients absent from training."
+  }
+}

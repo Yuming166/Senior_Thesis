@@ -1,0 +1,119 @@
+{
+  "accumulation_device": "cpu",
+  "case": "L205",
+  "checkpoint": "fold_all/checkpoint_final.pth",
+  "completed_utc": "2026-11-21T18:10:03.317616+00:00",
+  "configuration": "3d_fullres",
+  "cpu_threads_inference": 3,
+  "cuda_autocast": true,
+  "cudnn": 91002,
+  "cudnn_benchmark": false,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "export_runner_sha256": "253b40a986a48b1fa1e61f17d2679238a025d623938a2504c725c420c742a6c1",
+  "gaussian": true,
+  "hard_equals_probability_gt_0.5": true,
+  "infer_runner_sha256": "253b40a986a48b1fa1e61f17d2679238a025d623938a2504c725c420c742a6c1",
+  "inference_finished_utc": "2026-11-21T18:08:30.258265+00:00",
+  "input": "complete native volume on the original CT grid; standard nnU-Net nonzero crop, normalization and planned resampling",
+  "input_preprocessed_czyx": [
+    1,
+    160,
+    320,
+    320
+  ],
+  "lesion_channel_zero_based": 17,
+  "lesion_native_hard_label": 23,
+  "logit_dtype": "torch.float16",
+  "logit_shape": [
+    18,
+    160,
+    320,
+    320
+  ],
+  "mirror_axes": [
+    0,
+    1,
+    2
+  ],
+  "mirror_ensemble_size": 8,
+  "model_dir": "/mnt/data/ymgao/aapm-2016/models/AtlasNet-Tumors/nnUnet_resencM_trained_lesion_3_organs",
+  "model_sha256": {
+    "dataset.json": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+    "fold_all/checkpoint_final.pth": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+    "plans.json": "a3f3793f3ed53679f81f3c8fa5ffc0072aa951c54d7ad6c3d514ea83ed94188f"
+  },
+  "model_spacing_zyx_mm": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "native_affine": [
+    [
+      -0.625,
+      0.0,
+      0.0,
+      159.6875
+    ],
+    [
+      0.0,
+      -0.625,
+      0.0,
+      300.1875
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -234.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "native_affine_validated": true,
+  "native_segmentation_export": "nnU-Net region conversion and model reader/writer",
+  "native_shape_xyz": [
+    512,
+    512,
+    80
+  ],
+  "native_spacing_xyz_mm": [
+    0.625,
+    0.625,
+    2.0
+  ],
+  "outputs_sha256": {
+    "liver_lesion_probability.nii.gz": "f999777bc723bcaefcba311238bbbc91317c162b0e3bb5cc071573e950b43966",
+    "segmentation.nii.gz": "dfdf1557f43cc35a9b95774d09da1dfd20a548a681d3a8e30451a08f0656b58c"
+  },
+  "patch_size": [
+    160,
+    112,
+    128
+  ],
+  "physical_gpu": "2",
+  "probability_dtype": "float32",
+  "probability_export": "nnU-Net native-grid sigmoid region channel; inverse NibabelIOWithReorient spatial orientation",
+  "probability_range": [
+    4.376618814946496e-15,
+    0.9999986886978149
+  ],
+  "pytorch_cuda": "12.8",
+  "source_file": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-detection-sft-v1/challenge/runs/L205/ct/legacy/L205.nii",
+  "source_sha256": "70dba21799ac5cc519257bd59d7ec10e42137d2ecc6df22de04e9491225484ee",
+  "started_utc": "2026-11-21T18:08:10.259110+00:00",
+  "tile_step_size": 0.5,
+  "trainer": "nnUNetTrainer",
+  "versions": {
+    "dynamic-network-architectures": "0.4.4",
+    "nibabel": "5.5.0",
+    "nnunetv2": "2.8.1",
+    "numpy": "2.5.5",
+    "torch": "2.8.0"
+  },
+  "vram_cap_gib": 5.5
+}

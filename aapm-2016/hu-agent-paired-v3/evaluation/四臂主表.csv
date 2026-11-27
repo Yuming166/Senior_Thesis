@@ -1,0 +1,17 @@
+﻿arm,model,detected,total,acquired_in_17,acquired_in_7,acquired_in_other_10,lost_previously_detected,gains_vs_unguided,losses_vs_unguided,unmatched_all,unmatched_two_negative_cases
+low,clip_universal,12,31,0,0,0,0,L143_2,L291_3|L291_4|L291_5|L291_8|L067_5,87,26
+low,liver_lesions,9,31,0,0,0,0,,L291_1|L291_3|L067_5|L096_2,17,3
+low,liver_vessels,6,31,0,0,0,0,,L291_3|L291_4|L291_5|L143_3|L096_1,4,2
+low,any,14,31,0,0,0,0,L143_2,L291_1|L291_3|L291_5|L291_8|L067_5,,
+baseline,clip_universal,16,31,4,4,0,1,,,139,42
+baseline,liver_lesions,13,31,3,2,1,0,,,33,12
+baseline,liver_vessels,11,31,2,2,0,0,,,8,3
+baseline,any,18,31,5,4,1,1,,,,
+guided,clip_universal,16,31,4,4,0,1,,,138,42
+guided,liver_lesions,13,31,3,2,1,0,,,33,12
+guided,liver_vessels,11,31,2,2,0,0,,,8,3
+guided,any,18,31,5,4,1,1,,,,
+routine,clip_universal,18,31,5,5,0,0,L067_4|L143_2|L096_3,L067_5,54,21
+routine,liver_lesions,16,31,5,5,0,0,L291_5|L067_4|L143_2|L143_4|L096_1,L291_1|L096_2,15,8
+routine,liver_vessels,11,31,2,2,0,0,,,2,2
+routine,any,21,31,7,7,0,0,L067_4|L143_2|L143_4|L096_3,L291_1,,

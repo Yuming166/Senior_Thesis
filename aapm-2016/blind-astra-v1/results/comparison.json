@@ -1,0 +1,56 @@
+{
+  "packets": 76,
+  "slices": 2378,
+  "patients": 10,
+  "source_reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "raw_candidates": {
+    "sol": 36,
+    "astra": 24
+  },
+  "patterns": {
+    "both": 6,
+    "neither": 23,
+    "astra_only": 2
+  },
+  "by_diagnosis": {
+    "Benign cyst": {
+      "total": 3,
+      "sol": 0,
+      "astra": 0
+    },
+    "Cancer (metastasis)": {
+      "total": 20,
+      "sol": 5,
+      "astra": 7
+    },
+    "Focal fat/focal fatty sparing": {
+      "total": 3,
+      "sol": 0,
+      "astra": 0
+    },
+    "Hemangioma": {
+      "total": 3,
+      "sol": 1,
+      "astra": 1
+    },
+    "Post op/Post RFA defect": {
+      "total": 1,
+      "sol": 0,
+      "astra": 0
+    },
+    "Vascular - Perfusion defect": {
+      "total": 1,
+      "sol": 0,
+      "astra": 0
+    }
+  },
+  "delta_sensitivity_patient_bootstrap95": [
+    0.0,
+    0.19047619047619047
+  ],
+  "astra_only": [
+    "L192_4",
+    "L286_1"
+  ],
+  "sol_only": []
+}

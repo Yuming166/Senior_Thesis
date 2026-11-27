@@ -1,0 +1,17 @@
+{
+  "collection_version": 8,
+  "collection_release_date": "2026-11-09",
+  "collection": "https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/",
+  "official_clinical_download": "https://www.cancerimagingarchive.net/wp-content/uploads/LDCT-and-Projection-Data_Clinical_v08_20261109.zip",
+  "official_listed_size": "108.7 MB",
+  "abdomen_subarchive_expected": "TCIA_Abdomen_Clinical_v4_20260721.zip",
+  "server_status": "download did not transfer; direct and configured outbound requests timed out",
+  "verified_earlier_ct_patient_ids": [
+    "L004",
+    "L006",
+    "L019",
+    "L033"
+  ],
+  "clinical_annotation_import": "pending original ZIP or workbook",
+  "patient_split": "not frozen without verified per-patient clinical join"
+}

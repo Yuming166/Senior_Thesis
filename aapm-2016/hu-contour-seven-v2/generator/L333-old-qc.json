@@ -1,0 +1,12 @@
+{
+  "case": "L333",
+  "arm": "old",
+  "actions": 0,
+  "changed_voxels": 0,
+  "changed_voxels_outside_control_support": 0,
+  "max_abs_delta_hu": 0,
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L333-baseline.nii.gz",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-contour-seven-v2/generator/L333-old.nii.gz",
+  "output_sha256": "008b141160ab6d07c635f068373da9fd9658790c397f5df463749b3dcb3892c3",
+  "storage": "symbolic link to V3 baseline"
+}

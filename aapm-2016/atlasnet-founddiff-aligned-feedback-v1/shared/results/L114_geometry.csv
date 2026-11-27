@@ -1,0 +1,4 @@
+﻿case,lesion,diagnosis,split,workbook_x,workbook_y,workbook_z,workbook_radius,matched,native_x,native_y,native_z,dicom_instance,z_mm,marker_to_workbook_mm,correlation,next_plane_margin,inliers,registration_error_px,marker_angular_coverage,reason
+L114,L114_1,Benign Cyst,train,183.4,254.07,13,7.59,True,178.25486076760984,254.4761354010069,146,13,-99.75,3.830536296169496,0.974475681770151,0.028181161156625834,243,0.5804717515419859,8,screen marker used; official viewer differs
+L114,L114_2,Benign Cyst,train,174.58,149.59,31,11.33,True,169.33213934330567,150.05603179440251,129,30,-150.75,3.9102243424617624,0.9832247523520615,0.018107874845422978,343,0.5292994525588804,8,screen marker used; official viewer differs
+L114,L114_3,Benign Cyst,train,145.0,174.5,27,11.5434,True,139.77314262807965,174.86658244368064,132,27,-141.75,3.8888373354943266,0.9806192563596575,0.01852800834243873,327,0.5507967276742172,8,screen marker used; official viewer differs

@@ -1,0 +1,33 @@
+{
+  "threshold": 0.5754687786102295,
+  "cases": [
+    "L067",
+    "L109",
+    "L143",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "frozen_candidate_sha256": "6a5b7cd2d94071a31023bf1e2cf1b8dddd48597b25e618267379757bfc70fbf0",
+  "files": {
+    "实际漏检囊肿拟合检查点.csv": "2b6700b9fc508754df36b3a9581775add21a0a97bcfe604e3e4207f1e5c707f5",
+    "训练患者整卷逐灶.csv": "36cefe39fdcfba8c751cacfc26f5dda718a52a0f9f0f1535f46bf4540fa808e9",
+    "实际漏检囊肿更新.csv": "9cc9d7d8e21beaaf7f59dc9ff91aef5a6d47f21a7389af3eeded05cd219c6835",
+    "训练患者正式读出分层.csv": "ab5a47cadb484138e93ae8d4a3e64e0646d6c2ebd3d40783b0629575f3c75353",
+    "按独立病灶汇总代理与整卷.csv": "e2821e01b07b61aada44d816b7697910a91a2cf8540d8e8e667aaeae531709cd",
+    "训练代理与整卷变化.csv": "8b5ea10e6a48d4cd13550db3b6eefd05ab63614f99332af9a22b02aa9ddc3ece",
+    "少病例训练更新.csv": "36477fd72a9c6e89db1874190abf2350f10db9abc2df2bbd9c5a7d3be14fee07",
+    "实际训练采样.csv": "8a542293d195cebe5e185a5ebd137348fd9c07203267794734edbcf6bce2352f",
+    "实际HU改变量.csv": "a890168cb74725f4f610e470f2ea3813fc8e019614385ac7a5ac76cbfda474c0",
+    "配对留出病例校正差异.png": "93c64755e06d4f71a22acac7bb02ea192563a3d5d741dbb305df2537b8020e2e",
+    "训练患者整卷候选.csv": "681684c49f721b76ae8270d48704b18a393a02556e67c3afbad2a963f1bb9a18",
+    "训练代理与整卷连续响应.csv": "df511e7d018a55218999cd586127a7a96679576a6e04a2da294a5321646b6cc7",
+    "独立病灶训练覆盖.csv": "69181960c339cd526a29951a722d2143c1fe88069c0a64f2f1c144167a7c3722",
+    "训练患者整卷报警.csv": "cb3e91e5edeb2bf8a4860a31b096488dd590877ee9ec3be37d8738d9acfc6fa9",
+    "训练块覆盖.csv": "43ec378a204a47f6f33ed9a00a375b8352672a9da8e886228f564b4dd87b1e72",
+    "梯度核验.csv": "4a9a2bf25c4e750600faac72da1637ae91f8c4560631068f44f0d69f98ca2dc8",
+    "训练反馈方向汇总.csv": "30c0d4e7c3d8cdeb4d859dfc18d816a57ad9f88e441310acc785937ebb2eddf5",
+    "少病例拟合检查点.csv": "a6135513a5d15b56bac97fdf01870d3629d5b93a5c40b07ea278a96f3d0f4956",
+    "实际漏检囊肿梯度.csv": "a05f9e81009b1d10ae96a9803092acc7b3df5ec9f49db05ce1b705bc42348872"
+  }
+}

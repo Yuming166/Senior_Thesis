@@ -1,0 +1,40 @@
+{
+  "network": "andreped/livermask 3D U-Net vessel model, two-class Chainer model ported to Torch, frozen",
+  "inference_date": "2026-11-21",
+  "source_commit": "7c31b8cbc2ac1b3c9e94d95ce3462450af31816e",
+  "source_repository": "https://github.com/andreped/livermask/tree/7c31b8cbc2ac1b3c9e94d95ce3462450af31816e",
+  "weights_url": "https://github.com/andreped/livermask/releases/download/trained-models-v1/model-hepatic_vessel.npz",
+  "weights_filename": "weights/model-hepatic_vessel.npz",
+  "weights_size_bytes": 4277198,
+  "weights_sha256": "aa9abaa1a7c6904f0959361a19a568301324478d685b218a7b2a3b3b7d0b35b3",
+  "download": "direct HTTPS with an explicitly empty proxy handler",
+  "training": "Upstream documents Oslo-CoMet (Oslo, 60 patients including 11 local hold-outs) for the vessel checkpoint. The published repository's vessel DSC is 0.355 +/- 0.090 on its hold-out, not a performance measure on AAPM.",
+  "training_paper": "https://doi.org/10.3390/electronics10101165",
+  "case_selection": [
+    "L067",
+    "L096",
+    "L143",
+    "L291"
+  ],
+  "inputs": {
+    "ct": "detectors-v1/ct/{case}.nii, whole raw low-dose NIfTI, no candidate coordinates",
+    "crop": "feedback-study-v2/whole/organ/{case}.nii.gz, existing LD whole-liver binary mask from TotalSegmentator total/fastest, Dataset298_TotalSegmentator_total_6mm_1559subj, liver class 5. Independent organ-only checkpoint; shared TotalSegmentator software family with some scoring models. This mask only limits evaluation coverage, and contributes no vessel or lesion output."
+  },
+  "preprocessing": {
+    "orientation_resampling": "nibabel resample_to_output to 1-mm isotropic positive-world-axis grid, linear, exactly the axis order and int16 interpolation behavior of the official pipeline",
+    "intensity": "clip [80,220] HU, no scaling",
+    "tile": "64 x 64 x 64 non-overlapping, stride 64, anchored to isotropic output origin, edge replication at far borders",
+    "auxiliary_coverage_change": "All tiles with at least one organ voxel are inferred, in place of the upstream 25% organ occupancy cutoff. Softmax is multiplied by liver support, linearly interpolated back to the CT, set to zero outside native organ mask, then thresholded at 0.5. This last operation differs from nearest-neighbor interpolation of thresholded source-grid masks in the official CLI."
+  },
+  "outputs": {
+    "soft": "{case}-prob.nii.gz, float32 hepatic-vessel-class softmax resampled on the native grid; an uncalibrated model score, zero outside liver support",
+    "hard": "{case}-vessel.nii.gz, uint8, 1 where native soft >= 0.5, otherwise 0",
+    "per_case": "{case}-qc.json includes dimensions/affine, volumes, and SHA-256 for CT, support, checkpoint and generated files",
+    "visual_qc": "whole-liver-qc.png uses fixed whole-organ views, without candidate coordinates or clinical labels; whole-liver-qc.json reports component counts and descriptive HU",
+    "backend_qc": "backend-validation.json contains absolute errors and class comparisons with the upstream Chainer model/backend on two independent 16-cube inputs",
+    "backend_full_tile_qc": "backend-full-tile-validation.json compares an actual, acquisition-resampled 64-cube identified by liver centroid with original CPU Chainer on all 262144 voxels and the production GPU backend."
+  },
+  "interpretation": "The soft score is auxiliary positive evidence for vessel-like anatomy. Absence, especially for peripheral vessels, cannot rule out a vessel. Native section spacing, noise, contrast phase, model training domain and coarse organ crop are relevant.",
+  "clinical_accuracy_validation": "There are no independent vessel annotations in this run. No patient-level vessel sensitivity or specificity estimated.",
+  "visual_observation": "Fixed whole-liver views, no lesion marks: L067 and L291 show branching high-attenuation structures outlined over CT and partial peripheral traces. L096 and especially L143 have sparse and interrupted outputs with visually bright structures unoutlined. The 26-connected largest component accounts for 29–53% of predicted voxels across patients. These are descriptive observations, not clinical or voxelwise accuracy validation."
+}

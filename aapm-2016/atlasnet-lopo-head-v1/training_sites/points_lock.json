@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-21T08:39:10.983310+00:00",
+  "rows": 31,
+  "points_sha256": "3b38b841cd964bdd71d084239350687b17d19f6f207a90638804b995edc951ec",
+  "source_reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "use": "Positive crops solely for training folds whose held-out patient is different; never evaluation proposals."
+}

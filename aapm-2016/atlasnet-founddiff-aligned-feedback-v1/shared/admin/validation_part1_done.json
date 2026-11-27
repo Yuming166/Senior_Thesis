@@ -1,0 +1,14 @@
+{
+  "cases": [
+    "L049",
+    "L125",
+    "L193",
+    "L221"
+  ],
+  "arms": [
+    "fidelity_time",
+    "response_300",
+    "features_300"
+  ],
+  "independent_complete": true
+}

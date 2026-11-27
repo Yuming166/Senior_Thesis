@@ -1,0 +1,12 @@
+{
+  "control.json": "a1afb3f756a9b1deccc0d18821bc91d207c02de0c4920ec7678f2ed3b64c07e7",
+  "方案.txt": "de7bfe3cd2567d7b1f7fdaeb5ca30bc58c7ede5c13bfa4a43851032587e5661f",
+  "records/reader_anatomy.json": "b47937b92f7fa3981e4c98987e02cefbd5e7c523ce75a401c54bfbc63dfd13de",
+  "records/reader_finding.json": "eb5c5bd959a53481a47badda892b4dc76f50957964321c261fda6fa9d847d040",
+  "records/复核_解剖.json": "4f173d2e99b7d14959139df7fa218bec56bcbf52453ca84bb4733ad906fae85e",
+  "records/复核_发现.json": "08c51de9bf43a6025a346c34e6a80e5c16a3dd7f7dbebf586895db495e36ab43",
+  "records/盲态会诊结论.txt": "bcae19dce718cdbacfc21a1067f77e9901ad038a326edc3212325541971e3662",
+  "render/method.txt": "4c393cee50a73fe54b46c5f0d91e2b8155a45fb6ac23ce6a260e65e8bb5bb4a7",
+  "render/run.py": "cafbd0a8892ac59da6c946688286f6bb24157479bcb0d5e93c0cdd87103c55c7",
+  "evaluation/score.py": "c4132618516a109bb82aa4885e1e98aa703ebc734f3be82696072bb70208044c"
+}

@@ -1,0 +1,52 @@
+{
+  "cohort": "All 10 matched AAPM training cases. Routine dose versus frozen quarter-dose results.",
+  "model_defaults": {
+    "liver_lesions": "TotalSegmentator 2.18.0 task liver_lesions, official checkpoint 591, liver crop 297, output label 1",
+    "liver_vessels": "TotalSegmentator 2.18.0 task liver_vessels, official checkpoint 008, liver crop 298, output label 2",
+    "clip_universal": "ICCV 2023 CLIP-Driven Universal Model, official Swin UNETR checkpoint, liver/liver tumor classes 6/27, probability >0.5, published liver mask postprocessing, local preprocessing and native-grid export"
+  },
+  "candidates": "Use every 26-connected component of the native-grid lesion mask; report its mean x and y on its largest axial cross-section; for tied slices take the lower median in ascending z. No additional minimum-volume cutoff.",
+  "primary": "Same one-to-one Hungarian matcher as Astra and Sol. XY center must be inside reference circle, absolute z difference <= max(3, min(8, reference circle radius in mm)). Unmatched candidate counted as FP.",
+  "secondary": "Descriptive only: check each official key-slice center voxel for membership in the predicted tumor mask. This is not an independent detection or contour-Dice endpoint.",
+  "endpoint": "Among the fixed 17 lesions missed by all five quarter-dose readers, count unique lesions matched on routine dose by any of the three open models. Match the full set of 31 before filtering.",
+  "quarter_miss_ids": [
+    "L067_2",
+    "L067_3",
+    "L067_4",
+    "L067_5",
+    "L096_3",
+    "L096_4",
+    "L143_4",
+    "L192_1",
+    "L192_2",
+    "L192_3",
+    "L192_5",
+    "L291_1",
+    "L291_3",
+    "L291_5",
+    "L291_6",
+    "L291_7",
+    "L291_8"
+  ],
+  "source_hash": "0cde676be406f935c2863c620fb054e5ff99a9816d70debe64d78e38a6b94188",
+  "primary_reference_hash": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "low_candidates": {
+    "liver_lesions": "d9568517b28a6a1e3c8d23bfcbd0fdac1270d30c92514fced03a386bbb4241ae",
+    "liver_vessels": "a4f35350ac59b36c8dd82e50b294eb9c7329938d1ba6151ae8ede5b1925bd63f",
+    "clip_universal": "0e67bf5cd9d4646bf1bb654916043b668d947ffa594236f2999aa3065330add3"
+  },
+  "software": {
+    "TotalSegmentator": "2.18.0",
+    "nnunetv2": "2.8.1",
+    "dynamic-network-architectures": "0.4.4",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "nibabel": "5.5.0",
+    "pydicom": "3.0.2",
+    "monai_for_universal": "0.9.0",
+    "universal_revision": "ljwztc/CLIP-Driven-Universal-Model 43c12399cc98a40f447342a8dc2cecae5edae84c",
+    "universal_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07"
+  }
+}

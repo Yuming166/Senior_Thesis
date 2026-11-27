@@ -1,0 +1,6 @@
+﻿arm,marks,matched,unmatched,predictions,gained_vs_raw,lost_vs_raw,CAD_near_prespecified_vessel_like,negative_predictions,requests,matched_requests,marks_in_support
+raw,3,3,1,4,0,0,0,1,0,0,0
+baseline,3,3,3,6,0,0,0,3,0,0,0
+single,3,3,3,6,0,0,0,3,6,3,3
+multi_strong,3,3,3,6,0,0,0,3,2,2,2
+multi_review,3,3,3,6,0,0,0,3,8,3,3

@@ -1,0 +1,19 @@
+{
+  "case": "L229",
+  "known_findings": 4,
+  "geometry_verified": 4,
+  "verified_metastases": 4,
+  "matched_f": [
+    "L229_2"
+  ],
+  "matched_rd": [
+    "L229_1",
+    "L229_2",
+    "L229_3"
+  ],
+  "complete_routine_only_metastases": [
+    "L229_3",
+    "L229_1"
+  ],
+  "first_for_scope_test": "L229_3"
+}

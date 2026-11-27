@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "clip_universal",
+  "case": "L067",
+  "seconds": 19.32,
+  "gpu": "2",
+  "free_mib_at_start": 9518,
+  "input_nifti_sha256": "75d92b6f4a0ecd0ea11fd697480c80e1205494090ab1c466d1896af317c75dd3",
+  "mask_sha256": "99aeb0c4986b7f66d753faaff7f70a2c22f5b6608ad2101b6a89e07733a23f21",
+  "torch_version": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 4090",
+  "completed_local": "2026-11-21T13:01:48+0800"
+}

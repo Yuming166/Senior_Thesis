@@ -1,0 +1,8 @@
+{
+  "checkpoints": {
+    "fidelity": "60eefaaed1b14ecc25e2fd87faab90e83d3f18d109f76fd866076c77a83297e6",
+    "detection_sft": "0ab929b15413d3628965730fed9c4a743d7fcc3188575d31fa8d7779f36958ff",
+    "domain_adapter": "19c6665f8d393175f6f6e5ff1104d66e0a517c60dc561905487c653ead14ed0a"
+  },
+  "atlas_parameters_frozen": true
+}

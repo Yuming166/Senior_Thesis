@@ -1,0 +1,208 @@
+{
+  "frozen_utc": "2026-11-21T08:50:06.754099+00:00",
+  "cohort": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "outer_folds": 10,
+  "oof_rows": 50,
+  "oof_sha256": "10288bbc34b09c146a47479fa4630fc9215c9ebca3d49c7b9835bd4ff36cb8d8",
+  "files": {
+    "folds.json": "3cff7b232422da77d39945b4a31a8c974e73e22358c358c455522cceaa411958",
+    "weight_grid.csv": "7b538be0d3b1018e8df7ec79a598f188c27e26f4f8bca8d3427b7cdfcbdb9c52",
+    "oof.csv": "10288bbc34b09c146a47479fa4630fc9215c9ebca3d49c7b9835bd4ff36cb8d8"
+  },
+  "implementation_sha256": "66635efa06e6b65fa13be43b4b6e42eee1c2d3eba73fa81285c8a968ab722253",
+  "protocol_sha256": "ab1c3f1908ffdc3d667774745d22ce3444c67d8acb96ac36d35526cfb547bd27",
+  "inner_manifest_sha256": "45331d4b11035bf63404eb2413563474d37cf7403bae14990dfdf3d08d3fcc0b",
+  "inner_oof_sha256": "9a49a0ca38ee15b6fec32164774c6b6772f2eac5c6308eb53c8a2e647098bf17",
+  "previous_manifest_sha256": "cf2b6aa71fc4e1e3f04f769f33611514bee0ed3a79a350370c7522f8a63d73f6",
+  "previous_oof_sha256": "24f46baed33fc7326a594bca2b1d4ba2fa811d5b1d5bb62ff5560b7df490e4ec",
+  "source_geometry_sha256": "5eeea688347b2cffa414c475823fa723f7adaafb775a87676876575356fa01f0",
+  "reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "matcher_sha256": "70374314bb1e25a551902f259bb914927aae9802b586623f46db3e0278fde2c5",
+  "weights": {
+    "L067": 0.75,
+    "L096": 0.0,
+    "L109": 0.55,
+    "L143": 0.0,
+    "L192": 0.0,
+    "L286": 0.0,
+    "L291": 0.0,
+    "L310": 0.0,
+    "L333": 0.0,
+    "L506": 0.85
+  },
+  "calibration": {
+    "L067": {
+      "validation_candidates": 45,
+      "validation_references": 26,
+      "baseline_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      },
+      "fusion_calibration": {
+        "threshold": 0.5430690992273801,
+        "train_matched": 7,
+        "train_unmatched": 9,
+        "train_selected": 16
+      }
+    },
+    "L096": {
+      "validation_candidates": 45,
+      "validation_references": 26,
+      "baseline_calibration": {
+        "threshold": 0.48835963010787964,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      },
+      "fusion_calibration": {
+        "threshold": 0.48835963010787964,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      }
+    },
+    "L109": {
+      "validation_candidates": 45,
+      "validation_references": 31,
+      "baseline_calibration": {
+        "threshold": 0.48835963010787964,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      },
+      "fusion_calibration": {
+        "threshold": 0.4466984153694239,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      }
+    },
+    "L143": {
+      "validation_candidates": 45,
+      "validation_references": 27,
+      "baseline_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      },
+      "fusion_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      }
+    },
+    "L192": {
+      "validation_candidates": 45,
+      "validation_references": 26,
+      "baseline_calibration": {
+        "threshold": 0.48835963010787964,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      },
+      "fusion_calibration": {
+        "threshold": 0.48835963010787964,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      }
+    },
+    "L286": {
+      "validation_candidates": 45,
+      "validation_references": 30,
+      "baseline_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      },
+      "fusion_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      }
+    },
+    "L291": {
+      "validation_candidates": 45,
+      "validation_references": 23,
+      "baseline_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      },
+      "fusion_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      }
+    },
+    "L310": {
+      "validation_candidates": 45,
+      "validation_references": 30,
+      "baseline_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      },
+      "fusion_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      }
+    },
+    "L333": {
+      "validation_candidates": 45,
+      "validation_references": 31,
+      "baseline_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      },
+      "fusion_calibration": {
+        "threshold": 0.5754687786102295,
+        "train_matched": 6,
+        "train_unmatched": 9,
+        "train_selected": 15
+      }
+    },
+    "L506": {
+      "validation_candidates": 45,
+      "validation_references": 29,
+      "baseline_calibration": {
+        "threshold": 0.57021164894104,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      },
+      "fusion_calibration": {
+        "threshold": 0.6247111816071607,
+        "train_matched": 5,
+        "train_unmatched": 9,
+        "train_selected": 14
+      }
+    }
+  },
+  "head_cal_call": "Unchanged prior historical head-only calibration; not an inner-OOF head cutoff.",
+  "held_out_scoring": "Five original frozen rows per case, matched by patient and candidate ID; ten separate 9-case fits. Each fit process receives only nine training reference shards and 45 corresponding inner held-out scores."
+}

@@ -1,0 +1,52 @@
+{
+  "mu": [
+    4.395959028830895,
+    5.379488975573809,
+    0.7435897435897436,
+    -24.53846153846154,
+    -19.799145362316033,
+    8.636924959146059
+  ],
+  "sd": [
+    3.124546033167411,
+    4.785309886307121,
+    0.43665093245965136,
+    21.33415000902298,
+    15.089957442502358,
+    4.739852697626589
+  ],
+  "coef": [
+    0.1627651809882474,
+    0.18018340070350747,
+    -0.38786949874793747,
+    -0.007958020567574317,
+    -0.10324528290430444,
+    0.03203159050834212,
+    0.1501436767246323
+  ],
+  "candidate_inputs": [
+    "component_log_volume",
+    "component_axial_span",
+    "component_source",
+    "central_contrast",
+    "neighbor_contrast",
+    "contrast_variation"
+  ],
+  "training_patients": [
+    "L057",
+    "L071",
+    "L077",
+    "L150",
+    "L175",
+    "L203",
+    "L210",
+    "L229",
+    "L273",
+    "L299"
+  ],
+  "true_metastases": 34,
+  "verified_benign": 5,
+  "learning_targets": "matched verified diagnoses only",
+  "base_log_odds_weight": 1.0,
+  "structural_log_odds_weight": 0.4
+}

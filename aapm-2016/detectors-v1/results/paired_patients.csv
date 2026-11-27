@@ -1,0 +1,11 @@
+case,reference,liver_lesions_tp,liver_lesions_fp,liver_vessels_tp,liver_vessels_fp,clip_universal_tp,clip_universal_fp,astra_tp,astra_fp,sol_tp,sol_fp
+L067,5,1,1,1,0,1,9,1,1,1,1
+L096,5,0,2,0,1,3,13,1,1,1,3
+L109,0,0,1,0,0,0,18,0,1,0,2
+L143,4,2,1,1,1,3,12,2,1,2,4
+L192,5,1,0,1,0,1,6,1,2,0,2
+L286,1,1,3,1,0,1,3,1,1,0,5
+L291,8,2,3,0,0,0,8,0,2,0,5
+L310,1,1,3,1,0,1,7,1,2,1,2
+L333,0,0,2,0,2,0,8,0,3,0,4
+L506,2,1,1,1,0,2,3,1,0,1,1

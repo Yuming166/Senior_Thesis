@@ -1,0 +1,158 @@
+[
+  {
+    "held": "L067",
+    "head_weight": 0.75,
+    "first_two_criteria_ties": [
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "train_matches": 7,
+    "recomputed_cutoff": 0.5430690992273801
+  },
+  {
+    "held": "L096",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    "train_matches": 5,
+    "recomputed_cutoff": 0.48835963010787964
+  },
+  {
+    "held": "L109",
+    "head_weight": 0.55,
+    "first_two_criteria_ties": [
+      0.55,
+      0.6
+    ],
+    "train_matches": 6,
+    "recomputed_cutoff": 0.4466984153694239
+  },
+  {
+    "held": "L143",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45
+    ],
+    "train_matches": 5,
+    "recomputed_cutoff": 0.5754687786102295
+  },
+  {
+    "held": "L192",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ],
+    "train_matches": 6,
+    "recomputed_cutoff": 0.48835963010787964
+  },
+  {
+    "held": "L286",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ],
+    "train_matches": 5,
+    "recomputed_cutoff": 0.5754687786102295
+  },
+  {
+    "held": "L291",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55
+    ],
+    "train_matches": 6,
+    "recomputed_cutoff": 0.5754687786102295
+  },
+  {
+    "held": "L310",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25
+    ],
+    "train_matches": 5,
+    "recomputed_cutoff": 0.5754687786102295
+  },
+  {
+    "held": "L333",
+    "head_weight": 0.0,
+    "first_two_criteria_ties": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25
+    ],
+    "train_matches": 6,
+    "recomputed_cutoff": 0.5754687786102295
+  },
+  {
+    "held": "L506",
+    "head_weight": 0.85,
+    "first_two_criteria_ties": [
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "train_matches": 5,
+    "recomputed_cutoff": 0.6247111816071607
+  }
+]

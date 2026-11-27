@@ -1,0 +1,12 @@
+{
+  "excluded": "L562",
+  "replacement": "L581",
+  "reason": "Official screenshots did not register to the matching archived CT at the prespecified NCC cutoff",
+  "scored_cases": [
+    "L205",
+    "L554",
+    "L581"
+  ],
+  "recorded_before_challenge_candidate_scoring": true,
+  "time": "2026-11-21T18:08:28.289380+00:00"
+}

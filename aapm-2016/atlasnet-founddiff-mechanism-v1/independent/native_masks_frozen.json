@@ -1,0 +1,58 @@
+{
+  "volumes": {
+    "M02": {
+      "raw": {
+        "case": "L506",
+        "target": "L506_2",
+        "image": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L506.nii",
+        "mask": "/mnt/data/ymgao/aapm-2016/detectors-v1/runs/clip_universal/L506.nii.gz",
+        "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+        "mask_sha256": "b3225a1d4df83b5e85dee49ba1d149f57a0a96822a52c52c29fd9610fea952cd"
+      },
+      "founddiff": {
+        "case": "L506",
+        "target": "L506_2",
+        "image": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-four-v1/runs/M02/reconstruction/founddiff/ct/L506.nii",
+        "mask": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/independent/M02/founddiff/L506.nii.gz",
+        "source_sha256": "2a26d4c6b549cb718b7c2b17632a9254eb7ed5a377ca1ee007fa0473d4d22e52",
+        "mask_sha256": "fccfd57edff80465a8a2a5c17987cb6699f412a5e3bd2e86707b9668427dfa4b"
+      },
+      "routine_slab": {
+        "case": "L506",
+        "target": "L506_2",
+        "image": "/mnt/data/ymgao/aapm-2016/atlasnet-slab-reference-five-v1/runs/L506_2/reconstruction/routine_four/ct/L506.nii",
+        "mask": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/independent/M02/routine_slab/L506.nii.gz",
+        "source_sha256": "8151e80566297fd67df15b0d8c229328198e9b75b97f39b81b3545b450634435",
+        "mask_sha256": "79614e7ad8db02df6440d18b9fbc777007d35c23332877d29bd9a74e5ed49f22"
+      }
+    },
+    "M04": {
+      "raw": {
+        "case": "L291",
+        "target": "L291_3",
+        "image": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L291.nii",
+        "mask": "/mnt/data/ymgao/aapm-2016/detectors-v1/runs/clip_universal/L291.nii.gz",
+        "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+        "mask_sha256": "a16c59c2103c11ae33d318b900ecb185344b72f05553baf01484b84ea94f0f58"
+      },
+      "founddiff": {
+        "case": "L291",
+        "target": "L291_3",
+        "image": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-four-v1/runs/M04/reconstruction/founddiff/ct/L291.nii",
+        "mask": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/independent/M04/founddiff/L291.nii.gz",
+        "source_sha256": "640b9f89c1ac5f0b3bba001ab9a3d029b609f7ec9a6a944edace38f98442b33a",
+        "mask_sha256": "16cdb76c88fc62d6d8c19878e2768a011827b5ef1d18180676bbb052eea56cb5"
+      },
+      "routine_slab": {
+        "case": "L291",
+        "target": "L291_3",
+        "image": "/mnt/data/ymgao/aapm-2016/atlasnet-slab-reference-five-v1/runs/L291_3/reconstruction/routine_four/ct/L291.nii",
+        "mask": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/independent/M04/routine_slab/L291.nii.gz",
+        "source_sha256": "c3116a84039937ce6cb575a4831efe63ce7b28c5f9a823f951cad11eb9c2bbc8",
+        "mask_sha256": "647f506c8b19de8f65aa734d966dfc0b289a342a6a0f65ff350cd86c1afc49e8"
+      }
+    }
+  },
+  "runner_sha256": "3bae0c81f21332ac28d42538db743ea12bb543eead4df168deaea1014b376ae4",
+  "weights_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07"
+}

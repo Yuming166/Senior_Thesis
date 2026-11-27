@@ -1,0 +1,23 @@
+{
+  "original_points": 50,
+  "cases": 10,
+  "annotated_lesions": 31,
+  "all_points_tp": 8,
+  "all_points_fp": 42,
+  "scores_sha256": "453d2009989cc24d951cd5a46a33a4f5cee936734e794cfa8c279dcd829e9849",
+  "rule_lock_sha256": "40e4d01b8d5a4116a9790857e7cc319b56d78c91c96f8aececc297c2f0f47e48",
+  "primary_budget_fp": 10,
+  "gains": [
+    "L192_4"
+  ],
+  "losses": [
+    "L143_1",
+    "L310_1",
+    "L506_1"
+  ],
+  "retained": [
+    "L067_1",
+    "L096_1",
+    "L286_1"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "seed": 221107,
+  "methodology": "Fixed patient allocation stratified by clinical report metadata only. No model outputs were consulted.",
+  "workbook_sha256": "a14f68470a7cf1bfa4715b03198f058c5838892b1f24e02d06b4536c0462ad37",
+  "candidate_metadata_sha256": "351f5cd7e6f2e767862eb9f17fa33150afd1d69cd5455d9e99693de4eb3648b2",
+  "assignment": {
+    "L004": {
+      "split": "test",
+      "stratum": "other_annotated"
+    },
+    "L006": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L019": {
+      "split": "train",
+      "stratum": "no_row_in_workbook"
+    },
+    "L033": {
+      "split": "validation",
+      "stratum": "metastatic"
+    },
+    "L049": {
+      "split": "validation",
+      "stratum": "metastatic"
+    },
+    "L057": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L064": {
+      "split": "test",
+      "stratum": "other_annotated"
+    },
+    "L071": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L072": {
+      "split": "train",
+      "stratum": "no_row_in_workbook"
+    },
+    "L077": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L081": {
+      "split": "validation",
+      "stratum": "other_annotated"
+    },
+    "L107": {
+      "split": "test",
+      "stratum": "no_row_in_workbook"
+    },
+    "L110": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L114": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L116": {
+      "split": "train",
+      "stratum": "no_row_in_workbook"
+    },
+    "L125": {
+      "split": "validation",
+      "stratum": "other_annotated"
+    },
+    "L131": {
+      "split": "test",
+      "stratum": "metastatic"
+    },
+    "L134": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L148": {
+      "split": "test",
+      "stratum": "metastatic"
+    },
+    "L150": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L160": {
+      "split": "validation",
+      "stratum": "metastatic"
+    },
+    "L170": {
+      "split": "test",
+      "stratum": "other_annotated"
+    },
+    "L175": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L178": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L179": {
+      "split": "train",
+      "stratum": "no_row_in_workbook"
+    },
+    "L193": {
+      "split": "validation",
+      "stratum": "no_row_in_workbook"
+    },
+    "L203": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L210": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L212": {
+      "split": "validation",
+      "stratum": "other_annotated"
+    },
+    "L220": {
+      "split": "test",
+      "stratum": "metastatic"
+    },
+    "L221": {
+      "split": "validation",
+      "stratum": "no_row_in_workbook"
+    },
+    "L229": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L232": {
+      "split": "test",
+      "stratum": "no_row_in_workbook"
+    },
+    "L237": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L248": {
+      "split": "train",
+      "stratum": "other_annotated"
+    },
+    "L273": {
+      "split": "train",
+      "stratum": "metastatic"
+    },
+    "L299": {
+      "split": "train",
+      "stratum": "metastatic"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "case": "L506",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "training_cases": [
+    "L067",
+    "L109",
+    "L192",
+    "L291",
+    "L333"
+  ],
+  "held_out_cases": [
+    "L096",
+    "L143",
+    "L286",
+    "L310",
+    "L506"
+  ],
+  "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+  "native_output_slices": [
+    170,
+    169,
+    168,
+    167
+  ],
+  "native_input_slices": {
+    "170": [
+      169,
+      170,
+      171
+    ],
+    "169": [
+      168,
+      169,
+      170
+    ],
+    "168": [
+      167,
+      168,
+      169
+    ],
+    "167": [
+      166,
+      167,
+      168
+    ]
+  },
+  "model_code_sha256": "312c5ac9e33533da3db70f18ff6ee42ad70f9e1049bb62d3b38cb45553beb48d",
+  "execution": "CPU float32",
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-interface-recovery-v1/runs/M02/reconstruction/diff_full_hu/ct/L506.nii",
+  "volume_sha256": "4b448a5da277046ac9e55eade0833ec120efb8033245c0c43f7168ceb7909d50",
+  "normalization": "native prediction copied to the four planes without low-dose window taper",
+  "input_modalities": [
+    "original low-dose HU"
+  ],
+  "plane_count_changed": 4,
+  "retaper_matches_archived": true
+}

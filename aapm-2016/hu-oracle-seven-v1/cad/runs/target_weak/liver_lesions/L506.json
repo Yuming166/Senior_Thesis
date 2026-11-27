@@ -1,0 +1,13 @@
+{
+  "arm": "target_weak",
+  "model": "liver_lesions",
+  "case": "L506",
+  "execution": "reuse",
+  "input_nifti_sha256": "cdc18214bfd3d0bccf7d7a3bb1033ddaa74ac5bcc9c0fe5d361b515af1f7b36d",
+  "mask_sha256": "d67325aae7fcf292caf058ae6634a1cff8e587da0dc027b8708b175400b72038",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_lesions/L506.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/cad/runs/baseline/liver_lesions/L506.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T11:22:35+0800"
+}

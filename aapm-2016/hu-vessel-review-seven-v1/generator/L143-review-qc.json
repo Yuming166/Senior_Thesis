@@ -1,0 +1,50 @@
+{
+  "case": "L143",
+  "arm": "review",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L143-baseline.nii.gz",
+  "baseline_sha256": "91dcdc37f232dfcd073b20fd2b49c126beaf79834c4fdd335c817d284f684a5b",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/generator/L143-review.nii.gz",
+  "selection_sha256": "56f6d81141785946c2ff42af5ac524f7797e69abbe76cb83895152f8006441b5",
+  "site_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "method_sha256": "336d59fd386c39e9ce9499ff4e605c83b067c2e196319c8cf869b83218c6bce9",
+  "changed_voxels_outside_control_support": 0,
+  "changed_voxels": 1494,
+  "max_abs_delta_hu": 20,
+  "site_actions": {
+    "L143_4@target": "new",
+    "L143_4@sham": "old"
+  },
+  "sites": [
+    {
+      "case": "L143",
+      "site": "L143_4@target",
+      "action": "new",
+      "cylinder_voxels": 1305,
+      "changed_voxels": 592,
+      "max_abs_delta_hu": 20,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L143",
+      "site": "L143_4@sham",
+      "action": "old",
+      "cylinder_voxels": 1305,
+      "changed_voxels": 902,
+      "max_abs_delta_hu": 8,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    }
+  ],
+  "actions": 2,
+  "component_source_sha256": {
+    "base": "91dcdc37f232dfcd073b20fd2b49c126beaf79834c4fdd335c817d284f684a5b",
+    "old": "6c124029a73d76bcac19bcd9d55a11499749ce2b64a95234abd66073f9a20376",
+    "new": "a3b3f434ddb4e2eb46e7a533d012cd5f75e4a0667324545cb116b4dfd15c5442",
+    "previous": "6c124029a73d76bcac19bcd9d55a11499749ce2b64a95234abd66073f9a20376",
+    "toporeview_v2": "0bfaf10a6e15d681768b27cc1d99530c6f14ddf366585ee3abf1d117b6adc63c"
+  },
+  "storage": "fully identical to source volume",
+  "identity_source": "/mnt/data/ymgao/aapm-2016/hu-toporeview-seven-v2/generator/L143-review.nii.gz",
+  "output_sha256": "0bfaf10a6e15d681768b27cc1d99530c6f14ddf366585ee3abf1d117b6adc63c"
+}

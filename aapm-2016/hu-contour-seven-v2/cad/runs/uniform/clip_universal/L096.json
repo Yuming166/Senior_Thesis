@@ -1,0 +1,13 @@
+{
+  "arm": "uniform",
+  "model": "clip_universal",
+  "case": "L096",
+  "seconds": 33.84,
+  "gpu": "2",
+  "free_mib_at_start": 9424,
+  "input_nifti_sha256": "ca046597ba336d91e6a3343aeeb4cf8d97d6a1e1b80d31ae8e32ed9f00a7541e",
+  "mask_sha256": "04a435d3d37de436f72d8dde3f376e9ddcdcc8a2f8145f7f203f562eae33a189",
+  "torch_version": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 4090",
+  "completed_local": "2026-11-21T12:30:57+0800"
+}

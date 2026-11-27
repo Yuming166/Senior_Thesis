@@ -1,0 +1,15 @@
+{
+  "design.txt": "142d10e8131182d57f09e8cf8d04341a1fd51930fd70573e43e74561064d43bc",
+  "render/method-lock.json": "71d42f7236f1791c12c6ab7896f457ab74476476575f13f4aa26f2480217cb17",
+  "render/run.py": "9ead39a33426ec22edef7c50b01833fef7ec63b16b36bdd552f251ccca0ac916",
+  "cad/run.py": "0f8f3289cd01c33afd5afcf65f195d17f76c775c0c86021c1ba3396831ab662c",
+  "locked/assemble.py": "6f477751d1fd79dd63c421b04c6f8c628b92348b1201cda5e6448ace296f9510",
+  "locked/control.json": "508afe0910b49d5b3027f906671efe0c24f23f0adf5ebbc1e97f96b35c7c6ec6",
+  "evaluation/grade.py": "4a263c4868e319d1aea9895e7d62667fc3d104f4c03e4f8bfaa9271e2f79f10d",
+  "evaluation/prepare_preference.py": "54d84e87135dc87b3280db7ea6a9cb8a0da8d727fa6c45a711a54aa579967f7c",
+  "records/anatomy.json": "8c03c19a08bf2560187a89fffc24e1bc05411cc67a7e9f4e4bcec722f15dadee",
+  "records/consensus.json": "21fa00ad40333f7cd7af5d1f198de15066498ed66c060a091c44dd17b1642a6b",
+  "records/discovery.json": "b4de156ded3e4ca5ffc7629245cd864532e354fe7e30b5a445e12edeccae7c20",
+  "records/review_anatomy.json": "a10d60e8b01285b5cea53671ea44364a5060599f0b20c58a32504e31b573cd68",
+  "records/review_discovery.json": "198bf8c7128f54c1b0fae10ef02ab50ca149c00fcb55ca49990f3c486697ce41"
+}

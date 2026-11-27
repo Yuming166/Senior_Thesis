@@ -1,0 +1,5 @@
+﻿alias,target,case,nominated,nomination_confidence,guided_used_target,reader_any_target,guided_fallback
+M01,L291_4,L291,1,2,0,0,0
+M02,L506_2,L506,0,,0,0,1
+M03,L291_5,L291,0,,0,0,1
+M04,L291_3,L291,1,1,0,0,0

@@ -1,0 +1,117 @@
+{
+  "case": "L506",
+  "variant": "guided",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "494f2706e96d60bc81419c63c9f31a9607086dd2cc692d6fd517ab4ab42da97a",
+  "baseline_sha256": "098603d24675cd964f4d319668b32eb1cc2ee9f5378dc5b5785e59e915f6b52b",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "actions": 2,
+  "actions_by_tier": {
+    "protect": 1,
+    "weak": 1
+  },
+  "requested_z": [
+    158,
+    159,
+    160,
+    161,
+    174,
+    175,
+    176,
+    177,
+    178
+  ],
+  "replayed_z": [
+    158,
+    159,
+    160,
+    161,
+    174,
+    175,
+    176,
+    177,
+    178
+  ],
+  "per_plane": [
+    {
+      "z": 158,
+      "support_voxels": 69,
+      "changed_voxels": 52,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 159,
+      "support_voxels": 69,
+      "changed_voxels": 49,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 160,
+      "support_voxels": 69,
+      "changed_voxels": 49,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 161,
+      "support_voxels": 69,
+      "changed_voxels": 51,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 174,
+      "support_voxels": 365,
+      "changed_voxels": 253,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 175,
+      "support_voxels": 365,
+      "changed_voxels": 257,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 176,
+      "support_voxels": 365,
+      "changed_voxels": 257,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 177,
+      "support_voxels": 365,
+      "changed_voxels": 250,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 178,
+      "support_voxels": 365,
+      "changed_voxels": 256,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    }
+  ],
+  "support_voxels": 2101,
+  "changed_voxels": 1474,
+  "by_tier_changed_voxels": {
+    "protect_only": 1273,
+    "weak_only": 201,
+    "overlap": 0
+  },
+  "changed_voxels_outside_control_support": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0,
+  "last_prediction_before_final_control_changed_voxels_on_support": 2091,
+  "max_abs_delta_hu": 12,
+  "mean_abs_delta_on_support_hu": 3.279390766301761,
+  "bg_outside_control_byte_identical": true,
+  "same_seed_and_checkpoint_verified_on_all_guided_slices": true,
+  "identical_affine_and_voxel_grid_to_ld": true,
+  "output_sha256": "e22592f373560b9af045db528084d961ef4efe2e2c49d1c24e388e906883874d"
+}

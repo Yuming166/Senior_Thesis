@@ -1,0 +1,13 @@
+﻿comparison,metric,mean_patient_difference,bootstrap_low,bootstrap_high
+matched-center,all_auc,-0.020432638633570272,-0.10886104008101645,0.07343119158890903
+matched-center,two_localized,-0.8,-1.7,0.0
+matched-center,y_dark_localized,-0.8,-1.6,0.0
+matched-center,background,-1.0,-2.8,1.1
+matched-center,two_exact24_localized,-0.4,-1.2,0.3
+matched-center,y_dark_exact24_localized,-0.5,-1.7,0.4
+matched-wrong,all_auc,0.0012186454468126108,-0.06189301556105344,0.07254989757010218
+matched-wrong,two_localized,-0.4,-1.1,0.2
+matched-wrong,y_dark_localized,-0.7,-1.5,0.1
+matched-wrong,background,0.5,-1.1,2.2
+matched-wrong,two_exact24_localized,-0.3,-1.0,0.2
+matched-wrong,y_dark_exact24_localized,-0.1,-0.6,0.4

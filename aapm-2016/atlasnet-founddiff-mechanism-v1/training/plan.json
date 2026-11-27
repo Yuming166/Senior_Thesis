@@ -1,0 +1,40 @@
+{
+  "steps": 500,
+  "seed": 2211,
+  "batch_size": 10,
+  "training": [
+    "L067",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "validation": [
+    "L096"
+  ],
+  "development_cases_excluded": [
+    "L291",
+    "L506"
+  ],
+  "network": "five native input slices, three output slices",
+  "patch_context": "approximately 52 mm input, output core is 24 pixels smaller",
+  "max_update_hu": 60,
+  "loss_comparison": [
+    "paired_hu",
+    "balanced_hu_z"
+  ],
+  "sampling": "choose strata equally, then uniform eligible patient, then patch",
+  "atlasnet_loss": false,
+  "patches_sha256": {
+    "L067": "5fd1f978004e66ef15f0529b59c0f34973f27a02c9b2799f42d57a48453ebf20",
+    "L109": "9c32d2b8b888255919829b626e91ff3508ce8004c8a52b1a2500a3689c41fa67",
+    "L143": "8f22a2c286419f53f81e5ad1d07fe227a2dea8d482835c7c0c30cecd64476661",
+    "L192": "93b708af05402dbb7a78ddc0ca19bc4b0d80f0a7676da5cc4572ecdcf3d9f936",
+    "L286": "02598238b15075f822df88bf7aa4143d5c2cef70422aa0a4e3d1e63f3652b1a2",
+    "L310": "ff6e5b139a4ffdf4f2882562ca6a6ec724f352d38c87e29b5cc9cb1a1dd0e549",
+    "L333": "fe910afd1f2df91c99ecd772e437c6265fa0203f94cf278db1b76b1006416e1f",
+    "L096": "4f0498e58777c6b3fdec5ee85ab224dcc1f27fa6f902f8d49ec0fd4b8a3bc4ed"
+  }
+}

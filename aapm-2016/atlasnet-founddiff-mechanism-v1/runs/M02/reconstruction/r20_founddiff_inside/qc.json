@@ -1,0 +1,35 @@
+{
+  "group": "B",
+  "alias": "M02",
+  "target": "L506_2",
+  "case": "L506",
+  "arm": "r20_founddiff_inside",
+  "radius_mm": 20,
+  "taper_mm": 4,
+  "inside": "founddiff",
+  "uses_annotation": true,
+  "uses_routine": true,
+  "routine_sha256": "8151e80566297fd67df15b0d8c229328198e9b75b97f39b81b3545b450634435",
+  "center_xy": [
+    166.0,
+    218.0
+  ],
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/runs/M02/reconstruction/r20_founddiff_inside/ct/L506.nii",
+  "volume_sha256": "87c39047d9f34b19e65a564f18114072e208a2a774525f3f7214d669679cb35f",
+  "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+  "founddiff_sha256": "2a26d4c6b549cb718b7c2b17632a9254eb7ed5a377ca1ee007fa0473d4d22e52",
+  "output_z_indices": [
+    170,
+    169,
+    168,
+    167
+  ],
+  "dicom_instances": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "changed_planes": 4
+}

@@ -1,0 +1,23 @@
+{
+  "arm_pass": true,
+  "case": "L291",
+  "target": "L291_4",
+  "reference_key_instance": 150,
+  "replaced_instances": [
+    148,
+    149,
+    150,
+    151
+  ],
+  "replaced_z_indices": [
+    195,
+    194,
+    193,
+    192
+  ],
+  "unchanged_plane_count": 339,
+  "total_planes": 343,
+  "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+  "routine_sha256": "dbbe4536755fb6aa0d22b344fe2432b31f289155df78e5299c2d47acadadd456",
+  "output_sha256": "3c28e30529b826533860318cb026ec2848de2fe46c90608a4900af77376dda46"
+}

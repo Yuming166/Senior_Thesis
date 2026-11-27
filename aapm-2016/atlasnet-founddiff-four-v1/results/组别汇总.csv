@@ -1,0 +1,8 @@
+﻿arm,target_hits,targets,lost_original,lost_ids,fp,net_fp,new_fp_locations,ceased_fp_locations
+raw,0,,0,,1,0,0,0
+founddiff,0,,0,,1,0,1,1
+direct1,0,,0,,2,1,1,0
+direct2,0,,0,,2,1,2,1
+guided1,0,,0,,1,0,1,1
+guided2,0,,0,,1,0,0,0
+routine_slab,4,L291_3|L291_4|L291_5|L506_2,0,,1,0,1,1

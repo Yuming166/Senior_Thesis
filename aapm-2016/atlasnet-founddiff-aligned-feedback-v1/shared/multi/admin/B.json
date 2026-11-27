@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/checkpoints/B-320.pt",
+  "sha256": "4fa352cacbea4a8867d03431b932b41624bd6f6bd009c1aea051ed7e6526b2b2",
+  "initial": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/multi/checkpoints/B-0.pt",
+  "updates": 320,
+  "update_seconds": 148.74135530320928,
+  "scheduled_calls": 20,
+  "nonzero_calls": 20,
+  "manifest_sha256": "43fc54a89ba0f9782911621fe6b755031651a71d67e6d8bb148725076fbd73ab"
+}

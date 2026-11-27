@@ -1,0 +1,12 @@
+﻿case,lesion,reference_type,atlasnet_lopo_ld_hit,atlasnet_lopo_routine_hit,astra_earlier_ld_hit
+L067,L067_4,Benign cyst,0,1,0
+L067,L067_5,Benign cyst,0,1,0
+L096,L096_3,Hemangioma,0,1,0
+L143,L143_2,Benign cyst,0,1,0
+L143,L143_3,Cancer (metastasis),0,1,1
+L192,L192_3,Cancer (metastasis),0,1,0
+L192,L192_4,Cancer (metastasis),0,1,1
+L291,L291_3,Cancer (metastasis),0,1,0
+L291,L291_4,Cancer (metastasis),0,1,0
+L291,L291_5,Cancer (metastasis),0,1,0
+L506,L506_2,Cancer (metastasis),0,1,0

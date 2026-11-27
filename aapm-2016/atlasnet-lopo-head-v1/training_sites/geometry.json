@@ -1,0 +1,2251 @@
+{
+  "L067": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        224
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.6640625,
+        0.0,
+        0.0,
+        -158.66796875
+      ],
+      [
+        0.0,
+        0.6640625,
+        0.0,
+        -43.66796875
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -513.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.6640625,
+        0.0,
+        0.0,
+        180.66796875
+      ],
+      [
+        0.0,
+        -0.6640625,
+        0.0,
+        295.66796875
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -513.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      224
+    ],
+    "pid": "L067",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          97.66015625,
+          131.64453125,
+          -109.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.14453125,
+          32.16015625
+        ],
+        "id": "L067_1",
+        "integer_patch_origin_zyx": [
+          381,
+          143,
+          224
+        ],
+        "model_zyx": [
+          404.5,
+          175.14453125,
+          256.16015625
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          125.0,
+          247.0,
+          202.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "8ef52776809f0c70178bfbef2f3d1c16e92a5b761bba676f96ad2e6fdc2f2d5c",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          104.96484375,
+          156.87890625,
+          -227.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.37890625,
+          32.46484375
+        ],
+        "id": "L067_2",
+        "integer_patch_origin_zyx": [
+          263,
+          168,
+          231
+        ],
+        "model_zyx": [
+          286.5,
+          200.37890625,
+          263.46484375
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          114.0,
+          209.0,
+          143.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "e9462bbb9dd45f80dcadf07f8b13c885fbdc2066fd0008be773e868f5ae2cd6d",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          19.96484375,
+          188.75390625,
+          -91.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.25390625,
+          32.46484375
+        ],
+        "id": "L067_3",
+        "integer_patch_origin_zyx": [
+          399,
+          200,
+          146
+        ],
+        "model_zyx": [
+          422.5,
+          232.25390625,
+          178.46484375
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          242.0,
+          161.0,
+          211.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "f6993ac93a4519b206eb335cf5e6458e9a0d646cdc8ce2b618222ec4f49d7640",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          125.55078125,
+          112.38671875,
+          -157.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.88671875,
+          32.05078125
+        ],
+        "id": "L067_4",
+        "integer_patch_origin_zyx": [
+          333,
+          124,
+          252
+        ],
+        "model_zyx": [
+          356.5,
+          155.88671875,
+          284.05078125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          83.0,
+          276.0,
+          178.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "da692af7efbba376d8ebc80f94d3712dc0db11e923c32c8226d305e332ffce4f",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          55.82421875,
+          213.98828125,
+          -157.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.48828125,
+          32.32421875
+        ],
+        "id": "L067_5",
+        "integer_patch_origin_zyx": [
+          333,
+          225,
+          182
+        ],
+        "model_zyx": [
+          356.5,
+          257.48828125,
+          214.32421875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          188.0,
+          123.0,
+          178.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "de7dae43711b17e9bb67844b186dcbad054c711911d4be3b746745196e4a7f8a",
+        "roundtrip_mm": 0.0
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      448,
+      340,
+      340
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L067.nii",
+    "source_sha256": "a0e7fb1c5ac2d79c6bc22ca3aa9033762d1dc0cbe101ed11d2daa8777dafe9bd"
+  },
+  "L096": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        330
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.7421875,
+        0.0,
+        0.0,
+        -193.62890625
+      ],
+      [
+        0.0,
+        0.7421875,
+        0.0,
+        -36.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -727.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.7421875,
+        0.0,
+        0.0,
+        185.62890625
+      ],
+      [
+        0.0,
+        -0.7421875,
+        0.0,
+        343.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -727.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      330
+    ],
+    "pid": "L096",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          95.08203125,
+          200.62890625,
+          -327.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.62890625,
+          31.58203125
+        ],
+        "id": "L096_1",
+        "integer_patch_origin_zyx": [
+          377,
+          205,
+          257
+        ],
+        "model_zyx": [
+          400.5,
+          236.62890625,
+          288.58203125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          122.0,
+          192.0,
+          200.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "e64e7656e001747942769de1dbaf6f305988399f4269fd1032b775f387588d97",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          39.41796875,
+          180.58984375,
+          -329.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.58984375,
+          31.91796875
+        ],
+        "id": "L096_2",
+        "integer_patch_origin_zyx": [
+          375,
+          185,
+          201
+        ],
+        "model_zyx": [
+          398.5,
+          216.58984375,
+          232.91796875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          197.0,
+          219.0,
+          199.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "e0b75069cc9457248c19375385e37c2dc7eef49f37309be573910922b3819899",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          122.54296875,
+          180.58984375,
+          -345.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.58984375,
+          32.04296875
+        ],
+        "id": "L096_3",
+        "integer_patch_origin_zyx": [
+          359,
+          185,
+          284
+        ],
+        "model_zyx": [
+          382.5,
+          216.58984375,
+          316.04296875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          85.0,
+          219.0,
+          191.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "919cf9cd4bf8e3fd58c7c9aafaf6dacf3727d15381ec072dda6ee9640fd001dd",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          83.20703125,
+          162.77734375,
+          -357.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.77734375,
+          31.70703125
+        ],
+        "id": "L096_4",
+        "integer_patch_origin_zyx": [
+          347,
+          167,
+          245
+        ],
+        "model_zyx": [
+          370.5,
+          198.77734375,
+          276.70703125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          138.0,
+          243.0,
+          185.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "815c54f0c3041a8b78ee96d3a2716879601f2911d26eb6d249620ce0af1d3677",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          31.99609375,
+          245.16015625,
+          -375.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.16015625,
+          32.49609375
+        ],
+        "id": "L096_5",
+        "integer_patch_origin_zyx": [
+          329,
+          249,
+          193
+        ],
+        "model_zyx": [
+          352.5,
+          281.16015625,
+          225.49609375
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          207.0,
+          132.0,
+          176.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "6e5352e2e7442464156313d21d1641c4cf8f32a8de4d4fdf98b1d74e47d5810b",
+        "roundtrip_mm": 0.0
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      660,
+      380,
+      380
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L096.nii",
+    "source_sha256": "32ea8be6d9e03fa926a970cd7b8080d5a0ecdc5fd07f87fe791ededb974e6a56"
+  },
+  "L109": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        128
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.78125,
+        0.0,
+        0.0,
+        -193.609375
+      ],
+      [
+        0.0,
+        0.78125,
+        0.0,
+        -59.109375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -353.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.78125,
+        0.0,
+        0.0,
+        205.609375
+      ],
+      [
+        0.0,
+        -0.78125,
+        0.0,
+        340.109375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -353.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      128
+    ],
+    "pid": "L109",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [],
+    "preprocessed_shape_czyx": [
+      1,
+      256,
+      400,
+      400
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L109.nii",
+    "source_sha256": "e6bb35e980b0a23bc68296451305d089b936c6de2a2472bf218acf0833560a80"
+  },
+  "L143": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        234
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.8203125,
+        0.0,
+        0.0,
+        -212.58984375
+      ],
+      [
+        0.0,
+        0.8203125,
+        0.0,
+        -44.08984375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -488.8999938964844
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.8203125,
+        0.0,
+        0.0,
+        206.58984375
+      ],
+      [
+        0.0,
+        -0.8203125,
+        0.0,
+        375.08984375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -488.8999938964844
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      234
+    ],
+    "pid": "L143",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          67.95703125,
+          240.55859375,
+          -250.89999389648438
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.55859375,
+          32.45703125000006
+        ],
+        "id": "L143_1",
+        "integer_patch_origin_zyx": [
+          215,
+          253,
+          248
+        ],
+        "model_zyx": [
+          238.5,
+          284.55859375,
+          280.45703125000006
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          169.0,
+          164.0,
+          119.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "180410c4a0ef8bdf03e4d03e3d84e7df9d6f86696c88f2c383b54196209bc9dc",
+        "roundtrip_mm": 5.684341886080802e-14
+      },
+      {
+        "RAS_mm": [
+          -7.51171875,
+          237.27734375,
+          -250.89999389648438
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.27734375,
+          31.988281250000057
+        ],
+        "id": "L143_2",
+        "integer_patch_origin_zyx": [
+          215,
+          249,
+          173
+        ],
+        "model_zyx": [
+          238.5,
+          281.27734375,
+          204.98828125000006
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          261.0,
+          168.0,
+          119.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "0b3a2b3a200a9d560275f97f12d50dbddd82fc87f819a940ffbe3eb935ebc92a",
+        "roundtrip_mm": 5.684341886080802e-14
+      },
+      {
+        "RAS_mm": [
+          57.29296875,
+          179.03515625,
+          -280.8999938964844
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.03515625,
+          31.792968750000057
+        ],
+        "id": "L143_3",
+        "integer_patch_origin_zyx": [
+          185,
+          191,
+          238
+        ],
+        "model_zyx": [
+          208.5,
+          223.03515625,
+          269.79296875000006
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          182.0,
+          239.0,
+          104.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "696ba876d28005a6b3a291bcd244fbb6399af3c39f454fa33bd137382ef5b8f2",
+        "roundtrip_mm": 5.684341886080802e-14
+      },
+      {
+        "RAS_mm": [
+          122.91796875,
+          211.02734375,
+          -348.8999938964844
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.02734375,
+          32.41796875000006
+        ],
+        "id": "L143_4",
+        "integer_patch_origin_zyx": [
+          117,
+          223,
+          303
+        ],
+        "model_zyx": [
+          140.5,
+          255.02734375,
+          335.41796875000006
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          102.0,
+          200.0,
+          70.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "148a98bdf3043f3a20499e0ce3a6b61a374a069d6db77589912ca0bf60cec245",
+        "roundtrip_mm": 5.684341886080802e-14
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      468,
+      420,
+      420
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L143.nii",
+    "source_sha256": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d"
+  },
+  "L192": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        240
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.703125,
+        0.0,
+        0.0,
+        -183.6484375
+      ],
+      [
+        0.0,
+        0.703125,
+        0.0,
+        -29.1484375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -530.5999755859375
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.703125,
+        0.0,
+        0.0,
+        175.6484375
+      ],
+      [
+        0.0,
+        -0.703125,
+        0.0,
+        330.1484375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -530.5999755859375
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      240
+    ],
+    "pid": "L192",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          20.2578125,
+          183.8984375,
+          -118.5999755859375
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.89843750000003,
+          31.75781250000003
+        ],
+        "id": "L192_1",
+        "integer_patch_origin_zyx": [
+          389,
+          181,
+          172
+        ],
+        "model_zyx": [
+          412.5,
+          212.89843750000003,
+          203.75781250000003
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          221.0,
+          208.0,
+          206.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "3955c324a71c7fd16a80efa5309582792be2ac503f49896d529ebabe96a83989",
+        "roundtrip_mm": 4.0194366942304644e-14
+      },
+      {
+        "RAS_mm": [
+          35.0234375,
+          169.1328125,
+          -146.5999755859375
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.1328125,
+          31.52343750000003
+        ],
+        "id": "L192_2",
+        "integer_patch_origin_zyx": [
+          361,
+          166,
+          187
+        ],
+        "model_zyx": [
+          384.5,
+          198.1328125,
+          218.52343750000003
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          200.0,
+          229.0,
+          192.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "9d927395ed0277e0ad701efa11de1ca9dba0952e9f0c49bd611848ee4db6cb90",
+        "roundtrip_mm": 2.842170943040401e-14
+      },
+      {
+        "RAS_mm": [
+          103.2265625,
+          93.8984375,
+          -160.5999755859375
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.8984375,
+          31.7265625
+        ],
+        "id": "L192_3",
+        "integer_patch_origin_zyx": [
+          347,
+          91,
+          255
+        ],
+        "model_zyx": [
+          370.5,
+          122.8984375,
+          286.7265625
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          103.0,
+          336.0,
+          185.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "f6ff7a84a24aab4b850e113943c645cf9d7067788a0fbefc2fc1289e76757000",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          91.2734375,
+          157.1796875,
+          -206.5999755859375
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.1796875,
+          31.7734375
+        ],
+        "id": "L192_4",
+        "integer_patch_origin_zyx": [
+          301,
+          154,
+          243
+        ],
+        "model_zyx": [
+          324.5,
+          186.1796875,
+          274.7734375
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          120.0,
+          246.0,
+          162.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "8c406934d448e2975c0762fee04ba1c0df40170f9b613e313dc232e169af1092",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          77.9140625,
+          104.4453125,
+          -206.5999755859375
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.4453125,
+          32.41406250000006
+        ],
+        "id": "L192_5",
+        "integer_patch_origin_zyx": [
+          301,
+          101,
+          229
+        ],
+        "model_zyx": [
+          324.5,
+          133.4453125,
+          261.41406250000006
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          139.0,
+          321.0,
+          162.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "2769d4071ab8f50171a2b73e792f413f2ea7a052cfbf5a7c4930b91b71fa3623",
+        "roundtrip_mm": 5.684341886080802e-14
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      480,
+      360,
+      360
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L192.nii",
+    "source_sha256": "2b20e96e965aec73e71016669eb612bb150c88702e9ae0c443e9c3d69e8659fe"
+  },
+  "L286": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        210
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.6640625,
+        0.0,
+        0.0,
+        -169.66796875
+      ],
+      [
+        0.0,
+        0.6640625,
+        0.0,
+        -35.66796875
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -691.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.6640625,
+        0.0,
+        0.0,
+        169.66796875
+      ],
+      [
+        0.0,
+        -0.6640625,
+        0.0,
+        303.66796875
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -691.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      210
+    ],
+    "pid": "L286",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          52.12890625,
+          210.69921875,
+          -309.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.19921875,
+          31.62890625
+        ],
+        "id": "L286_1",
+        "integer_patch_origin_zyx": [
+          359,
+          214,
+          190
+        ],
+        "model_zyx": [
+          382.5,
+          246.19921875,
+          221.62890625
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          177.0,
+          140.0,
+          191.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "2a75140a0517848732e48efe302cf0835abfc22894d86bf6c34302c8589c30c6",
+        "roundtrip_mm": 0.0
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      420,
+      340,
+      340
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L286.nii",
+    "source_sha256": "347bb012a6799fc6d0a3f9f37a463020e51b4027c0a29f53df5c9ce82298e5f0"
+  },
+  "L291": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        343
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.7421875,
+        0.0,
+        0.0,
+        -189.62890625
+      ],
+      [
+        0.0,
+        0.7421875,
+        0.0,
+        -37.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -746.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.7421875,
+        0.0,
+        0.0,
+        189.62890625
+      ],
+      [
+        0.0,
+        -0.7421875,
+        0.0,
+        342.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -746.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      343
+    ],
+    "pid": "L291",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          76.81640625,
+          140.99609375,
+          -296.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.99609375,
+          32.31640625
+        ],
+        "id": "L291_1",
+        "integer_patch_origin_zyx": [
+          427,
+          146,
+          234
+        ],
+        "model_zyx": [
+          450.5,
+          177.99609375,
+          266.31640625
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          152.0,
+          271.0,
+          225.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "318bd7d133b711eeb278ec8b7ca71c1becd96711f8dea1f8e6c60f4461479b2b",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          67.91015625,
+          227.83203125,
+          -304.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.83203125,
+          32.41015625
+        ],
+        "id": "L291_2",
+        "integer_patch_origin_zyx": [
+          419,
+          233,
+          225
+        ],
+        "model_zyx": [
+          442.5,
+          264.83203125,
+          257.41015625
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          164.0,
+          154.0,
+          221.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "2a35a85c215785ec0b6c6533223dce76827f2991c02c1a27790749f3a978ac0e",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          76.07421875,
+          139.51171875,
+          -308.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.51171875,
+          31.57421875
+        ],
+        "id": "L291_3",
+        "integer_patch_origin_zyx": [
+          415,
+          145,
+          234
+        ],
+        "model_zyx": [
+          438.5,
+          176.51171875,
+          265.57421875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          153.0,
+          273.0,
+          219.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "854358f89719f407e7ee5e4e494502568234b019372e2b46fbe623b18d8751a3",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          78.30078125,
+          218.18359375,
+          -360.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.18359375,
+          31.80078125
+        ],
+        "id": "L291_4",
+        "integer_patch_origin_zyx": [
+          363,
+          223,
+          236
+        ],
+        "model_zyx": [
+          386.5,
+          255.18359375,
+          267.80078125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          150.0,
+          167.0,
+          193.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "74a3a7958ed69e6b4ec9cd0c23ca12b72f26f147f60c5c860e3cc5a207459e96",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          102.79296875,
+          138.76953125,
+          -426.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.76953125,
+          32.29296875
+        ],
+        "id": "L291_5",
+        "integer_patch_origin_zyx": [
+          297,
+          144,
+          260
+        ],
+        "model_zyx": [
+          320.5,
+          175.76953125,
+          292.29296875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          117.0,
+          274.0,
+          160.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "217ada0dd1e7270db7798317d5c4d06594b9d2c6a7d18caf13962b2c0a0b3030",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          64.19921875,
+          196.66015625,
+          -348.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.66015625,
+          31.69921875
+        ],
+        "id": "L291_6",
+        "integer_patch_origin_zyx": [
+          375,
+          202,
+          222
+        ],
+        "model_zyx": [
+          398.5,
+          233.66015625,
+          253.69921875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          169.0,
+          196.0,
+          199.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "1611fba6d9890f7dbfd045492cd6cfd66f9362b76a66f1beaf93248e14178886",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          90.91796875,
+          195.91796875,
+          -390.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.91796875,
+          32.41796875
+        ],
+        "id": "L291_7",
+        "integer_patch_origin_zyx": [
+          333,
+          201,
+          248
+        ],
+        "model_zyx": [
+          356.5,
+          232.91796875,
+          280.41796875
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          133.0,
+          197.0,
+          178.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "48bd8254f29c7a695fb2b76bedd7007e1f8be065ee0d7556d04792f5a14610a6",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          45.64453125,
+          212.98828125,
+          -354.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          31.98828125,
+          32.14453125
+        ],
+        "id": "L291_8",
+        "integer_patch_origin_zyx": [
+          369,
+          218,
+          203
+        ],
+        "model_zyx": [
+          392.5,
+          249.98828125,
+          235.14453125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          194.0,
+          174.0,
+          196.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "c494b39f146e23a30d01247b4d11c969d6ef89ad6d3ecc9422a4161a39f978f4",
+        "roundtrip_mm": 0.0
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      686,
+      380,
+      380
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L291.nii",
+    "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7"
+  },
+  "L310": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        214
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.7421875,
+        0.0,
+        0.0,
+        -189.62890625
+      ],
+      [
+        0.0,
+        0.7421875,
+        0.0,
+        -18.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -585.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.7421875,
+        0.0,
+        0.0,
+        189.62890625
+      ],
+      [
+        0.0,
+        -0.7421875,
+        0.0,
+        361.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -585.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      214
+    ],
+    "pid": "L310",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          78.30078125,
+          130.30859375,
+          -213.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.30859375,
+          31.80078125
+        ],
+        "id": "L310_1",
+        "integer_patch_origin_zyx": [
+          349,
+          116,
+          236
+        ],
+        "model_zyx": [
+          372.5,
+          148.30859375,
+          267.80078125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          150.0,
+          311.0,
+          186.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "fb04ff7bf0fe88d494c1ea974f4c8447be728634d3f8aba0b3c7928229234cb4",
+        "roundtrip_mm": 0.0
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      428,
+      380,
+      380
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L310.nii",
+    "source_sha256": "181a13a1ee347e1eab1f4e9e7a0a322b205506367f917919f3c9b9795e54e5b8"
+  },
+  "L333": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        244
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.78125,
+        0.0,
+        0.0,
+        -199.609375
+      ],
+      [
+        0.0,
+        0.78125,
+        0.0,
+        -49.609375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -550.0999755859375
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.78125,
+        0.0,
+        0.0,
+        199.609375
+      ],
+      [
+        0.0,
+        -0.78125,
+        0.0,
+        349.609375
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -550.0999755859375
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      244
+    ],
+    "pid": "L333",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [],
+    "preprocessed_shape_czyx": [
+      1,
+      488,
+      400,
+      400
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L333.nii",
+    "source_sha256": "91944038c61ecea0eb32414acd7a32e6cd02625d4188d8a2bc1b8f6f9c70bfc3"
+  },
+  "L506": {
+    "bbox_canonical_zyx": [
+      [
+        0,
+        211
+      ],
+      [
+        0,
+        512
+      ],
+      [
+        0,
+        512
+      ]
+    ],
+    "canonical_affine_ras": [
+      [
+        0.7421875,
+        0.0,
+        0.0,
+        -189.62890625
+      ],
+      [
+        0.0,
+        0.7421875,
+        0.0,
+        -45.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -651.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_axcodes": "RAS",
+    "effective_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "interval_between_native_slices_mm": 2.0,
+    "native_affine_ras": [
+      [
+        -0.7421875,
+        0.0,
+        0.0,
+        189.62890625
+      ],
+      [
+        0.0,
+        -0.7421875,
+        0.0,
+        334.12890625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -651.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "native_axcodes": "LPS",
+    "native_shape_xyz": [
+      512,
+      512,
+      211
+    ],
+    "pid": "L506",
+    "planned_spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "points": [
+      {
+        "RAS_mm": [
+          82.75390625,
+          138.19140625,
+          -301.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.19140625,
+          32.25390625
+        ],
+        "id": "L506_1",
+        "integer_patch_origin_zyx": [
+          327,
+          151,
+          240
+        ],
+        "model_zyx": [
+          350.5,
+          183.19140625,
+          272.25390625
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          144.0,
+          264.0,
+          175.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "88d0a0d5e15f2c79eced9d1ee11df2bb7c26cf08b7686aee052698d68f76fbc1",
+        "roundtrip_mm": 0.0
+      },
+      {
+        "RAS_mm": [
+          66.42578125,
+          172.33203125,
+          -315.0
+        ],
+        "fractional_center_in_patch_zyx": [
+          23.5,
+          32.33203125,
+          31.92578125
+        ],
+        "id": "L506_2",
+        "integer_patch_origin_zyx": [
+          313,
+          185,
+          224
+        ],
+        "model_zyx": [
+          336.5,
+          217.33203125,
+          255.92578125
+        ],
+        "native_neighbors_on_model_grid_verified": true,
+        "native_xyz": [
+          166.0,
+          218.0,
+          168.0
+        ],
+        "pad_lower_zyx": [
+          0,
+          0,
+          0
+        ],
+        "pad_upper_zyx": [
+          0,
+          0,
+          0
+        ],
+        "patch_sha256": "d86de99ce2a8505a45286832721b4db685cbf1b9218f036119f08a50104f0f79",
+        "roundtrip_mm": 0.0
+      }
+    ],
+    "preprocessed_shape_czyx": [
+      1,
+      422,
+      380,
+      380
+    ],
+    "preprocessed_shape_matches_prior": true,
+    "source_file": "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L506.nii",
+    "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73"
+  }
+}

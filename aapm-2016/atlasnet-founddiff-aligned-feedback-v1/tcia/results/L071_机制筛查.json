@@ -1,0 +1,15 @@
+{
+  "case": "L071",
+  "known_findings": 6,
+  "geometry_verified": 6,
+  "verified_metastases": 5,
+  "matched_f": [
+    "L071_1",
+    "L071_2"
+  ],
+  "matched_rd": [
+    "L071_1"
+  ],
+  "complete_routine_only_metastases": [],
+  "first_for_scope_test": null
+}

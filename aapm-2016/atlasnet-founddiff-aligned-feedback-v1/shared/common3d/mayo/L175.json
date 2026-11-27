@@ -1,0 +1,73 @@
+{
+  "case": "L175",
+  "points": [
+    {
+      "lesion": "L175_1",
+      "xyz": [
+        40.84708413767761,
+        54.76460596976029,
+        93.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.80121875,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L175_2",
+      "xyz": [
+        117.711665153152,
+        42.8221168275025,
+        66.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.7175843750000004,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L175_3",
+      "xyz": [
+        64.28066413061013,
+        33.97035588753208,
+        58.5
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L175_4",
+      "xyz": [
+        77.0615324111421,
+        84.10085147830732,
+        72.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L175_5",
+      "xyz": [
+        108.67164151181689,
+        42.077143873953695,
+        63.0
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Cancer (metastasis)"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "3fd4b9d100950ddaeef1bab6391b3546bf8ac15d4e6dd2717da0557cc716c6d3",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "fcb93689f2ef64d13e66d6c11bd9c112290edc8ce513b079644771f04b4d09be",
+    "founddiff": "0671985b6d4f11744c213023507bcddcf988d12f76b034608e55f710dc381915",
+    "fidelity": "8da20e7511a714fd00d7dea32ccad082948047ad063fa075316028f51f102e88"
+  }
+}

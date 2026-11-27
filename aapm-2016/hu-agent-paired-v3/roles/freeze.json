@@ -1,0 +1,18 @@
+{
+  "设计锁定.txt": "15f70e97a6b2356b388e10ddfcd363dd2aefa3bfc8815a4aa9241445ce6ef961",
+  "roles/combine.py": "45ab57a7eea0eac43454dc41b167049d06a1bdce72a2399db08018f8747f943e",
+  "roles/quantitative.csv": "2230290fb96a46ac3bdbe68d40fdc414f84c8c20a5c128e7d0bf70ded76264d8",
+  "roles/anatomy.csv": "c836d77828ce68b310822cd1c35c89653f698dd5ddc4e21df0bd556ad2e48351",
+  "candidates/proposal_config.json": "325b96bcfabe944b0486fd3fd8efc1729c69b2833a4e16db4f59b1db3dc15228",
+  "candidates/cases/L067.json": "eaf04823436c3394e8cefeb5ecdfae1e21c4c1370029fa1019e45b99e31554df",
+  "candidates/cases/L096.json": "7bbc9b23ba12f8412e487e3692081a1a3ebbb85e12f62f977e1266697fbbe72f",
+  "candidates/cases/L109.json": "e40dfae90e2c91f543e28549305ea3d18abd19ce0fce151b79fc371f9a8aed3e",
+  "candidates/cases/L143.json": "4a95fc5b50fc50539cb40a9e0818236006d2d333b356a1aa76ffd94a453dfed7",
+  "candidates/cases/L192.json": "16e18eb1d364cbefcb628c8530b57430b1af332f87791c6301845ec5f93e32dd",
+  "candidates/cases/L286.json": "f4580555ea8dd126a77c333ae2a2fbb1a17d7675f6ba250f0838fd893fbb094f",
+  "candidates/cases/L291.json": "bec3ea53784016b7f656434f1e7bd1774aa4322ea912b3e745c52a8e87c57cb4",
+  "candidates/cases/L310.json": "6336757398f00de7293bb92a76bdc73b4840f2d4c993b3e2bb755b0ed037b0c5",
+  "candidates/cases/L333.json": "79b75efb8beb472a635940b28f835e5f6961f527d6e23459f0539b43f102a124",
+  "candidates/cases/L506.json": "d84a884f78aa922ca241e831625883665b7afbd260099a24f29fb8d03d38efa9",
+  "roles/guidance.json": "494f2706e96d60bc81419c63c9f31a9607086dd2cc692d6fd517ab4ab42da97a"
+}

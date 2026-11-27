@@ -1,0 +1,190 @@
+{
+  "case": "L096",
+  "arm": "target_strong",
+  "intensity_unit": "HU",
+  "dtype": "int16",
+  "native_voxel_coordinates": "x,y,z; zero based",
+  "shape_xyz": [
+    512,
+    512,
+    330
+  ],
+  "spacing_xyz_mm": [
+    0.7421875,
+    0.7421875,
+    2.0
+  ],
+  "affine_xyz_to_world_ras_mm": [
+    [
+      -0.7421875,
+      0.0,
+      0.0,
+      185.62890625
+    ],
+    [
+      0.0,
+      -0.7421875,
+      0.0,
+      343.12890625
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -727.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "baseline_sha256": "7c9cabc0178d5435206bb0b59eed9154555edb473e351b7eb81c89fc8529c16b",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "device": "cuda:0",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L096-baseline.nii.gz",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/generator/L096-target_strong.nii.gz",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "variant": "guided",
+  "actions": 1,
+  "actions_by_tier": {
+    "protect": 1,
+    "weak": 0
+  },
+  "requested_z": [
+    189,
+    190,
+    191,
+    192,
+    193
+  ],
+  "replayed_z": [
+    189,
+    190,
+    191,
+    192,
+    193
+  ],
+  "per_plane": [
+    {
+      "z": 189,
+      "support_voxels": 241,
+      "changed_voxels": 147,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 190,
+      "support_voxels": 241,
+      "changed_voxels": 154,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 191,
+      "support_voxels": 241,
+      "changed_voxels": 169,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 192,
+      "support_voxels": 241,
+      "changed_voxels": 159,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 193,
+      "support_voxels": 241,
+      "changed_voxels": 154,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    }
+  ],
+  "support_voxels": 1205,
+  "changed_voxels": 783,
+  "by_tier_changed_voxels": {
+    "protect_only": 783,
+    "weak_only": 0,
+    "overlap": 0
+  },
+  "changed_voxels_outside_control_support": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0,
+  "last_prediction_before_final_control_changed_voxels_on_support": 1200,
+  "max_abs_delta_hu": 8,
+  "mean_abs_delta_on_support_hu": 2.579253112033195,
+  "bg_outside_control_byte_identical": true,
+  "same_seed_and_checkpoint_verified_on_all_guided_slices": true,
+  "identical_affine_and_voxel_grid_to_ld": true,
+  "output_sha256": "6a3c17a8d5236220efe2cc93e7304de2b83e9c6171f7e0c93743e03b807e6643",
+  "full_volume_voxels_compared": 86507520,
+  "changed_outside_all_requested_z": 0,
+  "changed_outside_requested_radial_masks_on_requested_z": 0,
+  "sites": [
+    {
+      "id": "L096_3",
+      "instruction_xyz": [
+        85.0,
+        219.0,
+        191
+      ],
+      "instruction_world_ras_mm": [
+        122.54296875,
+        180.58984375,
+        -345.0
+      ],
+      "radius_mm": 6.638325390625,
+      "native_z": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "nearest_center_voxel_xyz": [
+        85,
+        219,
+        191
+      ],
+      "center_ld_baseline_arm_hu": [
+        71,
+        111,
+        103
+      ],
+      "signed_center_delta_by_native_z_hu": {
+        "189": -1,
+        "190": -8,
+        "191": -8,
+        "192": 1,
+        "193": 6
+      },
+      "requested_disc_voxels": 1205,
+      "changed_voxels": 783,
+      "mean_abs_delta_hu_all_disc_voxels": 2.579253112033195,
+      "max_abs_delta_hu": 8,
+      "changed_voxel_centroid_xyz": [
+        85.12005108556832,
+        219.07151979565774,
+        191.0242656449553
+      ],
+      "changed_voxel_extrema_xyz": [
+        [
+          78,
+          212,
+          189
+        ],
+        [
+          92,
+          226,
+          193
+        ]
+      ],
+      "max_changed_in_plane_distance_mm": 5.7966696813369705
+    }
+  ],
+  "storage": "generated NIfTI"
+}

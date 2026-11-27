@@ -1,0 +1,16 @@
+﻿alias,lesion,diagnosis,arm,central_HU,request_center_one_to_one,actions_over_center,CAD_correct,CAD_new_vs_raw,CAD_lost_vs_raw
+U1,L106_1,Metastasis-Medullary thyroid,raw,31.408,0,,1,0,0
+U1,L106_1,Metastasis-Medullary thyroid,baseline,28.986,0,,1,0,0
+U1,L106_1,Metastasis-Medullary thyroid,single,29.146,1,protect,1,0,0
+U1,L106_1,Metastasis-Medullary thyroid,multi_strong,29.148,1,protect,1,0,0
+U1,L106_1,Metastasis-Medullary thyroid,multi_review,29.148,1,protect,1,0,0
+U3,L057_1,Hemangioma,raw,-130.958,0,,1,0,0
+U3,L057_1,Hemangioma,baseline,-132.914,0,,1,0,0
+U3,L057_1,Hemangioma,single,-132.683,1,protect,1,0,0
+U3,L057_1,Hemangioma,multi_strong,-132.65,1,protect,1,0,0
+U3,L057_1,Hemangioma,multi_review,-132.65,1,protect,1,0,0
+U4,L061_1,Metastasis-Cholangiocarcinoma,raw,-238.687,0,,1,0,0
+U4,L061_1,Metastasis-Cholangiocarcinoma,baseline,-242.621,0,,1,0,0
+U4,L061_1,Metastasis-Cholangiocarcinoma,single,-241.499,1,weak,1,0,0
+U4,L061_1,Metastasis-Cholangiocarcinoma,multi_strong,-242.621,0,,1,0,0
+U4,L061_1,Metastasis-Cholangiocarcinoma,multi_review,-241.56,1,weak,1,0,0

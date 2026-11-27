@@ -1,0 +1,25 @@
+﻿arm,diagnosis,reference,matched,missed,recall,matched_lesions,missed_lesions
+primary_top5,Benign cyst,3,0,3,0.0,,L067_4|L067_5|L143_2
+primary_top5,Cancer (metastasis),20,7,13,0.35,L506_1|L291_1|L310_1|L286_1|L192_4|L143_1|L096_1,L506_2|L291_2|L291_3|L291_4|L291_5|L192_1|L192_2|L192_3|L192_5|L143_3|L143_4|L096_2|L096_4
+primary_top5,Focal fat/focal fatty sparing,3,0,3,0.0,,L291_6|L291_7|L291_8
+primary_top5,Hemangioma,3,1,2,0.3333333333333333,L067_1,L067_2|L096_3
+primary_top5,Post op/Post RFA defect,1,0,1,0.0,,L067_3
+primary_top5,Vascular - Perfusion defect,1,0,1,0.0,,L096_5
+hard_all,Benign cyst,3,0,3,0.0,,L067_4|L067_5|L143_2
+hard_all,Cancer (metastasis),20,5,15,0.25,L506_1|L310_1|L286_1|L143_1|L096_1,L506_2|L291_1|L291_2|L291_3|L291_4|L291_5|L192_1|L192_2|L192_3|L192_4|L192_5|L143_3|L143_4|L096_2|L096_4
+hard_all,Focal fat/focal fatty sparing,3,0,3,0.0,,L291_6|L291_7|L291_8
+hard_all,Hemangioma,3,1,2,0.3333333333333333,L067_1,L067_2|L096_3
+hard_all,Post op/Post RFA defect,1,0,1,0.0,,L067_3
+hard_all,Vascular - Perfusion defect,1,0,1,0.0,,L096_5
+primary_hard_only,Benign cyst,3,0,3,0.0,,L067_4|L067_5|L143_2
+primary_hard_only,Cancer (metastasis),20,5,15,0.25,L506_1|L310_1|L286_1|L143_1|L096_1,L506_2|L291_1|L291_2|L291_3|L291_4|L291_5|L192_1|L192_2|L192_3|L192_4|L192_5|L143_3|L143_4|L096_2|L096_4
+primary_hard_only,Focal fat/focal fatty sparing,3,0,3,0.0,,L291_6|L291_7|L291_8
+primary_hard_only,Hemangioma,3,1,2,0.3333333333333333,L067_1,L067_2|L096_3
+primary_hard_only,Post op/Post RFA defect,1,0,1,0.0,,L067_3
+primary_hard_only,Vascular - Perfusion defect,1,0,1,0.0,,L096_5
+primary_peak_only,Benign cyst,3,0,3,0.0,,L067_4|L067_5|L143_2
+primary_peak_only,Cancer (metastasis),20,4,16,0.2,L506_1|L291_1|L192_4|L143_1,L506_2|L291_2|L291_3|L291_4|L291_5|L310_1|L286_1|L192_1|L192_2|L192_3|L192_5|L143_3|L143_4|L096_1|L096_2|L096_4
+primary_peak_only,Focal fat/focal fatty sparing,3,0,3,0.0,,L291_6|L291_7|L291_8
+primary_peak_only,Hemangioma,3,0,3,0.0,,L067_1|L067_2|L096_3
+primary_peak_only,Post op/Post RFA defect,1,0,1,0.0,,L067_3
+primary_peak_only,Vascular - Perfusion defect,1,0,1,0.0,,L096_5

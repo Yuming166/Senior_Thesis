@@ -1,0 +1,23 @@
+{
+  "complete_independent_rerender_bitwise_identical": true,
+  "sha256": {
+    "U1-baseline.npy": "ffdeb6d9752fb92b9ae736f59f1c33d2fcd24fd7b325efd8b74043d88d23bc4a",
+    "U1-single.npy": "2fb52129b14ca937303167e0a81d15ccb79690253d96852eb28e60d700300c14",
+    "U1-multi_strong.npy": "af375c6de59116d98dfce42c0f1889c8d8fcb50f5ac57c729f2106662395944f",
+    "U1-multi_review.npy": "af375c6de59116d98dfce42c0f1889c8d8fcb50f5ac57c729f2106662395944f",
+    "U2-baseline.npy": "d37ec2d5e561777cac9af397e716944bcfecec97ac2f01795771b4a60c0d0db6",
+    "U2-single.npy": "f0f25771fec69afb49def188b4e1506ee39c94c032fa848a9c7946ab18043537",
+    "U2-multi_strong.npy": "d37ec2d5e561777cac9af397e716944bcfecec97ac2f01795771b4a60c0d0db6",
+    "U2-multi_review.npy": "8129c41a30f83d7cf9f97a318b90c0895da4309ab1623a0080aaa27537d9bcd1",
+    "U3-baseline.npy": "6eed9214d302370735dd8cb956d4a8df32e932e1779f053bfb30db4f94b1fc1f",
+    "U3-single.npy": "ad3b404d4a9030988ddcd08ba87ff779f98009b00968e19acc5e07ff4370a0df",
+    "U3-multi_strong.npy": "07151f9cb6388b83112befec0a31df6d6945259f48ba44fe11b50959eef6216e",
+    "U3-multi_review.npy": "8dba117a750c49bf4e086c6550c06a93b4abe22bd6e051ac88c587554ed66a5b",
+    "U4-baseline.npy": "858856f4e9a5c10a9ad47b87bc5337553a4a0328f98626d273e1db5f01f371f7",
+    "U4-single.npy": "23e47c1378d959946d0aacea623c6999dee5cdd34b2fb90318f613df5100f181",
+    "U4-multi_strong.npy": "858856f4e9a5c10a9ad47b87bc5337553a4a0328f98626d273e1db5f01f371f7",
+    "U4-multi_review.npy": "0b50bdb98ea9bd5dac02dbdaf72ea435bdba6bba60af5000e69dca03c3e626e2"
+  },
+  "method_lock_sha256": "71d42f7236f1791c12c6ab7896f457ab74476476575f13f4aa26f2480217cb17",
+  "control_sha256": "508afe0910b49d5b3027f906671efe0c24f23f0adf5ebbc1e97f96b35c7c6ec6"
+}

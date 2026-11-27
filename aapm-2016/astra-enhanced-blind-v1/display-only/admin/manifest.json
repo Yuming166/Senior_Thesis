@@ -1,0 +1,90 @@
+{
+  "Q01": {
+    "arm": "routine",
+    "source": "/mnt/data/ymgao/aapm-2016/detectors-full-v1/ct/L143.nii",
+    "source_sha256": "ca90ca2b727b2ea691c519eb06af2137a374e74c79dbd101084c271e71f97cad",
+    "tile_sha256": [
+      "1b3f5fa8232a65df95da699d17389956787a9f3180e80f52cb03ad8677001083",
+      "dddaced15eeacb8fb38dcb1f5e39dc5419a32b4c7d12444c734e8e65851ca9a3",
+      "124b0c7210ffb7862105c08be3bd002fe49844141a756cfdf329168de517f702",
+      "271b7c0e1f1cd6a9439969921bd423235c9cf8e6b28d7c8fec48c841791429ba"
+    ]
+  },
+  "Q02": {
+    "arm": "fb1",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/outputs/fb1.png",
+    "source_sha256": "1a669fcfd65115b7a18af358c5bf61ffc4bd2abf6da30a9ddcdbceb88222b8ca",
+    "tile_sha256": [
+      "404e9da5fa5e5c350650dfa97f602ca5771042c0f431edb29dbdddb4d40faaa7",
+      "fca3ee18321b35b587e80da9e2505e25e8b5e7f1f30289da5c8cd26307b498f9",
+      "ff19d323d50ebebdc7b41f4e05d50facea0684eccf138c439fcb7e5a5b908b4a",
+      "2c29fbb6d655b7e672bd22a12e66bf9524901299aaaad8b33cd1514a10b7182d"
+    ]
+  },
+  "Q03": {
+    "arm": "quant1",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/outputs/quant1.png",
+    "source_sha256": "4ed3e8844ea8dd0068a3d6a6d0590f1d8b88ed3a598335aa55790d29e279c273",
+    "tile_sha256": [
+      "506865d47617fa73a6ca6cb6fc7097879724fc3ea76113cfa581da1bd0afee41",
+      "21631e8bd253a51fe4f085da854f84033649f846217c66528b94e2374bf5562d",
+      "1bd60f38a34efd2ac245c5a2bc0e7fd3e851d3a4b14967166ea00e11b2234d82",
+      "6bf16dbd84a4e38eb3dc6008cd5b91d7907ffaabaf0bac5ecc349f884f2d871f"
+    ]
+  },
+  "Q04": {
+    "arm": "repeat2",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/outputs/repeat2.png",
+    "source_sha256": "e568b1fa171dddcd66e00feb370df9e7008663ed11bda59e9a91f013c8317eb3",
+    "tile_sha256": [
+      "6023051fa395949939d21778340dce517f430dc514969b6d386671d5baca0f09",
+      "276721be426ed66bf35c641cd99479c20878e1bd98a86f0a03d28aeadb83622a",
+      "6834649893993c79ecee09d9fa255e9f9429a8d10207d2be905f746462eab539",
+      "54b3f293ac8202208e92e73d583e989bbce01f8a03bf9f4d2ce963eb1e9d0a43"
+    ]
+  },
+  "Q05": {
+    "arm": "repeat1",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/outputs/repeat1.png",
+    "source_sha256": "46086532d20701874b27b390cf67b2fe5d687e10c5f895d17faf2432d94abd64",
+    "tile_sha256": [
+      "a3cf07da45623e98a026f019f8317c48445c3a201457aeb42c54551445a8a691",
+      "39cb433b58781f11d82092d5ecb4987579c0e3ace1283a1d3664100854b32839",
+      "4b96051e1738f6f4dd90df766df2f7c51bfde175a9af9a812ab1bba42aa609b5",
+      "7c4ccea9146e7db9a3532230781801e60be9e5583ec1f8108627de54ee461cb2"
+    ]
+  },
+  "Q06": {
+    "arm": "quant2",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-contrast-v2/outputs/quant2.png",
+    "source_sha256": "bf5c46b09748a98eb69771061f7eb8f4b0dbfd51f6ce7cca8522737bd7da628c",
+    "tile_sha256": [
+      "569611e4a181b1a5235020b043c6b3a37acd5e38c7bfe0c7598427750829793e",
+      "3a0c94c61a465b1ddf7da7fa67ccdaeed3bca64f5ad3df0f525119d458dd5a5b",
+      "b9698efe95fbf0a797f53818335757617ac52dbfd09fa0d3d0bcad7bc00d0080",
+      "95313c92611afae16ff75091e3bd257866b2c7a7f32c8bb52c0cf83a5ba3f7e6"
+    ]
+  },
+  "Q07": {
+    "arm": "fb2",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-feedback-v3/outputs/fb2.png",
+    "source_sha256": "174181e90e181524b4bd029e65e773476fa682f6adca20adbb8528cbcb35778f",
+    "tile_sha256": [
+      "9130357600d211fe03e02ac175609432ef51ca73dc3a88ecb1c5a4c60e39ec51",
+      "fcac9ca7031f0d3bcf51e5f8c89ade9c941b69a9aaf6c4eee17a350e41e359b3",
+      "4ad152a5931f711e33aba5adfabecce7c3e6b56a8c7a5bddd77cb6ead7302e34",
+      "560a3b5104ced8208fe9df46ba0e800db5e88c57b6977873376ba4eaf504b65b"
+    ]
+  },
+  "Q08": {
+    "arm": "raw",
+    "source": "/mnt/data/ymgao/aapm-2016/astra-gptimage-paired-pilot-v1/inputs/low_dose_montage.png",
+    "source_sha256": "f96c3140b57dd6ec5f84380943d912e81763120f9717289f896f40598a3a6d6e",
+    "tile_sha256": [
+      "b2d6f6804f7c7838a12267fd258cafb82fdb30a07b2b87a176601eb20b3075d0",
+      "7dc5ee7e788f3c3b207d434ef373433300a4f202200ed9497002f7ba07a23be5",
+      "130a88fbcc86cea88b3b9001e1c1aa77d512b502746ecf6b10939168fbfe993b",
+      "8a5397a8f983c55de452d9b7f3d1b140f745eda734571569f2a1e60c847bcaa0"
+    ]
+  }
+}

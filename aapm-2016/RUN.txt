@@ -1,0 +1,18 @@
+AAPM–Mayo 2016 影像增强先导实验
+工作目录 /mnt/data/ymgao/aapm-2016
+原始来源 https://www.aapm.org/grandchallenge/lowdosect/
+数据目录 https://aapm.box.com/s/eaw4jddb53keg1bptavvvd1sf4x3pe9h
+对应归档为 Patient_Data 下 3mm B30 的重建图，以及 Ancillary_Information/Lesion_Information 下的训练与测试标注。
+archives/ 含 5 个原始 ZIP；archives/manifest.json 记录文件大小、SHA-256、完整性检查和官方文件编号。原始 CT 以 DICOM 文件（.IMA）保存在各 ZIP 中，可以直接读取。测试资料只作归档。
+inventory.csv 按患者列出集合与图像数。training-lesions.csv 为训练工作表的坐标、诊断和截图编号。工作表层号与 DICOM InstanceNumber 的对应需验证，不能直接当作档案内索引。
+pilot/selected.csv 是本次已核对的层面、圆心和半径。三个阳性病例的子目录各含输入、参考、首轮与反馈重试 PNG。L109 是阴性对照。输出图来自本次内置 GPT 生图工具，L286 的首轮来自同一项目此前存盘的一次生成。
+pilot/metrics.csv 为各个病灶、每种方法的测量。pilot/review.csv 为自动评审记录。pilot/L109/control.csv 为阴性局部搜索的候选数。pilot/PROTOCOL.txt 定义测量与评级口径。
+在工作目录重跑已有图像的评价
+.venv/bin/python tools/inventory.py
+.venv/bin/python tools/prepare.py
+sha256sum --check pilot/generation-inputs.sha256
+.venv/bin/python tools/evaluate.py
+.venv/bin/python tools/review.py
+.venv/bin/python tools/negative.py
+需要重新获取归档时运行 .venv/bin/python tools/download.py。该脚本逐请求禁用环境代理，支持复用已完成分块和断点续传。
+重复生成时可在生图工具中只提交对应病例的 input.png，并使用 pilot/initial-prompt.txt；首次结果放到对应患者子目录的 gpt.png。执行评审后，按 review.csv 中的 retry 项仅提交同一输入和该病例的 feedback-prompt.txt，将第二次结果保存为 gpt-retry.png。重新运行评分和评审命令。生图为随机过程；已有 PNG 和输入校验值保留了本次实际评估对象。

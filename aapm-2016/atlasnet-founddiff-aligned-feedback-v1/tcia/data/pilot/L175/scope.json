@@ -1,0 +1,26 @@
+{
+  "case": "L175",
+  "target": "L175_4",
+  "training_only": true,
+  "sha256": "1efba5e67c585773b87c4f1e5ee5d45a9c64b56b37bc4ec4413b72b6dde8a252",
+  "input_f_sha256": "0671985b6d4f11744c213023507bcddcf988d12f76b034608e55f710dc381915",
+  "input_routine_sha256": "3b7d0b02164616d0920e59e82fa05b037064fabc4e9eb5961be7fc48b8200375",
+  "support_xyz": [
+    [
+      150,
+      190
+    ],
+    [
+      257,
+      297
+    ],
+    [
+      117,
+      120
+    ]
+  ],
+  "nominal_inplane_width_mm": 32,
+  "modified_native_axial_planes": 3,
+  "taper_pixels": 3,
+  "changed_voxels": 4800
+}

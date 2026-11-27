@@ -1,0 +1,71 @@
+﻿case,lesion,diagnosis,arm,hit,candidate,atlas_local_max
+L096,L096_1,Cancer (metastasis),raw,1,L096-H0001,0.9993067979812622
+L096,L096_2,Cancer (metastasis),raw,0,,0.0003654328465927392
+L096,L096_3,Hemangioma,raw,0,,0.0364251546561718
+L096,L096_4,Cancer (metastasis),raw,0,,0.001094452221877873
+L096,L096_5,Vascular - Perfusion defect,raw,0,,0.00016219282406382263
+L096,L096_1,Cancer (metastasis),founddiff,1,L096-H0001,0.9999973773956299
+L096,L096_2,Cancer (metastasis),founddiff,0,,0.0005442132824100554
+L096,L096_3,Hemangioma,founddiff,0,,0.06878728419542313
+L096,L096_4,Cancer (metastasis),founddiff,0,,0.00046010586083866656
+L096,L096_5,Vascular - Perfusion defect,founddiff,0,,0.0006337125087156892
+L096,L096_1,Cancer (metastasis),legacy,1,L096-H0001,0.9999982118606567
+L096,L096_2,Cancer (metastasis),legacy,0,,0.0005792916635982692
+L096,L096_3,Hemangioma,legacy,0,,0.10484336316585541
+L096,L096_4,Cancer (metastasis),legacy,0,,0.0006905414629727602
+L096,L096_5,Vascular - Perfusion defect,legacy,0,,0.0006411776994355023
+L096,L096_1,Cancer (metastasis),fidelity,1,L096-H0001,0.9999977350234985
+L096,L096_2,Cancer (metastasis),fidelity,0,,0.0005747862160205841
+L096,L096_3,Hemangioma,fidelity,0,,0.06584469974040985
+L096,L096_4,Cancer (metastasis),fidelity,0,,0.0005193048855289817
+L096,L096_5,Vascular - Perfusion defect,fidelity,0,,0.000643685576505959
+L096,L096_1,Cancer (metastasis),detection_sft,1,L096-H0001,0.9999974966049194
+L096,L096_2,Cancer (metastasis),detection_sft,0,,0.0005658799782395363
+L096,L096_3,Hemangioma,detection_sft,0,,0.07081620395183563
+L096,L096_4,Cancer (metastasis),detection_sft,0,,0.0006411776994355023
+L096,L096_5,Vascular - Perfusion defect,detection_sft,0,,0.0006070755771361291
+L096,L096_1,Cancer (metastasis),domain_adapter,1,L096-H0001,1.0
+L096,L096_2,Cancer (metastasis),domain_adapter,0,,0.0002415662893326953
+L096,L096_3,Hemangioma,domain_adapter,0,,0.29178744554519653
+L096,L096_4,Cancer (metastasis),domain_adapter,0,,0.0004013350699096918
+L096,L096_5,Vascular - Perfusion defect,domain_adapter,0,,0.00020988310279790312
+L096,L096_1,Cancer (metastasis),routine,1,L096-H0001,0.9999397993087769
+L096,L096_2,Cancer (metastasis),routine,0,,0.0009773503988981247
+L096,L096_3,Hemangioma,routine,1,L096-H0002,0.941439151763916
+L096,L096_4,Cancer (metastasis),routine,0,,0.026056302711367607
+L096,L096_5,Vascular - Perfusion defect,routine,0,,0.0001442598586436361
+L192,L192_1,Cancer (metastasis),raw,0,,4.611274925991893e-05
+L192,L192_2,Cancer (metastasis),raw,0,,9.915272676153108e-05
+L192,L192_3,Cancer (metastasis),raw,0,,1.9073577277595177e-05
+L192,L192_4,Cancer (metastasis),raw,0,,0.1619819551706314
+L192,L192_5,Cancer (metastasis),raw,0,,0.00011323437502142042
+L192,L192_1,Cancer (metastasis),founddiff,0,,6.60521473037079e-05
+L192,L192_2,Cancer (metastasis),founddiff,0,,0.0001344663032796234
+L192,L192_3,Cancer (metastasis),founddiff,0,,6.289878911047708e-06
+L192,L192_4,Cancer (metastasis),founddiff,1,L192-H0001,0.9948000907897949
+L192,L192_5,Cancer (metastasis),founddiff,0,,0.00013135180051904172
+L192,L192_1,Cancer (metastasis),legacy,0,,7.722192094661295e-05
+L192,L192_2,Cancer (metastasis),legacy,0,,0.00014202365127857774
+L192,L192_3,Cancer (metastasis),legacy,0,,6.00184603172238e-06
+L192,L192_4,Cancer (metastasis),legacy,1,L192-H0001,0.9972207546234131
+L192,L192_5,Cancer (metastasis),legacy,0,,0.0001224344305228442
+L192,L192_1,Cancer (metastasis),fidelity,0,,6.60521473037079e-05
+L192,L192_2,Cancer (metastasis),fidelity,0,,0.00013765462790615857
+L192,L192_3,Cancer (metastasis),fidelity,0,,6.04891829425469e-06
+L192,L192_4,Cancer (metastasis),fidelity,1,L192-H0001,0.9973061084747314
+L192,L192_5,Cancer (metastasis),fidelity,0,,0.0001263204321730882
+L192,L192_1,Cancer (metastasis),detection_sft,0,,7.311254012165591e-05
+L192,L192_2,Cancer (metastasis),detection_sft,0,,0.0001344663032796234
+L192,L192_3,Cancer (metastasis),detection_sft,0,,6.24093036094564e-06
+L192,L192_4,Cancer (metastasis),detection_sft,1,L192-H0001,0.9954615235328674
+L192,L192_5,Cancer (metastasis),detection_sft,0,,0.00012830943160224706
+L192,L192_1,Cancer (metastasis),domain_adapter,0,,6.695538559142733e-06
+L192,L192_2,Cancer (metastasis),domain_adapter,0,,1.1843138054246083e-05
+L192,L192_3,Cancer (metastasis),domain_adapter,0,,2.988159906180954e-07
+L192,L192_4,Cancer (metastasis),domain_adapter,1,L192-H0001,0.9999798536300659
+L192,L192_5,Cancer (metastasis),domain_adapter,0,,0.00020825010142289102
+L192,L192_1,Cancer (metastasis),routine,0,,1.8631746570463292e-05
+L192,L192_2,Cancer (metastasis),routine,0,,0.00010637458035489544
+L192,L192_3,Cancer (metastasis),routine,1,L192-H0003,0.7809967398643494
+L192,L192_4,Cancer (metastasis),routine,1,L192-H0001,0.9997085928916931
+L192,L192_5,Cancer (metastasis),routine,0,,0.00014653129619546235

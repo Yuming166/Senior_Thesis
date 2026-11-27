@@ -1,0 +1,7 @@
+﻿target,arm,hit,center_covered,candidate_count,hits,unmatched
+L506_2,raw,1,0,5,L506_1|L506_2,3
+L506_2,founddiff,0,0,6,L506_1,5
+L506_2,routine_slab,1,0,6,L506_1|L506_2,4
+L291_3,raw,0,0,8,,8
+L291_3,founddiff,0,0,10,L291_1,9
+L291_3,routine_slab,1,1,11,L291_3,10

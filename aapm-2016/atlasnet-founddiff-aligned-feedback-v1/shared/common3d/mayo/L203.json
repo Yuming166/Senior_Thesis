@@ -1,0 +1,73 @@
+{
+  "case": "L203",
+  "points": [
+    {
+      "lesion": "L203_1",
+      "xyz": [
+        42.92442595065886,
+        71.35026945313278,
+        85.88
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4124804687500006,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L203_2",
+      "xyz": [
+        64.6027199269292,
+        103.5724444794751,
+        85.88
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L203_3",
+      "xyz": [
+        42.74382208775648,
+        121.21613396289825,
+        61.77333333333333
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.86470013671875,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L203_4",
+      "xyz": [
+        117.84127972557489,
+        46.8168716185548,
+        85.88
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L203_5",
+      "xyz": [
+        27.698573040686558,
+        106.20935872661109,
+        75.33333333333333
+      ],
+      "is_metastasis": false,
+      "center_radius_mm": 4.5,
+      "diagnosis": "Hemangioma"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "58b98c4842b1c84a2d56ef1605a3662960c89aa91f64d5fa6c9fb56463dff24d",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "88f4af1c703433d2c8fe734b48446e44b6439fa4abfe9bf641945e657d5823af",
+    "founddiff": "9c853e4ced27424e29457a3acfbf5f4bb04ad4b2b0c17407c87219150080b467",
+    "fidelity": "873cd75f13aa6e1f9fc01f765e1fb0ccdeb9da63f29ba54d1820ebc8e92b6182"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "cases": [
+    "L033",
+    "L081",
+    "L160",
+    "L212"
+  ],
+  "arms": [
+    "low",
+    "founddiff",
+    "fidelity",
+    "routine"
+  ],
+  "weights": "8b8c3129d9624c22198707b233318a67c14978023b3389a726f7f38e3a64a6bc"
+}

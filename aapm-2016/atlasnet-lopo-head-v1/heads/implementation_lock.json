@@ -1,0 +1,8 @@
+{
+  "locked_utc": "2026-11-21T08:41:42.762588+00:00",
+  "files_sha256": {
+    "protocol.json": "38ad19312673d55e47b31296ab8f1ed58bf69a946a39240889d02bd754a35ec7",
+    "amendment.json": "be5cab36ff8346dd40790855274fe34a26229e2914ec79b161d16c23e23d53d0",
+    "train.py": "46c3179219c6812a3028c508f0ffb808b1710a2f2b4ff102896fef43f55e04ac"
+  }
+}

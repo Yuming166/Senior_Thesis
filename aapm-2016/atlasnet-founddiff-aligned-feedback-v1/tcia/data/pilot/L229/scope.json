@@ -1,0 +1,26 @@
+{
+  "case": "L229",
+  "target": "L229_3",
+  "training_only": true,
+  "sha256": "b265bb6cd4bc5004d90f747cc39c41678dfc0458f071fcc086d4dc3483bb21c9",
+  "input_f_sha256": "8839799f788229b17f33e1423659bc91b15e06676fd24bc843eb67271bd4ecad",
+  "input_routine_sha256": "70ea00dc0934fe7305295b6e920437fe84690ac48cabfe7feaf01e10b5612334",
+  "support_xyz": [
+    [
+      211,
+      263
+    ],
+    [
+      148,
+      200
+    ],
+    [
+      101,
+      104
+    ]
+  ],
+  "nominal_inplane_width_mm": 32,
+  "modified_native_axial_planes": 3,
+  "taper_pixels": 3,
+  "changed_voxels": 8112
+}

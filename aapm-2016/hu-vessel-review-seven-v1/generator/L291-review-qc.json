@@ -1,0 +1,94 @@
+{
+  "case": "L291",
+  "arm": "review",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L291-baseline.nii.gz",
+  "baseline_sha256": "854f549f5eb18a1e6e146a9ff8e51443be482eae29d7d2ffc3ae68b0c0bf16ae",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/generator/L291-review.nii.gz",
+  "selection_sha256": "56f6d81141785946c2ff42af5ac524f7797e69abbe76cb83895152f8006441b5",
+  "site_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "method_sha256": "336d59fd386c39e9ce9499ff4e605c83b067c2e196319c8cf869b83218c6bce9",
+  "changed_voxels_outside_control_support": 0,
+  "changed_voxels": 8831,
+  "max_abs_delta_hu": 17,
+  "site_actions": {
+    "L291_3@target": "new",
+    "L291_3@sham": "base",
+    "L291_5@target": "new",
+    "L291_5@sham": "new",
+    "L291_8@target": "new",
+    "L291_8@sham": "old"
+  },
+  "sites": [
+    {
+      "case": "L291",
+      "site": "L291_3@target",
+      "action": "new",
+      "cylinder_voxels": 4025,
+      "changed_voxels": 2108,
+      "max_abs_delta_hu": 17,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L291",
+      "site": "L291_3@sham",
+      "action": "base",
+      "cylinder_voxels": 4025,
+      "changed_voxels": 0,
+      "max_abs_delta_hu": 0,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L291",
+      "site": "L291_5@target",
+      "action": "new",
+      "cylinder_voxels": 4225,
+      "changed_voxels": 1957,
+      "max_abs_delta_hu": 17,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L291",
+      "site": "L291_5@sham",
+      "action": "new",
+      "cylinder_voxels": 4225,
+      "changed_voxels": 2254,
+      "max_abs_delta_hu": 14,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L291",
+      "site": "L291_8@target",
+      "action": "new",
+      "cylinder_voxels": 2105,
+      "changed_voxels": 1102,
+      "max_abs_delta_hu": 12,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L291",
+      "site": "L291_8@sham",
+      "action": "old",
+      "cylinder_voxels": 2105,
+      "changed_voxels": 1410,
+      "max_abs_delta_hu": 8,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    }
+  ],
+  "actions": 5,
+  "component_source_sha256": {
+    "base": "854f549f5eb18a1e6e146a9ff8e51443be482eae29d7d2ffc3ae68b0c0bf16ae",
+    "old": "792b5d4820ede0cdd388a9fb44935613ae80749009c5d8aad846d7a4fb81195f",
+    "new": "dc43a10e8654aabd5a61e6667ae1164a148ec8f83ae1361496ed5930da1888c3",
+    "previous": "67e68aeb43922a2407de5a53791f8b5511da15f8dbd2d560d761950e6b685530",
+    "toporeview_v2": "3a119ba67cdce4c39b2e1942662211e73c48bd19e460c750a29047594833c202"
+  },
+  "storage": "fully identical to source volume",
+  "identity_source": "/mnt/data/ymgao/aapm-2016/hu-toporeview-seven-v2/generator/L291-review.nii.gz",
+  "output_sha256": "3a119ba67cdce4c39b2e1942662211e73c48bd19e460c750a29047594833c202"
+}

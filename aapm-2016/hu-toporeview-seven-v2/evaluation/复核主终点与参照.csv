@@ -1,0 +1,5 @@
+﻿arm,cyst_hit,cyst_hit_models,separate_pair,l291_5_xy,l291_5_z,l291_5_3d,three_d_gain_vs_pre_mm,old_four_kept,target_hits,total_hits,gained_vs_pre,lost_vs_pre,clip_universal_unmatched,liver_lesions_unmatched,liver_vessels_unmatched,version
+old,0,,1,1.174,0.0,1.174,0.0,4,4,18,L291_1,L067_4,140,33,8,旧保护
+uniform,1,clip_universal|liver_lesions,0,1.174,0.0,1.174,0.0,4,5,18,,,140,33,8,统一新动作
+adaptive,1,clip_universal|liver_lesions,0,1.174,0.0,1.174,0.0,4,5,18,,,140,33,8,上轮生成后复核
+review,1,clip_universal|liver_lesions,0,1.174,0.0,1.174,0.0,4,5,18,,,140,33,8,加双灶分界检查

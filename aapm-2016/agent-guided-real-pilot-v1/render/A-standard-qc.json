@@ -1,0 +1,65 @@
+{
+  "alias": "A",
+  "stage": "standard",
+  "planes": [
+    {
+      "relative_plane": -2,
+      "seed": 4097419546,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1079.17578125,
+      "max_hu": 1281.305908203125,
+      "mae_to_low_hu": 12.62706721216091
+    },
+    {
+      "relative_plane": -1,
+      "seed": 2146080515,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1077.9560546875,
+      "max_hu": 1179.335205078125,
+      "mae_to_low_hu": 11.907271700096317
+    },
+    {
+      "relative_plane": 0,
+      "seed": 2041870135,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1080.414794921875,
+      "max_hu": 1211.811767578125,
+      "mae_to_low_hu": 11.208856803452363
+    },
+    {
+      "relative_plane": 1,
+      "seed": 3056230655,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1080.14013671875,
+      "max_hu": 1203.63037109375,
+      "mae_to_low_hu": 11.12392313501914
+    },
+    {
+      "relative_plane": 2,
+      "seed": 1039752934,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1081.00537109375,
+      "max_hu": 1296.63037109375,
+      "mae_to_low_hu": 10.414337091409834
+    }
+  ],
+  "input_sha256": "bf3607e0fec5abd7dfe4024b38cc59d3b53598ebc50369b73d7b71161ef8ec99",
+  "model_source_sha256": "312c5ac9e33533da3db70f18ff6ee42ad70f9e1049bb62d3b38cb45553beb48d",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "held_out_checkpoint": "strong_fold0.pt",
+  "sampler_alpha": [
+    0.00025,
+    0.22,
+    0.68,
+    0.96
+  ],
+  "pixel_spacing_x_y_mm": [
+    0.8203125,
+    0.8203125
+  ],
+  "output_sha256": "32ac6af7bc331719716e6effa5d10b1fb6ff511440a45918556c65e6452148da",
+  "instructions_sha256": null,
+  "code_sha256": "cafbd0a8892ac59da6c946688286f6bb24157479bcb0d5e93c0cdd87103c55c7",
+  "device": "cuda:0",
+  "torch": "2.8.0+cu128"
+}

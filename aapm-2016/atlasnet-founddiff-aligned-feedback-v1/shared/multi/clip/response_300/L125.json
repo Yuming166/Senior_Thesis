@@ -1,0 +1,70 @@
+{
+  "case": "L125",
+  "arm": "response_300",
+  "weights_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07",
+  "input_sha256": "cbaefe93db610fb3e79903f6d4d98b29cfbec1a3507279d07d92bda2d45fd813",
+  "existing_default_mask_matched": true,
+  "correction_location_used": false,
+  "candidates": [
+    {
+      "case": "L125",
+      "alias": "L125",
+      "candidate": "L125-C0001",
+      "x": 89.16666666666667,
+      "y": 287.1666666666667,
+      "z_mm": -199.5,
+      "volume_mm3": 19.829874515533447,
+      "score": 1.003811001777649
+    },
+    {
+      "case": "L125",
+      "alias": "L125",
+      "candidate": "L125-C0002",
+      "x": 112.5,
+      "y": 240.5,
+      "z_mm": -208.5,
+      "volume_mm3": 13.219916343688965,
+      "score": 0.9367327690124512
+    },
+    {
+      "case": "L125",
+      "alias": "L125",
+      "candidate": "L125-C0003",
+      "x": 217.5,
+      "y": 203.5,
+      "z_mm": -259.5,
+      "volume_mm3": 6.609958171844482,
+      "score": 0.9164670705795288
+    },
+    {
+      "case": "L125",
+      "alias": "L125",
+      "candidate": "L125-C0004",
+      "x": 229.5,
+      "y": 193.5,
+      "z_mm": -232.5,
+      "volume_mm3": 13.219916343688965,
+      "score": 2.333052396774292
+    },
+    {
+      "case": "L125",
+      "alias": "L125",
+      "candidate": "L125-C0005",
+      "x": 267.5,
+      "y": 236.5,
+      "z_mm": -235.5,
+      "volume_mm3": 112.3692889213562,
+      "score": 3.5430171489715576
+    },
+    {
+      "case": "L125",
+      "alias": "L125",
+      "candidate": "L125-C0006",
+      "x": 272.5,
+      "y": 231.5,
+      "z_mm": -238.5,
+      "volume_mm3": 13.219916343688965,
+      "score": 1.9073678255081177
+    }
+  ]
+}

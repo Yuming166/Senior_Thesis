@@ -1,0 +1,30 @@
+{
+  "case": "CRLM-CT-1062",
+  "role": "train",
+  "valid": true,
+  "sha256": "72bd9b08bf262715459e5d34e20163a8d3aed53d8c4dac1e83643c3da0ae24ac",
+  "ct_frames": 120,
+  "segmentation_sha256": "b01128628fbe439e8a6f929242c52e63370be937b95ad1cb22fdf32690ff74e7",
+  "native_spacing": [
+    0.644531,
+    0.644531,
+    1.5
+  ],
+  "native_geometry_residual_mm": 0.0,
+  "vessel_label_present": true,
+  "lesion_count": 1,
+  "lesions": [
+    {
+      "case": "CRLM-CT-1062",
+      "role": "train",
+      "lesion": "tumor_1",
+      "volume_mm3": 1807.07791333035,
+      "equivalent_diameter_mm": 15.112144068158463,
+      "contrast_hu": -37.0,
+      "vessel_distance_mm": 1.9335930347442627,
+      "slice_thickness_mm": 1.5,
+      "planes": 13,
+      "ring_voxels": 20617
+    }
+  ]
+}

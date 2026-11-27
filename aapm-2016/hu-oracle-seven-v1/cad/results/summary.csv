@@ -1,0 +1,13 @@
+arm,model,cases,reference,candidates,tp,fn,fp,fp_per_case,metastases_tp,metastases_total
+target_strong,liver_lesions,10,31,45,12,19,33,3.3,11,20
+target_strong,liver_vessels,10,31,19,11,20,8,0.8,10,20
+target_strong,clip_universal,10,31,156,16,15,140,14.0,12,20
+target_weak,liver_lesions,10,31,45,12,19,33,3.3,11,20
+target_weak,liver_vessels,10,31,19,11,20,8,0.8,10,20
+target_weak,clip_universal,10,31,156,16,15,140,14.0,12,20
+sham_strong,liver_lesions,10,31,46,13,18,33,3.3,11,20
+sham_strong,liver_vessels,10,31,19,11,20,8,0.8,10,20
+sham_strong,clip_universal,10,31,155,16,15,139,13.9,12,20
+sham_weak,liver_lesions,10,31,46,13,18,33,3.3,11,20
+sham_weak,liver_vessels,10,31,19,11,20,8,0.8,10,20
+sham_weak,clip_universal,10,31,155,16,15,139,13.9,12,20

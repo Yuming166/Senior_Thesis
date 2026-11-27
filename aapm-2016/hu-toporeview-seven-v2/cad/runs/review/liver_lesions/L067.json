@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "liver_lesions",
+  "case": "L067",
+  "execution": "reuse",
+  "input_nifti_sha256": "75d92b6f4a0ecd0ea11fd697480c80e1205494090ab1c466d1896af317c75dd3",
+  "mask_sha256": "67c9a0bfce5a63947d770ed76f461f2b9884453c235663853950e29bc264b406",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-postreview-seven-v1/cad/runs/review/liver_lesions/L067.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-postreview-seven-v1/cad/runs/review/liver_lesions/L067.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T13:19:50+0800"
+}

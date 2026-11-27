@@ -1,0 +1,9 @@
+{
+  "archive": "/mnt/data/ymgao/aapm-2016/archives/train-quarter.zip",
+  "known_sites": 14,
+  "five_plane_patch_checks": 70,
+  "dicom_slope_intercept_and_each_native_patch_pixel": "exact agreement",
+  "raw_volume_vs_anonymous_patch_shared_scores": "exact agreement at all sites",
+  "sealed_score_hash_verified": "68f04b8ea6c62c2cb61c1a18af5429c307e98907c6fbffaca23eba8cda0311d5",
+  "native_roi_hash_agrees_with_fifty_candidate_rule": true
+}

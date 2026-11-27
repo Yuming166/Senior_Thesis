@@ -1,0 +1,5 @@
+﻿case,reference,x,y,z,hard_at_point,uncertain_band_at_point,tissue_domain_at_point,n_liver_sphere3,n_uncertain_sphere3,n_liver_nonvessel_sphere3,vessel_probability,dist_to_nearest_mask_voxel_mm,n_sphere3,mask_n_sphere3,mask_fraction_sphere3,prob_mean_sphere3,prob_max_sphere3
+L067,L067_4,83,276,178,0,0,1,143,0,143,0.0,31.388,143,0,0.0,0.0,0.0001
+L291,L291_3,153,273,219,0,0,1,107,0,107,0.0,5.655,107,0,0.0,0.0,0.0
+L291,L291_1,152,271,225,0,0,1,107,0,107,0.0,16.29,107,0,0.0,0.0001,0.0008
+L291,L291_5,117,274,160,0,0,1,107,0,107,0.00013,17.476,107,0,0.0,0.0002,0.0015

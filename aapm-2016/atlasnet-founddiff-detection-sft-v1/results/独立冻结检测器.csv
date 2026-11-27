@@ -1,0 +1,13 @@
+﻿case,arm,hits,metastasis,unmatched,lesions
+L096,raw,3,2,13,L096_1|L096_2|L096_5
+L096,founddiff,3,2,10,L096_1|L096_2|L096_5
+L096,legacy,3,2,10,L096_1|L096_2|L096_5
+L096,fidelity,3,2,10,L096_1|L096_2|L096_5
+L096,detection_sft,3,2,10,L096_1|L096_2|L096_5
+L096,routine,4,2,7,L096_1|L096_2|L096_3|L096_5
+L192,raw,1,1,6,L192_4
+L192,founddiff,1,1,9,L192_4
+L192,legacy,1,1,7,L192_4
+L192,fidelity,1,1,8,L192_4
+L192,detection_sft,1,1,7,L192_4
+L192,routine,1,1,5,L192_4

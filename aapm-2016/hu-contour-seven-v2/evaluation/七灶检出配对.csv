@@ -1,0 +1,8 @@
+﻿lesion,diagnosis,baseline,old,uniform,adaptive
+L067_4,Benign cyst,,,clip_universal|liver_lesions,clip_universal|liver_lesions
+L067_5,Benign cyst,clip_universal|liver_lesions,clip_universal,clip_universal|liver_lesions,clip_universal|liver_lesions
+L096_3,Hemangioma,,,,
+L143_4,Cancer (metastasis),,,,
+L291_3,Cancer (metastasis),clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels
+L291_5,Cancer (metastasis),clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_vessels
+L291_8,Focal fat/focal fatty sparing,clip_universal,clip_universal,clip_universal,clip_universal

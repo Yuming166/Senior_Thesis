@@ -1,0 +1,6 @@
+pid,rank,candidate_id,source,low_confidence,peak_kind,score,x,y,z,lps_x_mm,lps_y_mm,lps_z_mm,slice_z_mm,dicom_instance,component_voxels,max_axial_area_voxels
+L291,1,L291-P0001,residual_peak,True,original_local_max,0.11757213622331619,121,255,157,-99.82421875,-152.87109375,-432.0,-432.0,186,,
+L291,2,L291-P0002,residual_peak,True,original_local_max,0.03258974477648735,153,269,223,-76.07421875,-142.48046875,-300.0,-300.0,120,,
+L291,3,L291-P0003,residual_peak,True,original_local_max,0.01829933188855648,185,173,225,-52.32421875,-213.73046875,-296.0,-296.0,118,,
+L291,4,L291-P0004,residual_peak,True,original_local_max,0.015603534877300262,124,183,220,-97.59765625,-206.30859375,-306.0,-306.0,123,,
+L291,5,L291-P0005,residual_peak,True,original_local_max,0.007846239022910595,190,258,225,-48.61328125,-150.64453125,-296.0,-296.0,118,,

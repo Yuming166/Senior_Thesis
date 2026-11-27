@@ -1,0 +1,81 @@
+{
+  "case": "L310",
+  "variant": "guided",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "494f2706e96d60bc81419c63c9f31a9607086dd2cc692d6fd517ab4ab42da97a",
+  "baseline_sha256": "3c682e1ff430b170e2286bc5780968c74aa7c0217d4613e1f6e1f0007e88581a",
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "actions": 1,
+  "actions_by_tier": {
+    "protect": 1,
+    "weak": 0
+  },
+  "requested_z": [
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "replayed_z": [
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "per_plane": [
+    {
+      "z": 184,
+      "support_voxels": 177,
+      "changed_voxels": 114,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 185,
+      "support_voxels": 177,
+      "changed_voxels": 112,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 186,
+      "support_voxels": 177,
+      "changed_voxels": 109,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 187,
+      "support_voxels": 177,
+      "changed_voxels": 110,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 188,
+      "support_voxels": 177,
+      "changed_voxels": 118,
+      "max_abs_delta_hu": 8,
+      "same_seed_baseline_replay_voxel_identical": true
+    }
+  ],
+  "support_voxels": 885,
+  "changed_voxels": 563,
+  "by_tier_changed_voxels": {
+    "protect_only": 563,
+    "weak_only": 0,
+    "overlap": 0
+  },
+  "changed_voxels_outside_control_support": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0,
+  "last_prediction_before_final_control_changed_voxels_on_support": 881,
+  "max_abs_delta_hu": 8,
+  "mean_abs_delta_on_support_hu": 2.744632768361582,
+  "bg_outside_control_byte_identical": true,
+  "same_seed_and_checkpoint_verified_on_all_guided_slices": true,
+  "identical_affine_and_voxel_grid_to_ld": true,
+  "output_sha256": "78f3018f60657bca76dd9da761c1d518383ff9837bc2fe4a45a9191c8be7c303"
+}

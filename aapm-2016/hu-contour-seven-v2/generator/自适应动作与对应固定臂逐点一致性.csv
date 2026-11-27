@@ -1,0 +1,15 @@
+﻿case,location,chosen_action,checked_cylinder_voxels,unequal_to_full_chosen_arm_voxels,max_abs_error_hu,positive_differences,negative_differences
+L067,L067_4@target,new,225,0,0,0,0
+L067,L067_4@sham,base,225,0,0,0,0
+L067,L067_5@target,new,485,0,0,0,0
+L067,L067_5@sham,old,485,0,0,0,0
+L096,L096_3@target,old,1205,0,0,0,0
+L096,L096_3@sham,base,1205,0,0,0,0
+L143,L143_4@target,old,1305,0,0,0,0
+L143,L143_4@sham,old,1305,0,0,0,0
+L291,L291_3@target,new,4025,0,0,0,0
+L291,L291_3@sham,base,4025,0,0,0,0
+L291,L291_5@target,base,4225,0,0,0,0
+L291,L291_5@sham,old,4225,0,0,0,0
+L291,L291_8@target,old,2105,0,0,0,0
+L291,L291_8@sham,old,2105,0,0,0,0

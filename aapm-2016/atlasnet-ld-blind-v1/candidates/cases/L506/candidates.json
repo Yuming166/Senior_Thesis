@@ -1,0 +1,182 @@
+{
+  "pid": "L506",
+  "frozen_utc": "2026-11-21T07:18:58.571930+00:00",
+  "primary": [
+    {
+      "x": 138.4406779661017,
+      "y": 264.64406779661016,
+      "z": 176,
+      "score": 0.8975157737731934,
+      "component_voxels": 119,
+      "max_axial_area_voxels": 59,
+      "pid": "L506",
+      "rank": 1,
+      "candidate_id": "L506-H0001",
+      "source": "hard_component",
+      "low_confidence": false,
+      "peak_kind": "",
+      "lps_x_mm": -86.8799655720339,
+      "lps_y_mm": -137.7133871822034,
+      "lps_z_mm": -299.0,
+      "slice_z_mm": -299.0,
+      "dicom_instance": 35
+    },
+    {
+      "x": 72.66666666666667,
+      "y": 288.3333333333333,
+      "z": 180,
+      "score": 0.6261242032051086,
+      "component_voxels": 3,
+      "max_axial_area_voxels": 3,
+      "pid": "L506",
+      "rank": 2,
+      "candidate_id": "L506-H0002",
+      "source": "hard_component",
+      "low_confidence": false,
+      "peak_kind": "",
+      "lps_x_mm": -135.69661458333331,
+      "lps_y_mm": -120.13151041666669,
+      "lps_z_mm": -291.0,
+      "slice_z_mm": -291.0,
+      "dicom_instance": 31
+    },
+    {
+      "x": 151,
+      "y": 271,
+      "z": 175,
+      "score": 0.2792384624481201,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L506",
+      "rank": 3,
+      "candidate_id": "L506-P0001",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -77.55859375,
+      "lps_y_mm": -132.99609375,
+      "lps_z_mm": -301.0,
+      "slice_z_mm": -301.0,
+      "dicom_instance": 36
+    },
+    {
+      "x": 121,
+      "y": 266,
+      "z": 162,
+      "score": 0.019050899893045425,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L506",
+      "rank": 4,
+      "candidate_id": "L506-P0002",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -99.82421875,
+      "lps_y_mm": -136.70703125,
+      "lps_z_mm": -327.0,
+      "slice_z_mm": -327.0,
+      "dicom_instance": 49
+    },
+    {
+      "x": 177,
+      "y": 258,
+      "z": 198,
+      "score": 0.008847354911267757,
+      "peak_kind": "original_local_max",
+      "component_voxels": null,
+      "max_axial_area_voxels": null,
+      "pid": "L506",
+      "rank": 5,
+      "candidate_id": "L506-P0003",
+      "source": "residual_peak",
+      "low_confidence": true,
+      "lps_x_mm": -58.26171875,
+      "lps_y_mm": -142.64453125,
+      "lps_z_mm": -255.0,
+      "slice_z_mm": -255.0,
+      "dicom_instance": 13
+    }
+  ],
+  "hard_all": [
+    {
+      "x": 138.4406779661017,
+      "y": 264.64406779661016,
+      "z": 176,
+      "score": 0.8975157737731934,
+      "component_voxels": 119,
+      "max_axial_area_voxels": 59,
+      "pid": "L506",
+      "rank": 1,
+      "candidate_id": "L506-H0001",
+      "source": "hard_component",
+      "low_confidence": false,
+      "peak_kind": "",
+      "lps_x_mm": -86.8799655720339,
+      "lps_y_mm": -137.7133871822034,
+      "lps_z_mm": -299.0,
+      "slice_z_mm": -299.0,
+      "dicom_instance": 35
+    },
+    {
+      "x": 72.66666666666667,
+      "y": 288.3333333333333,
+      "z": 180,
+      "score": 0.6261242032051086,
+      "component_voxels": 3,
+      "max_axial_area_voxels": 3,
+      "pid": "L506",
+      "rank": 2,
+      "candidate_id": "L506-H0002",
+      "source": "hard_component",
+      "low_confidence": false,
+      "peak_kind": "",
+      "lps_x_mm": -135.69661458333331,
+      "lps_y_mm": -120.13151041666669,
+      "lps_z_mm": -291.0,
+      "slice_z_mm": -291.0,
+      "dicom_instance": 31
+    }
+  ],
+  "rules_sha256": "844b6c242e7ecd4d4e46234daf5945a66495bf23d2a1b754cfdc063b7f33a143",
+  "code_sha256": "e64a26f79870e0b3c7b72e5ecd03fba99338138b527bc0d87dae94a88eba28df",
+  "native_shape_xyz": [
+    512,
+    512,
+    211
+  ],
+  "native_affine_ras_mm": [
+    [
+      -0.7421875,
+      0.0,
+      0.0,
+      189.62890625
+    ],
+    [
+      0.0,
+      -0.7421875,
+      0.0,
+      334.12890625
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -651.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "input_sha256": {
+    "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L506.nii": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+    "/mnt/data/ymgao/aapm-2016/detectors-v1/ct/L506.json": "cd3be3955b55daf6aea61c72fd0aaec88fe4a13a509e7a755c812c18544bc63b",
+    "/mnt/data/ymgao/aapm-2016/models/AtlasNet-Tumors/nnUnet_resencM_trained_lesion_3_organs/dataset.json": "2506caef5fe41438c94715c6b2fa61efdef49427e0c16867ffdf94fe25e32ca8",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/inference/L506/segmentation.nii.gz": "952d597967340c4b27c576d396c5fa3a1786d382eac66c54b1d46df9f0130a26",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/inference/L506/liver_lesion_probability.nii.gz": "92041d1e5772f9cad3ed0832fcc3ff88e9383bd857a4c251fcf56679d6130f7f",
+    "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/inference/L506/complete.json": "c2d21c69fb0f1f1b88935c773d4bc5f7a6389821097b0b6875b25e82d7cc123a"
+  }
+}

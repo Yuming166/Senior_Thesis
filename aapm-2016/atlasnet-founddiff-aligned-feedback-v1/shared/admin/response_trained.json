@@ -1,0 +1,8 @@
+{
+  "arm": "response",
+  "updates": 300,
+  "update_seconds": 328.22168632852845,
+  "feedback_calls": 38,
+  "weight_sha256": "83445e47298544104ad6d5a6f1b5bd5f6c354fc3c39b57e4b0614d509cfce4e7",
+  "paired_reference_in_training_only": true
+}

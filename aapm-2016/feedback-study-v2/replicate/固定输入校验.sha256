@@ -1,0 +1,6 @@
+226f806ae83b7e70ff87a9b33ff9f7651045bd808c7b935addb3ea3051eddeab  ../../feedback-pilot-v1/bg.npz
+67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2  ../model/strong_fold0.pt
+0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c  ../model/strong_fold1.pt
+c3bd5d8e76e5fa4a3ba79fe2c28be90b542dfde0ad363c64349fe13f73c915ca  run.py
+706bb2003db4a492a75c0728f093357ea2f615529e7dc6d4fed3da7e5cf65b98  analysis.py
+cd52b4006304e402e7649d1ce8f62a83b747bda0c3a161e14508252ae7b8dc7b  protocol.txt

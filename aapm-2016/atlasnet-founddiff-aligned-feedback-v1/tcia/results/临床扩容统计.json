@@ -1,0 +1,67 @@
+{
+  "eligible_patients": 37,
+  "annotated_patients": 29,
+  "eligible_findings": 116,
+  "metastatic_sites": 54,
+  "metastatic_patients": 16,
+  "diagnosis_counts": {
+    "201": 41,
+    "200": 54,
+    "203": 17,
+    "202": 4
+  },
+  "series_linkage": {
+    "routine": 116
+  },
+  "splits": {
+    "train": {
+      "other_annotated": 7,
+      "no_row_in_workbook": 4,
+      "metastatic": 10
+    },
+    "validation": {
+      "other_annotated": 3,
+      "no_row_in_workbook": 2,
+      "metastatic": 3
+    },
+    "test": {
+      "other_annotated": 3,
+      "no_row_in_workbook": 2,
+      "metastatic": 3
+    }
+  },
+  "pilot": [
+    {
+      "case": "L004",
+      "split": "test",
+      "clinical_stratum": "other_annotated",
+      "annotated_findings": 4,
+      "metastases": 0,
+      "cysts": 4
+    },
+    {
+      "case": "L006",
+      "split": "train",
+      "clinical_stratum": "other_annotated",
+      "annotated_findings": 1,
+      "metastases": 0,
+      "cysts": 1
+    },
+    {
+      "case": "L019",
+      "split": "train",
+      "clinical_stratum": "no_row_in_workbook",
+      "annotated_findings": 0,
+      "metastases": 0,
+      "cysts": 0
+    },
+    {
+      "case": "L033",
+      "split": "validation",
+      "clinical_stratum": "metastatic",
+      "annotated_findings": 2,
+      "metastases": 2,
+      "cysts": 0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "train": [
+    "L067",
+    "L109",
+    "L143",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "heldout": [
+    "L096",
+    "L192"
+  ],
+  "excluded": [
+    "L291",
+    "L506"
+  ],
+  "train_steps": 360,
+  "domain_steps": 360,
+  "atlas_input_shape_zyx": [
+    32,
+    64,
+    64
+  ],
+  "observer_small_tile_approximation": true,
+  "observer_weight": 0.08,
+  "negative_weight": 0.04,
+  "feedback_every_n_steps": 3,
+  "train_sample_counts": {
+    "lesion_region": 55,
+    "normal_liver": 108,
+    "vessel": 89
+  },
+  "teacher_supported_lesion_patches": 27,
+  "provenance": {
+    "L067": {
+      "founddiff_sha256": "49e429213348f09314cb9f467d75b291095ccb8be8b6fb5ae00b44799e2ab271",
+      "patch_bank_sha256": "5fd1f978004e66ef15f0529b59c0f34973f27a02c9b2799f42d57a48453ebf20"
+    },
+    "L109": {
+      "founddiff_sha256": "0531886d54e1aa9cd4b35006e33462c5d695a52b563ead9e81de3c2d08ea20c0",
+      "patch_bank_sha256": "9c32d2b8b888255919829b626e91ff3508ce8004c8a52b1a2500a3689c41fa67"
+    },
+    "L143": {
+      "founddiff_sha256": "0baa6a4eb3af8b21230800e8517ae106fb14fbdab1d1320dab751aaa73df16ec",
+      "patch_bank_sha256": "8f22a2c286419f53f81e5ad1d07fe227a2dea8d482835c7c0c30cecd64476661"
+    },
+    "L286": {
+      "founddiff_sha256": "03c93ad3bda8b3b369e9253446cbce7732aa21adda1a3402e72165b1febfa9a1",
+      "patch_bank_sha256": "02598238b15075f822df88bf7aa4143d5c2cef70422aa0a4e3d1e63f3652b1a2"
+    },
+    "L310": {
+      "founddiff_sha256": "aaa345192452a12bcb6fd64938997ceaaabd99a8797fff8f49f4b4d6592a92d6",
+      "patch_bank_sha256": "ff6e5b139a4ffdf4f2882562ca6a6ec724f352d38c87e29b5cc9cb1a1dd0e549"
+    },
+    "L333": {
+      "founddiff_sha256": "7d742b7fe3cd115cafdf57027be92642c27518c43070d9b2dd1e0385f67f9f2e",
+      "patch_bank_sha256": "fe910afd1f2df91c99ecd772e437c6265fa0203f94cf278db1b76b1006416e1f"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿pair,seed,old_primary,relative_zyx,hard_at_point,uncertain_band_at_point,tissue_domain_at_point,n_liver_sphere3,n_uncertain_sphere3,n_liver_nonvessel_sphere3,vessel_probability,dist_to_nearest_mask_voxel_mm,n_sphere3,mask_n_sphere3,mask_fraction_sphere3,prob_mean_sphere3,prob_max_sphere3,current_unmasked_extremum,current_screened_extremum,current_fixed_pairs
+high_zminus,p,0,"-3,-7,1",1,0,0,107,23,1,0.99524,0.0,107,83,0.7757,0.6992,0.9963,True,False,
+high_zminus,q,0,"-6,0,-18",1,0,0,107,32,27,0.84005,0.0,107,48,0.4486,0.4225,0.898,True,False,
+high_nearz,p,1,"-3,-7,1",1,0,0,107,23,1,0.99524,0.0,107,83,0.7757,0.6992,0.9963,True,False,
+high_nearz,q,1,"-3,-16,21",1,0,0,107,12,0,0.9948,0.0,107,95,0.8879,0.8548,0.9973,True,False,
+high_zplus,p,0,"-3,-7,1",1,0,0,107,23,1,0.99524,0.0,107,83,0.7757,0.6992,0.9963,True,False,
+high_zplus,q,0,"6,-1,-10",0,0,1,107,0,107,0.00331,18.024,107,0,0.0,0.0008,0.008,True,True,

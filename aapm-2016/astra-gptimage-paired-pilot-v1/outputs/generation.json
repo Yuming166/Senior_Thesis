@@ -1,0 +1,24 @@
+{
+  "direct": {
+    "source_file": "/home/ymgao/.codex/generated_images/01a1d4ec-7cc7-7d91-a022-ff716ccd64cb/exec-1737fa58-1cdb-4623-9fe0-51f2cced8e9b.png",
+    "pixel_backend": "Built-in GPT Image edit, model version and seed not returned",
+    "size_px": [
+      1254,
+      1254
+    ],
+    "output_sha256": "55c5d9532424409f4bb1adfa1de6373941018797c9378c7a49a2044dc6042d11",
+    "prompt_sha256": "9530824aedada822834db7cdab4128ee2f6e821b4b008a319c78f50782e14f6b",
+    "input_sha256": "f96c3140b57dd6ec5f84380943d912e81763120f9717289f896f40598a3a6d6e"
+  },
+  "guided": {
+    "source_file": "/home/ymgao/.codex/generated_images/01a1d4ec-7cc7-7d91-a022-ff716ccd64cb/exec-bcc8d0b3-ea04-474b-a622-b8da5b123b17.png",
+    "pixel_backend": "Built-in GPT Image edit, model version and seed not returned",
+    "size_px": [
+      1254,
+      1254
+    ],
+    "output_sha256": "befd032d885adf8b30f7f98d38d391f6e0db80b8e9d5c8d170be43b24c04eb2b",
+    "prompt_sha256": "183ebb08067516116fa37700a44387e478f277bdec02e9b7e6d309cdb58d86d9",
+    "input_sha256": "f96c3140b57dd6ec5f84380943d912e81763120f9717289f896f40598a3a6d6e"
+  }
+}

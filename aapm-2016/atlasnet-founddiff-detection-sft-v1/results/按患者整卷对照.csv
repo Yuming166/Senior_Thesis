@@ -1,0 +1,15 @@
+﻿case,arm,references,hit,unmatched,new_from_founddiff,loss_from_founddiff,new_from_raw,loss_from_raw,new_alarm_locations_vs_fd,ceased_alarm_locations_vs_fd,new_alarm_locations_vs_raw,ceased_alarm_locations_vs_raw
+L096,raw,5,1,3,,,,,2,1,0,0
+L096,founddiff,5,1,2,,,,,0,0,1,2
+L096,legacy,5,1,2,,,,,0,0,1,2
+L096,fidelity,5,1,2,,,,,0,0,1,2
+L096,detection_sft,5,1,2,,,,,0,0,1,2
+L096,domain_adapter,5,1,4,,,,,2,0,2,1
+L096,routine,5,2,0,L096_3,,L096_3,,0,2,0,3
+L192,raw,5,0,2,,L192_4,,,0,0,0,0
+L192,founddiff,5,1,2,,,L192_4,,0,0,0,0
+L192,legacy,5,1,2,,,L192_4,,0,0,0,0
+L192,fidelity,5,1,2,,,L192_4,,0,0,0,0
+L192,detection_sft,5,1,2,,,L192_4,,0,0,0,0
+L192,domain_adapter,5,1,4,,,L192_4,,3,1,3,1
+L192,routine,5,2,1,L192_3,,L192_3|L192_4,,0,1,0,1

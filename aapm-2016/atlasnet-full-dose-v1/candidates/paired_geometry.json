@@ -1,0 +1,165 @@
+{
+  "slice_total": 2378,
+  "cases": [
+    {
+      "pid": "L067",
+      "native_shape_xyz": [
+        512,
+        512,
+        224
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "c77dec8412f88e843bff6dd8d4a9e0af5594e9db95ebd7ded21ee320609a73a9",
+      "low_dose_sha256": "a0e7fb1c5ac2d79c6bc22ca3aa9033762d1dc0cbe101ed11d2daa8777dafe9bd",
+      "sidecar_sha256": "e128a16f29db9f18008b8fba24189d37212f3eee664e860ba41e423a4baf93bd"
+    },
+    {
+      "pid": "L096",
+      "native_shape_xyz": [
+        512,
+        512,
+        330
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "b2dcf1bc9b3137f5bfa1d444655ef1d19def9a92604c347efd837c434ddb5ad4",
+      "low_dose_sha256": "32ea8be6d9e03fa926a970cd7b8080d5a0ecdc5fd07f87fe791ededb974e6a56",
+      "sidecar_sha256": "39cb284af7e51e3cbfc7305808d7a1580e5288cdcbe24f28cc53bcffc3c1f4b8"
+    },
+    {
+      "pid": "L109",
+      "native_shape_xyz": [
+        512,
+        512,
+        128
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "12542a64ddc81fd0af460d0a5b339df4b6db0c1224445d684563aea274a0ca75",
+      "low_dose_sha256": "e6bb35e980b0a23bc68296451305d089b936c6de2a2472bf218acf0833560a80",
+      "sidecar_sha256": "e23c318bbf4682c7172774fb09214a563a2d3d57181a9ec3e0def69f53bede2d"
+    },
+    {
+      "pid": "L143",
+      "native_shape_xyz": [
+        512,
+        512,
+        234
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 6.103515630684342e-06,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "ca90ca2b727b2ea691c519eb06af2137a374e74c79dbd101084c271e71f97cad",
+      "low_dose_sha256": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d",
+      "sidecar_sha256": "9974512461003f0de9a3a981f3a334e55d3ce9edbf25b6254dd40cb8d9f32e68"
+    },
+    {
+      "pid": "L192",
+      "native_shape_xyz": [
+        512,
+        512,
+        240
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 2.4414062522737368e-05,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "f0ea36a5b6be16aaf2dec2a987bdf863dff58d935e1fcae0bf9e8c66b3e1eba1",
+      "low_dose_sha256": "2b20e96e965aec73e71016669eb612bb150c88702e9ae0c443e9c3d69e8659fe",
+      "sidecar_sha256": "7c5363cab7255042762fafc4c8a2af90e6a07c4de28d207bf1211dd8dec80251"
+    },
+    {
+      "pid": "L286",
+      "native_shape_xyz": [
+        512,
+        512,
+        210
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "1bbadcda00cb3d81e7b423d544a13652802b87cf7e9b6b829669f11e9a986a75",
+      "low_dose_sha256": "347bb012a6799fc6d0a3f9f37a463020e51b4027c0a29f53df5c9ce82298e5f0",
+      "sidecar_sha256": "02cefd13f032aa20d75aa9619ca3fce551b82d56afe99a314fc41752f18234c8"
+    },
+    {
+      "pid": "L291",
+      "native_shape_xyz": [
+        512,
+        512,
+        343
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "dbbe4536755fb6aa0d22b344fe2432b31f289155df78e5299c2d47acadadd456",
+      "low_dose_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+      "sidecar_sha256": "1757275dc22da9e62ada7b59324f1e94d04e0f11a680e0af8530ea9f805b79b6"
+    },
+    {
+      "pid": "L310",
+      "native_shape_xyz": [
+        512,
+        512,
+        214
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "df284a77e15c65096bc92c5bcd36e5959676d0f3e741fa22fa610d05a3ab120a",
+      "low_dose_sha256": "181a13a1ee347e1eab1f4e9e7a0a322b205506367f917919f3c9b9795e54e5b8",
+      "sidecar_sha256": "f7f6b77fba9a3b333519af182bd3cd5c910b1feac002a2c0a1a5e1399a1c1069"
+    },
+    {
+      "pid": "L333",
+      "native_shape_xyz": [
+        512,
+        512,
+        244
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 2.4414062522737368e-05,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "78f93fd38c39f02880774a8a7f8200b8fc6099c0abbf8913036f8149899ce690",
+      "low_dose_sha256": "91944038c61ecea0eb32414acd7a32e6cd02625d4188d8a2bc1b8f6f9c70bfc3",
+      "sidecar_sha256": "72aaef9a2fbf79dbc7fd18a7b417da347ffa7babc5bc099ec8572e090115a4f0"
+    },
+    {
+      "pid": "L506",
+      "native_shape_xyz": [
+        512,
+        512,
+        211
+      ],
+      "axes": "LPS",
+      "slice_increment_mm": 2.0,
+      "max_z_error_mm": 0.0,
+      "patient_grid_exactly_equal": true,
+      "sidecar_equal": true,
+      "regular_dose_sha256": "64c67f576d2ff755d34980688f9a42bc1776c78e9f4815fbc27eebd8be289c7f",
+      "low_dose_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+      "sidecar_sha256": "cd3be3955b55daf6aea61c72fd0aaec88fe4a13a509e7a755c812c18544bc63b"
+    }
+  ]
+}

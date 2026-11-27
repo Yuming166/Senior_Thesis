@@ -1,0 +1,32 @@
+case,lesion,dx,x,y,radius,official_slice
+L067,L067_1,Hemangioma,125,247,15.2643,135
+L067,L067_2,Hemangioma,114,209,13.0384,96
+L067,L067_3,Post op/Post RFA defect,242,161,17.0294,141
+L067,L067_4,Benign cyst,83,276,4.0,119
+L067,L067_5,Benign cyst,188,123,5.65685,119
+L096,L096_1,Cancer (metastasis),122,192,23.4094,133
+L096,L096_2,Cancer (metastasis),197,219,14.0,132
+L096,L096_3,Hemangioma,85,219,8.94427,127
+L096,L096_4,Cancer (metastasis),138,243,7.0,123
+L096,L096_5,Vascular - Perfusion defect,207,132,11.4018,117
+L143,L143_1,Cancer (metastasis),169,164,16.1555,79
+L143,L143_2,Benign cyst,261,168,4.12311,79
+L143,L143_3,Cancer (metastasis),182,239,15.2643,69
+L143,L143_4,Cancer (metastasis),102,200,9.21954,46
+L192,L192_1,Cancer (metastasis),221,208,5.65685,137
+L192,L192_2,Cancer (metastasis),200,229,6.0,128
+L192,L192_3,Cancer (metastasis),103,336,5.09902,123
+L192,L192_4,Cancer (metastasis),120,246,10.4403,108
+L192,L192_5,Cancer (metastasis),139,321,5.09902,108
+L286,L286_1,Cancer (metastasis),177,140,7.28011,127
+L291,L291_1,Cancer (metastasis),152,271,13.0384,150
+L291,L291_2,Cancer (metastasis),164,154,16.2788,147
+L291,L291_3,Cancer (metastasis),153,273,16.1245,146
+L291,L291_4,Cancer (metastasis),150,167,20.6155,129
+L291,L291_5,Cancer (metastasis),117,274,16.4012,107
+L291,L291_6,Focal fat/focal fatty sparing,169,196,13.0384,133
+L291,L291_7,Focal fat/focal fatty sparing,133,197,14.2127,119
+L291,L291_8,Focal fat/focal fatty sparing,194,174,11.4018,131
+L310,L310_1,Cancer (metastasis),150,311,13.1529,124
+L506,L506_1,Cancer (metastasis),144,264,21.6333,117
+L506,L506_2,Cancer (metastasis),166,218,12.083,112

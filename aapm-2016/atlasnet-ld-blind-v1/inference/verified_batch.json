@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "case": "L067",
+      "manifest": "L067/complete.json",
+      "manifest_sha256": "00215c9761f2009349af5299a69892956324ba0de418d18f92b5ce85ec6bd8a9",
+      "native_shape_xyz": [
+        512,
+        512,
+        224
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "9e20e8b46f249a9fb97d03b812a37f179b6aede280850dcd5e856bbc00ab2d64",
+        "segmentation.nii.gz": "be71b0dff22ddd54cb39b75b29bb43e486c6a779e78c22b7133d6be45fcade0c"
+      },
+      "source_sha256": "a0e7fb1c5ac2d79c6bc22ca3aa9033762d1dc0cbe101ed11d2daa8777dafe9bd"
+    },
+    {
+      "case": "L096",
+      "manifest": "L096/complete.json",
+      "manifest_sha256": "a89bd07a2afc2d43421faba33a19d750c2e5c534ed98345f42ca11a6e85de7f2",
+      "native_shape_xyz": [
+        512,
+        512,
+        330
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "68d0cdbfa0aa65c6dfd8bedaf199fb8b9244d76ad897c758bc1e30cde29a3d5b",
+        "segmentation.nii.gz": "b0a1bef7ea36d5d357e2319b5dc01ef3b350458ce6683dfd77ac623346853e93"
+      },
+      "source_sha256": "32ea8be6d9e03fa926a970cd7b8080d5a0ecdc5fd07f87fe791ededb974e6a56"
+    },
+    {
+      "case": "L109",
+      "manifest": "L109/complete.json",
+      "manifest_sha256": "f368d071087a92a70024f621fafa2ba24038dc03a086b593e0b7c24f472d3e59",
+      "native_shape_xyz": [
+        512,
+        512,
+        128
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "723b9b4bc98c1929f69b3e7f9be8ebb7626453da2060c4e0686230cd5b85700a",
+        "segmentation.nii.gz": "6a813794cbc94302b05e674b74a28c75ebe7ac713597ba92244597ae1f11a69f"
+      },
+      "source_sha256": "e6bb35e980b0a23bc68296451305d089b936c6de2a2472bf218acf0833560a80"
+    },
+    {
+      "case": "L143",
+      "manifest": "L143/complete.json",
+      "manifest_sha256": "aec987485ba9bcf41c1ec2748db17964767ce2a1e58f86b3dda1a28a08e9ed28",
+      "native_shape_xyz": [
+        512,
+        512,
+        234
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "fc5b6deae009f377cfdf6778ea8fbe37fa42a1b4f9abafd73fef1fdf25a61476",
+        "segmentation.nii.gz": "250035a79b6c1791363575923db5faa2743d3f8e77ffb241f8d637b89006f022"
+      },
+      "source_sha256": "11f0c84fa32453da59c69cc6afdc230804f2d9145ecd59f7f307654ee42fff0d"
+    },
+    {
+      "case": "L192",
+      "manifest": "L192/complete.json",
+      "manifest_sha256": "51d6c25c7fcf0a9efd8d10823c1f880b9631b771dd4ece2e3f246344844aa47e",
+      "native_shape_xyz": [
+        512,
+        512,
+        240
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "74c494f620d6b36106326654705f7323530a31eb7c91f31b4e152869546e95c8",
+        "segmentation.nii.gz": "5d893e2abe33209b47e72ed605817c5a5420f2ef8c771b4e564fa583fc395d05"
+      },
+      "source_sha256": "2b20e96e965aec73e71016669eb612bb150c88702e9ae0c443e9c3d69e8659fe"
+    },
+    {
+      "case": "L286",
+      "manifest": "L286/complete.json",
+      "manifest_sha256": "339688becd9930cfb1eadf248c15fe9b202e88d9ba6544ccce38fbdcaf807e02",
+      "native_shape_xyz": [
+        512,
+        512,
+        210
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "2d9c00bf7eae33320868378a7bb7f5f7acb4008c6df7cf25e29113abd31efd55",
+        "segmentation.nii.gz": "60559249b1d709c89bdaa0a07bf4df9b6465e6cb4ae452a70ef444d1dd1bf998"
+      },
+      "source_sha256": "347bb012a6799fc6d0a3f9f37a463020e51b4027c0a29f53df5c9ce82298e5f0"
+    },
+    {
+      "case": "L291",
+      "manifest": "L291/complete.json",
+      "manifest_sha256": "674ee3224f76714b2a30898ddac8077220f5251ffdc6057444664f52eca22bae",
+      "native_shape_xyz": [
+        512,
+        512,
+        343
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "f6ce64a9bec699a6d5cdc3502ab5f11d4fcb81f2525c15bec133aa9ab9b75b50",
+        "segmentation.nii.gz": "af681574d0add756b9941d79218aae187d1b540486c4c3215a711c737389aea2"
+      },
+      "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7"
+    },
+    {
+      "case": "L310",
+      "manifest": "L310/complete.json",
+      "manifest_sha256": "1de61cb726933247b6ea4e343949d16c8d250ae3c8b785bc39cd24db7e576a8f",
+      "native_shape_xyz": [
+        512,
+        512,
+        214
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "0b931a32870fe86206bb6fecfcda55a292c0c4bf12957a03b4eb20d3f9c996b0",
+        "segmentation.nii.gz": "4f1002c0e9ddc302da453da355370f2500d17990c61701b25ec5f8344eb08dad"
+      },
+      "source_sha256": "181a13a1ee347e1eab1f4e9e7a0a322b205506367f917919f3c9b9795e54e5b8"
+    },
+    {
+      "case": "L333",
+      "manifest": "L333/complete.json",
+      "manifest_sha256": "77074cacc9d61715011364ec78b1de6537299feed477b2cb89871334c3399087",
+      "native_shape_xyz": [
+        512,
+        512,
+        244
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "7af9a42096e3bd99675e24bc970ba9faf11953b72580b4b7c666ca6afe8f8f38",
+        "segmentation.nii.gz": "15a9da57b0be6f665b9b10ae3585f0990ba6e12e70922801db66fc6337d6b1d2"
+      },
+      "source_sha256": "91944038c61ecea0eb32414acd7a32e6cd02625d4188d8a2bc1b8f6f9c70bfc3"
+    },
+    {
+      "case": "L506",
+      "manifest": "L506/complete.json",
+      "manifest_sha256": "c2d21c69fb0f1f1b88935c773d4bc5f7a6389821097b0b6875b25e82d7cc123a",
+      "native_shape_xyz": [
+        512,
+        512,
+        211
+      ],
+      "outputs_sha256": {
+        "liver_lesion_probability.nii.gz": "92041d1e5772f9cad3ed0832fcc3ff88e9383bd857a4c251fcf56679d6130f7f",
+        "segmentation.nii.gz": "952d597967340c4b27c576d396c5fa3a1786d382eac66c54b1d46df9f0130a26"
+      },
+      "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73"
+    }
+  ],
+  "count": 10,
+  "created_utc": "2026-11-21T07:19:55.754091+00:00",
+  "runner_sha256": "ad7987461a3372287b397c449ecf14f4360facb50264e31263c638d01d790f53",
+  "settings_sha256": "68b0842174f984fe6afc38e9d8dc7a056984c5820b68e4ed2056b9d7003b158c",
+  "verify_script_sha256": "9f4c783cf7404d5d54c02fa3394143a8b97b3863b1ec21f13cf79bb50dc89015"
+}

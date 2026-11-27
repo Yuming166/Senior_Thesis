@@ -1,0 +1,20 @@
+[
+  {
+    "arm": "A",
+    "raw_aligned_logit": -2.8881139755249023,
+    "old_small_logit": -5.78181266784668,
+    "paired_hu_mae": 11.521405220031738
+  },
+  {
+    "arm": "B",
+    "raw_aligned_logit": 3.7350029945373535,
+    "old_small_logit": -2.200552225112915,
+    "paired_hu_mae": 12.741336822509766
+  },
+  {
+    "arm": "C",
+    "raw_aligned_logit": 7.5616631507873535,
+    "old_small_logit": -0.7007195949554443,
+    "paired_hu_mae": 13.204389572143555
+  }
+]

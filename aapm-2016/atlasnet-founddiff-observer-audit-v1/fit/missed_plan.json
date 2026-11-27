@@ -1,0 +1,13 @@
+{
+  "case": "L143",
+  "lesion": "L143_2",
+  "diagnosis": "Benign cyst",
+  "patch": "lesion_region/L143/261/168/119",
+  "selection": "greatest whole-dose logit improvement among true routine-only matches in training",
+  "candidates": [
+    "L067_4",
+    "L067_5",
+    "L143_2"
+  ],
+  "test_patients_used": false
+}

@@ -1,0 +1,90 @@
+{
+  "case": "L192",
+  "variant": "guided",
+  "method_sha256": "60e468d1591c5bf47c42b73a2bccfbecdc67aa8d10e190cd8630e24075c68de7",
+  "control_sha256": "494f2706e96d60bc81419c63c9f31a9607086dd2cc692d6fd517ab4ab42da97a",
+  "baseline_sha256": "163b1c606ea51813de81e979783bb4db56d911550be1863bb8a42eb8f0c8cf45",
+  "checkpoint_sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+  "actions": 2,
+  "actions_by_tier": {
+    "protect": 0,
+    "weak": 2
+  },
+  "requested_z": [
+    188,
+    189,
+    190,
+    192,
+    193,
+    194
+  ],
+  "replayed_z": [
+    188,
+    189,
+    190,
+    192,
+    193,
+    194
+  ],
+  "per_plane": [
+    {
+      "z": 188,
+      "support_voxels": 69,
+      "changed_voxels": 54,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 189,
+      "support_voxels": 69,
+      "changed_voxels": 58,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 190,
+      "support_voxels": 69,
+      "changed_voxels": 61,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 192,
+      "support_voxels": 193,
+      "changed_voxels": 136,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 193,
+      "support_voxels": 193,
+      "changed_voxels": 135,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    },
+    {
+      "z": 194,
+      "support_voxels": 193,
+      "changed_voxels": 137,
+      "max_abs_delta_hu": 12,
+      "same_seed_baseline_replay_voxel_identical": true
+    }
+  ],
+  "support_voxels": 786,
+  "changed_voxels": 581,
+  "by_tier_changed_voxels": {
+    "protect_only": 0,
+    "weak_only": 581,
+    "overlap": 0
+  },
+  "changed_voxels_outside_control_support": 0,
+  "voxels_moving_away_or_past_raw_ld": 0,
+  "voxels_exceeding_grid_tier_hu_limit": 0,
+  "last_prediction_before_final_control_changed_voxels_on_support": 783,
+  "max_abs_delta_hu": 12,
+  "mean_abs_delta_on_support_hu": 4.263358778625954,
+  "bg_outside_control_byte_identical": true,
+  "same_seed_and_checkpoint_verified_on_all_guided_slices": true,
+  "identical_affine_and_voxel_grid_to_ld": true,
+  "output_sha256": "a715f6af061ddd9fa98c9c6a7c81403fac9f77b36b145b4dbcc8ee3b229d928d"
+}

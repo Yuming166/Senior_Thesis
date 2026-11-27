@@ -1,0 +1,14 @@
+{
+  "cases": [
+    "L229",
+    "L175",
+    "L071"
+  ],
+  "selection": "training patients with at least four annotated metastases and at least one workbook radius <=6 pixels, sorted by smallest image series",
+  "metastases": {
+    "L229": 4,
+    "L175": 5,
+    "L071": 5
+  },
+  "used_detector_outcomes": false
+}

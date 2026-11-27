@@ -1,0 +1,17 @@
+﻿arm,instance,target_median,surrounding_median,surrounding_minus_target,unit
+raw,128,28.0,73.0,45.0,native HU
+raw,129,34.0,73.0,39.0,native HU
+raw,130,38.0,74.0,36.0,native HU
+raw,131,58.0,80.0,22.0,native HU
+direct,128,53.47058868408203,73.4117660522461,19.941177368164062,display-derived HU equivalent
+direct,129,57.17647171020508,75.67646789550781,18.499996185302734,display-derived HU equivalent
+direct,130,55.411766052246094,75.67646789550781,20.26470184326172,display-derived HU equivalent
+direct,131,58.05882263183594,77.0882339477539,19.02941131591797,display-derived HU equivalent
+guided,128,44.94117736816406,75.23529052734375,30.294113159179688,display-derived HU equivalent
+guided,129,48.29411697387695,75.9117660522461,27.61764907836914,display-derived HU equivalent
+guided,130,53.588233947753906,76.47058868408203,22.882354736328125,display-derived HU equivalent
+guided,131,55.35293960571289,77.4705810546875,22.11764144897461,display-derived HU equivalent
+routine,128,27.0,75.0,48.0,native HU
+routine,129,34.0,75.0,41.0,native HU
+routine,130,38.0,80.0,42.0,native HU
+routine,131,54.0,83.0,29.0,native HU

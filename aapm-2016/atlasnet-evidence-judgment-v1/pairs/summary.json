@@ -1,0 +1,51 @@
+{
+  "decoded_utc": "2026-11-21T07:44:38.891939+00:00",
+  "score_lock_sha256": "68f04b8ea6c62c2cb61c1a18af5429c307e98907c6fbffaca23eba8cda0311d5",
+  "pairs": 7,
+  "cases": 4,
+  "comparison": {
+    "atlas": {
+      "lesion_higher": 6,
+      "equal": 0,
+      "control_higher": 1,
+      "max_control_score": 0.0003514382697176188,
+      "lesions_strictly_above_max_control": 4,
+      "lesion_calls": 0,
+      "control_calls": 0
+    },
+    "evidence": {
+      "lesion_higher": 5,
+      "equal": 0,
+      "control_higher": 2,
+      "max_control_score": 0.5935518683394038,
+      "lesions_strictly_above_max_control": 2,
+      "lesion_calls": 0,
+      "control_calls": 0
+    },
+    "ld_evidence": {
+      "lesion_higher": 6,
+      "equal": 0,
+      "control_higher": 1,
+      "max_control_score": 0.45865371644408476,
+      "lesions_strictly_above_max_control": 3
+    },
+    "combined_score": {
+      "lesion_higher": 6,
+      "equal": 0,
+      "control_higher": 1,
+      "max_control_score": 0.45865371644408476,
+      "lesions_strictly_above_max_control": 3,
+      "lesion_calls": 0,
+      "control_calls": 0
+    }
+  },
+  "categories": {
+    "lesion": {
+      "insufficient": 5,
+      "indeterminate": 2
+    },
+    "control": {
+      "insufficient": 7
+    }
+  }
+}

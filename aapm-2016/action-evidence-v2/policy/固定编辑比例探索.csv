@@ -1,0 +1,5 @@
+﻿policy,edits,geo_gain,geo_loss,detected_nodules,empty_alarms,vessel_alarms,vessel_false_pair
+center,69,0,2,8,24,31,9
+matched,70,0,4,7,22,28,7
+wrong,68,0,2,4,19,27,5
+matched_model_wrong,65,0,3,7,17,29,6

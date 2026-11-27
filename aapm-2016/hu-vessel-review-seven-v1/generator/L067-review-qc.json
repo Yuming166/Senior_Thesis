@@ -1,0 +1,72 @@
+{
+  "case": "L067",
+  "arm": "review",
+  "baseline_path": "/mnt/data/ymgao/aapm-2016/hu-agent-paired-v3/generator/L067-baseline.nii.gz",
+  "baseline_sha256": "628a005bae3c89f27abd50c5d888ff2e671f77b13bae41245fcdeb2eee3efaf1",
+  "output": "/mnt/data/ymgao/aapm-2016/hu-vessel-review-seven-v1/generator/L067-review.nii.gz",
+  "selection_sha256": "56f6d81141785946c2ff42af5ac524f7797e69abbe76cb83895152f8006441b5",
+  "site_sha256": "30d11ed7e6397d0e98d97e424df1df61fdf389f8c08337f3c361fa22fdef2926",
+  "method_sha256": "336d59fd386c39e9ce9499ff4e605c83b067c2e196319c8cf869b83218c6bce9",
+  "changed_voxels_outside_control_support": 0,
+  "changed_voxels": 952,
+  "max_abs_delta_hu": 19,
+  "site_actions": {
+    "L067_4@target": "new",
+    "L067_4@sham": "new",
+    "L067_5@target": "new",
+    "L067_5@sham": "old"
+  },
+  "sites": [
+    {
+      "case": "L067",
+      "site": "L067_4@target",
+      "action": "new",
+      "cylinder_voxels": 225,
+      "changed_voxels": 150,
+      "max_abs_delta_hu": 19,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L067",
+      "site": "L067_4@sham",
+      "action": "new",
+      "cylinder_voxels": 225,
+      "changed_voxels": 150,
+      "max_abs_delta_hu": 19,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L067",
+      "site": "L067_5@target",
+      "action": "new",
+      "cylinder_voxels": 485,
+      "changed_voxels": 321,
+      "max_abs_delta_hu": 16,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    },
+    {
+      "case": "L067",
+      "site": "L067_5@sham",
+      "action": "old",
+      "cylinder_voxels": 485,
+      "changed_voxels": 331,
+      "max_abs_delta_hu": 8,
+      "unequal_to_chosen_voxels": 0,
+      "chosen_max_abs_error_hu": 0
+    }
+  ],
+  "actions": 4,
+  "component_source_sha256": {
+    "base": "628a005bae3c89f27abd50c5d888ff2e671f77b13bae41245fcdeb2eee3efaf1",
+    "old": "eeeb6ddad1d7aab94638d66ac8d5190ae8c1ccb82b5e4e3d43b49d96712c1b45",
+    "new": "dc259d61ef480f18ff3f27bbe5fba4e90cfd14043d9225ff598a763e07df1fa9",
+    "previous": "bec038087db4694b1eb85a9d6e8e727733ab39558253f0985cd071ec3d5868b2",
+    "toporeview_v2": "43d0aff78b1a0f9d8ad847eaaf630cada0ae8e0f6a09d365c28bb70c0dd17d5a"
+  },
+  "storage": "fully identical to source volume",
+  "identity_source": "/mnt/data/ymgao/aapm-2016/hu-toporeview-seven-v2/generator/L067-review.nii.gz",
+  "output_sha256": "43d0aff78b1a0f9d8ad847eaaf630cada0ae8e0f6a09d365c28bb70c0dd17d5a"
+}

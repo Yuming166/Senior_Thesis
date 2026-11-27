@@ -1,0 +1,32 @@
+{
+  "train": [
+    "L067",
+    "L109",
+    "L143",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "heldout_development": [
+    "L096",
+    "L192"
+  ],
+  "excluded_mechanism": [
+    "L291",
+    "L506"
+  ],
+  "external_confirmation": false,
+  "fixed_atlas_threshold": 0.5754687786102295,
+  "arms": [
+    "raw",
+    "founddiff",
+    "fidelity",
+    "detection_sft",
+    "domain_adapter",
+    "routine"
+  ],
+  "all_slices_founddiff": true,
+  "all_liver_sliding_window_for_correction": true,
+  "weights_sha256": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+  "seed": 221106
+}

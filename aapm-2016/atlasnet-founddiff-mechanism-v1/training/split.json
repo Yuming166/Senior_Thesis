@@ -1,0 +1,21 @@
+{
+  "train": [
+    "L067",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "validation": [
+    "L096"
+  ],
+  "mechanism_development_cases_withheld": [
+    "L291",
+    "L506"
+  ],
+  "seed": 2211,
+  "source_model": "published FoundDiff EMA",
+  "atlasnet_used_to_train": false
+}

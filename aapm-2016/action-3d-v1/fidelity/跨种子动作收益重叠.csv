@@ -1,0 +1,6 @@
+﻿arm,first_gain,second_gain,replicated_gain,first_loss,second_loss,replicated_loss
+wrong,7,9,5,4,7,4
+old,14,15,11,24,28,24
+center,7,7,4,7,10,7
+matched,6,6,3,7,10,6
+twin,5,6,3,7,10,6

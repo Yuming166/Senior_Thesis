@@ -1,0 +1,17 @@
+{
+  "case": "L229",
+  "margins_hu": {
+    "center_hu_mae": 1.5,
+    "background_hu_mae": 0.75,
+    "z_hu_mae": 0.75
+  },
+  "globally_selected_mix": 1.0,
+  "max_reference_deficit": 0.0,
+  "selection_data": "both L229 sites only",
+  "initial_models": [
+    "fidelity_300",
+    "response_300"
+  ],
+  "scope": "five parameter interpolation points and measured image-space feasibility",
+  "weights_sha256": "469a5dd134efe0699c424e82176f8c0f58d1996cdfb1001572e1c6c1d0e8f2bb"
+}

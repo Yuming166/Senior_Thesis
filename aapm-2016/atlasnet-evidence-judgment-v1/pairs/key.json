@@ -1,0 +1,156 @@
+[
+  {
+    "code": "5bdb4768f1eb1b27",
+    "case": "L067",
+    "pair": "L067_4",
+    "role": "lesion",
+    "x": 83,
+    "y": 276,
+    "z": 178,
+    "z_mm": -157.0,
+    "dicom_instance": 46
+  },
+  {
+    "code": "496c437e1d2f9193",
+    "case": "L067",
+    "pair": "L067_4",
+    "role": "control",
+    "x": 82,
+    "y": 234,
+    "z": 178,
+    "z_mm": -157.0,
+    "dicom_instance": 46
+  },
+  {
+    "code": "0b8fa3a66d38e015",
+    "case": "L067",
+    "pair": "L067_5",
+    "role": "lesion",
+    "x": 188,
+    "y": 123,
+    "z": 178,
+    "z_mm": -157.0,
+    "dicom_instance": 46
+  },
+  {
+    "code": "a12ad19d99aa944c",
+    "case": "L067",
+    "pair": "L067_5",
+    "role": "control",
+    "x": 142,
+    "y": 136,
+    "z": 178,
+    "z_mm": -157.0,
+    "dicom_instance": 46
+  },
+  {
+    "code": "586519055862a1c3",
+    "case": "L096",
+    "pair": "L096_3",
+    "role": "lesion",
+    "x": 85,
+    "y": 219,
+    "z": 191,
+    "z_mm": -345.0,
+    "dicom_instance": 139
+  },
+  {
+    "code": "a8024d82d60d32fb",
+    "case": "L096",
+    "pair": "L096_3",
+    "role": "control",
+    "x": 102,
+    "y": 254,
+    "z": 191,
+    "z_mm": -345.0,
+    "dicom_instance": 139
+  },
+  {
+    "code": "594a2bdbbb70157f",
+    "case": "L143",
+    "pair": "L143_4",
+    "role": "lesion",
+    "x": 102,
+    "y": 200,
+    "z": 70,
+    "z_mm": -348.9,
+    "dicom_instance": 164
+  },
+  {
+    "code": "b728434c5bddc7c6",
+    "case": "L143",
+    "pair": "L143_4",
+    "role": "control",
+    "x": 68,
+    "y": 250,
+    "z": 70,
+    "z_mm": -348.9,
+    "dicom_instance": 164
+  },
+  {
+    "code": "f430515c43d5ed5f",
+    "case": "L291",
+    "pair": "L291_3",
+    "role": "lesion",
+    "x": 153,
+    "y": 273,
+    "z": 219,
+    "z_mm": -308.0,
+    "dicom_instance": 124
+  },
+  {
+    "code": "891cb24f572b01ad",
+    "case": "L291",
+    "pair": "L291_3",
+    "role": "control",
+    "x": 104,
+    "y": 270,
+    "z": 219,
+    "z_mm": -308.0,
+    "dicom_instance": 124
+  },
+  {
+    "code": "a336c1ed0df0bbdd",
+    "case": "L291",
+    "pair": "L291_5",
+    "role": "lesion",
+    "x": 117,
+    "y": 274,
+    "z": 160,
+    "z_mm": -426.0,
+    "dicom_instance": 183
+  },
+  {
+    "code": "effb2a14d7399899",
+    "case": "L291",
+    "pair": "L291_5",
+    "role": "control",
+    "x": 76,
+    "y": 240,
+    "z": 160,
+    "z_mm": -426.0,
+    "dicom_instance": 183
+  },
+  {
+    "code": "a43c6d492f8b2e4b",
+    "case": "L291",
+    "pair": "L291_8",
+    "role": "lesion",
+    "x": 194,
+    "y": 174,
+    "z": 196,
+    "z_mm": -354.0,
+    "dicom_instance": 147
+  },
+  {
+    "code": "d1b8c5c32cd1057d",
+    "case": "L291",
+    "pair": "L291_8",
+    "role": "control",
+    "x": 228,
+    "y": 124,
+    "z": 196,
+    "z_mm": -354.0,
+    "dicom_instance": 147
+  }
+]

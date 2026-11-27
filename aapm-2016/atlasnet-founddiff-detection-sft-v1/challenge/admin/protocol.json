@@ -1,0 +1,41 @@
+{
+  "cases": [
+    "L205",
+    "L554",
+    "L562"
+  ],
+  "train": [
+    "L067",
+    "L109",
+    "L143",
+    "L286",
+    "L310",
+    "L333"
+  ],
+  "threshold": 0.5754687786102295,
+  "selection": "first two metastasis-positive IDs and first official Normal ID among 7 test cases absent from Mayo 2020 crosswalk",
+  "no_full_dose": true,
+  "source_test_zip_sha256": "61040facd85bfbc80320d92e6c72141f5ec754e282f261b86828dc8557c60439",
+  "source_label_zip_sha256": "fe3d982cccc3ba83d04e99b64d0f84c3529113ddf2689db0189b7f0ae5e13600",
+  "known_overlap": [
+    "L008",
+    "L057",
+    "L061",
+    "L072",
+    "L106",
+    "L123",
+    "L136",
+    "L254",
+    "L433",
+    "L541",
+    "L548",
+    "L593",
+    "L631"
+  ],
+  "checkpoints": {
+    "fidelity": "60eefaaed1b14ecc25e2fd87faab90e83d3f18d109f76fd866076c77a83297e6",
+    "detection_sft": "0ab929b15413d3628965730fed9c4a743d7fcc3188575d31fa8d7779f36958ff",
+    "domain_adapter": "19c6665f8d393175f6f6e5ff1104d66e0a517c60dc561905487c653ead14ed0a",
+    "legacy": "ef034339db29aff97693755af439a335316ebf1cd0c1da08096db88d711b539a"
+  }
+}

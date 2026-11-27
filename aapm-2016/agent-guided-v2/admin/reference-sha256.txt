@@ -1,0 +1,5 @@
+4ce215216d5aa77e2a1c2f46314ab84fa8d496f2dcbce03d9fa663ebb60a40a6  agent-guided-v2/admin/labels.csv
+14182508186ccc71eba13c7c5371c382e5ccf57f043d1f8677882eda6625cc5d  agent-guided-v2/admin/对齐与标注说明.md
+ee039b2cf337a933b1f6490b21a1463088cbda9cb49058105a6fbe3b76fcd56d  agent-guided-v2/admin/case-geometry.json
+51c12de619d913d205ecd1cee087c4ec4a3a7c4d00a0c9b2ff919d1cfd82bda7  agent-guided-v2/admin/roi-registration.json
+096c9e79196f254490c50481a17209aef14b124af747fa578b86d720459d1161  agent-guided-v2/admin/local-verification.json

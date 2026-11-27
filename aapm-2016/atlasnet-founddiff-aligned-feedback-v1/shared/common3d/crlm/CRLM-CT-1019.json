@@ -1,0 +1,30 @@
+{
+  "case": "CRLM-CT-1019",
+  "role": "locked_test",
+  "valid": true,
+  "sha256": "34fe173773303f21e6e84d277c8c7afe022e9e0c109745228e18f17247ee0f38",
+  "ct_frames": 145,
+  "segmentation_sha256": "2337ead478aa668be224211dceac7d6576d6fb034d67c5bba7b7b776fb371931",
+  "native_spacing": [
+    0.753906,
+    0.753906,
+    1.5
+  ],
+  "native_geometry_residual_mm": 0.0,
+  "vessel_label_present": true,
+  "lesion_count": 1,
+  "lesions": [
+    {
+      "case": "CRLM-CT-1019",
+      "role": "locked_test",
+      "lesion": "tumor_1",
+      "volume_mm3": 1493.6875469650079,
+      "equivalent_diameter_mm": 14.182530057313755,
+      "contrast_hu": -24.0,
+      "vessel_distance_mm": 3.0,
+      "slice_thickness_mm": 1.5,
+      "planes": 9,
+      "ring_voxels": 9053
+    }
+  ]
+}

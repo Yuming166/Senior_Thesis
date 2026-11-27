@@ -1,0 +1,28 @@
+{
+  "group": "A",
+  "alias": "M02",
+  "target": "L506_2",
+  "case": "L506",
+  "arm": "mix75",
+  "alpha": 0.75,
+  "uses_annotation": false,
+  "uses_routine": false,
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/runs/M02/reconstruction/mix75/ct/L506.nii",
+  "volume_sha256": "af3e121257f68c2ba8ba1e09c4d1a77995308a1f7aa547ada7847848ded82f36",
+  "source_sha256": "6d17579c006611fa4cf3453fd878f2522c3251b0087f335d0d63184e87942a73",
+  "founddiff_sha256": "2a26d4c6b549cb718b7c2b17632a9254eb7ed5a377ca1ee007fa0473d4d22e52",
+  "output_z_indices": [
+    170,
+    169,
+    168,
+    167
+  ],
+  "dicom_instances": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "changed_planes": 4
+}

@@ -1,0 +1,4 @@
+﻿case,lesion,diagnosis,split,workbook_x,workbook_y,workbook_z,workbook_radius,matched,native_x,native_y,native_z,dicom_instance,z_mm,marker_to_workbook_mm,correlation,next_plane_margin,inliers,registration_error_px,marker_angular_coverage,reason
+L110,L110_1,Benign Cyst,train,214.5,124.0,20,4.272,True,228.28234114475495,124.38892889154567,113,20,-138.25,9.155979342342864,0.9717622456914994,0.025231663238238555,240,0.5893443210690601,8,screen marker used; official viewer differs
+L110,L110_2,Hemangioma,train,231.5,163.0,17,4.92443,True,245.43699283744866,163.4613608234154,116,17,-129.25,9.260103890792198,0.9712582144544809,0.042589430889550695,163,0.5113727940242787,8,screen marker used; official viewer differs
+L110,L110_3,Focal Fat/ focal fatty sparing,train,208.0,131.5,28,5.85235,True,221.86780513665545,131.9924731790775,105,28,-162.25,9.214894312662937,0.9714669198762296,0.02130196059340883,283,0.5679657849658184,8,screen marker used; official viewer differs

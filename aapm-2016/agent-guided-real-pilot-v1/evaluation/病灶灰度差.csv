@@ -1,0 +1,3 @@
+﻿alias,lesion,official_category,instruction_centers_within_mark,official_center_under_instruction,raw_HU,standard_HU,guided_HU,routine_HU,absolute_reference_error_change_HU
+A,L143_1,Cancer (metastasis),protect,protect,45.017,41.325,42.257,46.694,-0.932
+A,L143_2,Benign cyst,,,43.782,14.211,14.211,44.938,0.0

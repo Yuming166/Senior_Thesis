@@ -1,0 +1,36 @@
+candidate,alias,z,x,y,confidence,observation,z_mm,instance,sy,sx,merged_into,case,official_match,unmatched
+S01_001_034.1,S01,22,158,242,1,Tiny rounded low-attenuation focus in the right hepatic lobe. Continuity with a small branch is unclear on adjacent slices.,-141.0,22,0.78125,0.78125,,L109,,1
+S01_035_068.1,S01,36,81,240,1,"Faint, ill-defined focus of lower attenuation in the lateral right hepatic lobe. Its margins are difficult to distinguish from background noise.",-169.0,36,0.78125,0.78125,,L109,,1
+S02_001_034.1,S02,34,144,261,2,"Small, ill-defined hypoattenuating focus in the right hepatic lobe adjacent to an enhancing portal branch. The focus is also visible on Z 032–033.",-297.0,34,0.7421875,0.7421875,,L506,L506_1,0
+S02_035_068.2,S02,45,131,264,1,"Tiny, short hypodense focus within the right hepatic parenchyma lateral to the hilar notch, faintly visible on Z 044.",-319.0,45,0.7421875,0.7421875,,L506,,1
+S03_103_136.1,S03,125,94,234,1,"Faint low-attenuation focus in the lateral right hepatic lobe, with indistinct margins and subtle visibility on adjacent slices.",-310.0,125,0.7421875,0.7421875,,L291,,1
+S03_103_136.2,S03,130,116,322,1,"Small, poorly defined low-attenuation focus in the posterior right hepatic lobe, below nearby enhancing branches.",-320.0,130,0.7421875,0.7421875,,L291,,1
+S03_137_170.2,S03,148,126,173,1,"Small, poorly defined low-attenuation focus in the anterior right hepatic lobe. Image noise obscures its margins.",-356.0,148,0.7421875,0.7421875,,L291,,1
+S03_137_170.1,S03,169,74,267,1,"Faint rounded low-attenuation focus in the inferior right hepatic lobe, with a similarly subtle appearance on adjacent slices.",-398.0,169,0.7421875,0.7421875,,L291,,1
+S03_171_204.1,S03,180,75,179,1,"Small, faintly hypoattenuating focus in the anterior right hepatic parenchyma, with indistinct margins on the grainy images.",-420.0,180,0.7421875,0.7421875,,L291,,1
+S04_001_034.1,S04,27,150,309,3,"Small rounded hypoattenuating focus in the posterior right hepatic lobe, visible at the same location on adjacent slices without clear continuity with an enhancing vessel.",-211.0,27,0.7421875,0.7421875,,L310,L310_1,0
+S04_035_068.2,S04,35,113,250,1,Subtle low-attenuation spot in the right hepatic parenchyma lateral to the enhancing intrahepatic branches. Its contour is indistinct.,-227.0,35,0.7421875,0.7421875,,L310,,1
+S04_035_068.1,S04,47,143,338,1,"Faint rounded area of lower attenuation in the posterior right hepatic lobe, just inside the capsule. Its margins are difficult to distinguish from image noise.",-251.0,47,0.7421875,0.7421875,,L310,,1
+S05_001_034.1,S05,23,126,244,3,"Small rounded hypoattenuating focus in the posterior subcapsular right hepatic lobe, visible on adjacent slices.",-111.0,23,0.6640625,0.6640625,,L067,L067_1,0
+S05_035_068.1,S05,44,110,245,1,"Faint, poorly marginated hypoattenuating focus in the posterolateral right hepatic lobe amid coarse image noise.",-153.0,44,0.6640625,0.6640625,,L067,,1
+S06_001_034.1,S06,11,190,183,1,"Faint rounded area of lower attenuation in the anterior hepatic dome, lateral to an enhancing venous branch. Its margins are poorly defined on adjacent slices.",-293.0,11,0.6640625,0.6640625,,L286,,1
+S06_001_034.2,S06,31,118,246,1,"Subtle patch of lower attenuation in the right hepatic lobe, lateral to small enhancing branches. It blends into the surrounding mottled parenchyma on adjacent slices.",-333.0,31,0.6640625,0.6640625,,L286,,1
+S06_035_068.1,S06,38,117,262,1,"Faint localized hypoattenuation in the posterolateral right hepatic lobe, with indistinct margins.",-347.0,38,0.6640625,0.6640625,,L286,,1
+S06_035_068.2,S06,51,154,186,1,"Subtle rounded area of lower attenuation in the anterior right hepatic parenchyma, faintly visible on adjacent slices.",-373.0,51,0.6640625,0.6640625,,L286,,1
+S06_035_068.3,S06,52,128,209,1,"Small round hyperattenuating focus in the right hepatic lobe, visible on adjacent slices with uncertain continuity with a vessel.",-375.0,52,0.6640625,0.6640625,,L286,,1
+S07_035_068.1,S07,52,153,213,1,"Faint, poorly defined low-attenuation focus in the right hepatic lobe. Adjacent slices show subtle mottling without definite vascular continuity.",-154.6,52,0.703125,0.703125,,L192,,1
+S07_069_102.1,S07,80,124,256,1,Faint focal hypoattenuation in the right hepatic lobe with a short linear extension that may represent a small vessel.,-210.6,80,0.703125,0.703125,,L192,,1
+S08_001_034.2,S08,33,306,187,1,"Faint rounded area of lower attenuation in the left hepatic lobe, weakly distinguishable from surrounding parenchymal heterogeneity.",-128.1,33,0.78125,0.78125,,L333,,1
+S08_001_034.1,S08,34,114,280,1,Subtle localized hypoattenuation in the posterolateral right hepatic lobe. Its margins are indistinct amid image noise and nearby small vessels.,-130.1,34,0.78125,0.78125,,L333,,1
+S08_035_068.2,S08,35,103,253,1,"Faint, poorly defined area of lower attenuation in the peripheral right hepatic lobe, just lateral to an enhancing vascular branch. Image noise limits assessment.",-132.1,35,0.78125,0.78125,,L333,,1
+S08_035_068.1,S08,61,202,225,2,"Small rounded hypoattenuating focus in the medial right hepatic parenchyma, faintly visible on adjacent slices near the gallbladder fossa.",-184.1,61,0.78125,0.78125,,L333,,1
+S09_103_136.1,S09,115,169,164,3,"Rounded hypoattenuating focus in the superior right hepatic parenchyma, visible across several adjacent slices.",-250.9,115,0.8203125,0.8203125,,L143,L143_1,0
+S09_103_136.4,S09,115,301,180,1,"Punctate high-attenuation focus near the left hepatic margin, with equivocal intraparenchymal localization.",-250.9,115,0.8203125,0.8203125,,L143,,1
+S09_103_136.2,S09,129,184,238,2,"Subtle rounded hypoattenuating focus in the right hepatic lobe, visible on adjacent slices without clear branching continuity.",-278.9,129,0.8203125,0.8203125,,L143,L143_3,0
+S09_103_136.3,S09,133,107,240,2,"Punctate high-attenuation focus in the right hepatic parenchyma at the same location on several slices, possibly calcific.",-286.9,133,0.8203125,0.8203125,,L143,,1
+S09_137_170.1,S09,137,118,231,1,"Tiny round right hepatic focus with a faint bright rim and darker center. A similar profile is visible on adjacent slices, and a small vessel in cross-section remains possible.",-294.9,137,0.8203125,0.8203125,,L143,,1
+S09_171_204.1,S09,174,65,225,1,"Faint, poorly defined low-attenuation focus in the lateral right hepatic lobe. It blends with image noise on adjacent slices.",-368.9,174,0.8203125,0.8203125,,L143,,1
+S10_103_136.1,S10,133,134,193,2,"Subtle rounded hypoattenuating focus in the right hepatic lobe, faintly visible at the same location on adjacent slices.",-333.0,133,0.7421875,0.7421875,,L096,L096_1,0
+S10_137_170.2,S10,140,121,209,1,"Faint, poorly defined hypoattenuating patch in the lateral right hepatic lobe, close to the background image noise.",-347.0,140,0.7421875,0.7421875,,L096,,1
+S10_137_170.1,S10,149,119,307,2,"Small hypoattenuating focus abutting the posterior right hepatic capsule, visible on several adjacent slices. Its capsular location makes partial volume possible.",-365.0,149,0.7421875,0.7421875,,L096,,1
+S10_171_204.1,S10,171,166,174,1,Small wedge of lower attenuation along the medial right hepatic margin. Its proximity to the gallbladder fossa makes the parenchymal origin uncertain.,-409.0,171,0.7421875,0.7421875,,L096,,1

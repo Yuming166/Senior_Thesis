@@ -1,0 +1,39 @@
+{
+  "locked_utc": "2026-11-21T09:28:12.476263+00:00",
+  "fold": "all",
+  "checkpoint": "checkpoint_final.pth",
+  "checkpoint_sha256": "363f00fcbfeeeecf4dc001aa843d1b3398658fa9b56d0843c6ee819eeba5133f",
+  "checkpoint_inspected": {
+    "configuration": "3d_fullres",
+    "trainer_name": "nnUNetTrainer",
+    "inference_allowed_mirroring_axes": [
+      0,
+      1,
+      2
+    ]
+  },
+  "mirroring": true,
+  "inference_views": 8,
+  "tile_step_size": 0.5,
+  "gaussian": true,
+  "patch_shape_zyx": [
+    160,
+    112,
+    128
+  ],
+  "model_spacing_mm": [
+    1,
+    1,
+    1
+  ],
+  "input": "intact full native regular-dose CT, official fullres normalization / nonzero crop / resampling",
+  "cpu_accumulator": true,
+  "autocast_on_cuda": true,
+  "cudnn_benchmark": false,
+  "probability_output_channel": 17,
+  "hard_class": 23,
+  "native_export": "nnU-Net 2.8.1 official convert_predicted_logits_to_segmentation_with_correct_shape(return_probabilities=True) and model NibabelIOWithReorient.write_seg",
+  "runner_sha256": "32a6ea28227e3d7bb6a1c4826e9493ac68c78d96baf8a3aa7c1f254acef66310",
+  "source_ld_runner_sha256": "ad7987461a3372287b397c449ecf14f4360facb50264e31263c638d01d790f53",
+  "source_ld_lock_sha256": "68b0842174f984fe6afc38e9d8dc7a056984c5820b68e4ed2056b9d7003b158c"
+}

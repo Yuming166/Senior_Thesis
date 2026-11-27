@@ -1,0 +1,7 @@
+{
+  "added_arm": "legacy",
+  "reason": "Reproduce earlier correction recipe with the same training patients",
+  "prior_protocol_sha256": "8137bf3b5d73e5160c0549e6e8fd78c506d0d0536672fbe91493dd9e80b6334d",
+  "prespecified_before_cohort_scoring": true,
+  "when_utc": "2026-11-21T17:56:00.758340+00:00"
+}

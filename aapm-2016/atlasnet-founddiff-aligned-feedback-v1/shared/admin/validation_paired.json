@@ -1,0 +1,42 @@
+{
+  "L033": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-observer-audit-v1/data-expansion/pilot/L033",
+    "paired": true,
+    "slices": 162
+  },
+  "L049": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L049",
+    "paired": true,
+    "slices": 220
+  },
+  "L081": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L081",
+    "paired": true,
+    "slices": 132
+  },
+  "L125": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L125",
+    "paired": true,
+    "slices": 205
+  },
+  "L160": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L160",
+    "paired": true,
+    "slices": 115
+  },
+  "L193": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L193",
+    "paired": true,
+    "slices": 169
+  },
+  "L212": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L212",
+    "paired": true,
+    "slices": 204
+  },
+  "L221": {
+    "path": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/shared/data/pilot/L221",
+    "paired": true,
+    "slices": 99
+  }
+}

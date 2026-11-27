@@ -1,0 +1,50 @@
+{
+  "case": "L221",
+  "arm": "response_300",
+  "weights_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07",
+  "input_sha256": "311a775071d7372c212bf90af48758756cfe83b1ef0d34ec47940d53bcd4bdb4",
+  "existing_default_mask_matched": true,
+  "correction_location_used": false,
+  "candidates": [
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0001",
+      "x": 93.6923076923077,
+      "y": 281.96153846153845,
+      "z_mm": -138.25,
+      "volume_mm3": 193.798828125,
+      "score": 5.415543556213379
+    },
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0002",
+      "x": 100.12,
+      "y": 272.848,
+      "z_mm": -69.25,
+      "volume_mm3": 470.36590576171875,
+      "score": 4.738015174865723
+    },
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0003",
+      "x": 116.0,
+      "y": 262.5,
+      "z_mm": -69.25,
+      "volume_mm3": 4.0374755859375,
+      "score": -0.3561609089374542
+    },
+    {
+      "case": "L221",
+      "alias": "L221",
+      "candidate": "L221-C0004",
+      "x": 121.5,
+      "y": 306.7142857142857,
+      "z_mm": -123.25,
+      "volume_mm3": 28.2623291015625,
+      "score": 2.1177234649658203
+    }
+  ]
+}

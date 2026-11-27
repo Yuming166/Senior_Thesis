@@ -1,0 +1,31 @@
+﻿comparison,target_fp_per_scan,diagnosis,references,baseline_tp,head_tp,gained,lost,baseline_hits,head_hits
+pooled_matched_1.0,1.0,Benign cyst,3,0,0,,,,
+pooled_matched_1.0,1.0,Cancer (metastasis),20,5,5,,,L096_1|L143_1|L286_1|L310_1|L506_1,L096_1|L143_1|L286_1|L310_1|L506_1
+pooled_matched_1.0,1.0,Focal fat/focal fatty sparing,3,0,0,,,,
+pooled_matched_1.0,1.0,Hemangioma,3,1,0,,L067_1,L067_1,
+pooled_matched_1.0,1.0,Post op/Post RFA defect,1,0,0,,,,
+pooled_matched_1.0,1.0,Vascular - Perfusion defect,1,0,0,,,,
+pooled_matched_0.5,0.5,Benign cyst,3,0,0,,,,
+pooled_matched_0.5,0.5,Cancer (metastasis),20,5,4,,L286_1,L096_1|L143_1|L286_1|L310_1|L506_1,L096_1|L143_1|L310_1|L506_1
+pooled_matched_0.5,0.5,Focal fat/focal fatty sparing,3,0,0,,,,
+pooled_matched_0.5,0.5,Hemangioma,3,1,0,,L067_1,L067_1,
+pooled_matched_0.5,0.5,Post op/Post RFA defect,1,0,0,,,,
+pooled_matched_0.5,0.5,Vascular - Perfusion defect,1,0,0,,,,
+pooled_matched_2.0,2.0,Benign cyst,3,0,0,,,,
+pooled_matched_2.0,2.0,Cancer (metastasis),20,6,7,L291_1,,L096_1|L143_1|L192_4|L286_1|L310_1|L506_1,L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1
+pooled_matched_2.0,2.0,Focal fat/focal fatty sparing,3,0,0,,,,
+pooled_matched_2.0,2.0,Hemangioma,3,1,0,,L067_1,L067_1,
+pooled_matched_2.0,2.0,Post op/Post RFA defect,1,0,0,,,,
+pooled_matched_2.0,2.0,Vascular - Perfusion defect,1,0,0,,,,
+pooled_matched_4.2,4.2,Benign cyst,3,0,0,,,,
+pooled_matched_4.2,4.2,Cancer (metastasis),20,7,7,,,L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1,L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1
+pooled_matched_4.2,4.2,Focal fat/focal fatty sparing,3,0,0,,,,
+pooled_matched_4.2,4.2,Hemangioma,3,1,1,,,L067_1,L067_1
+pooled_matched_4.2,4.2,Post op/Post RFA defect,1,0,0,,,,
+pooled_matched_4.2,4.2,Vascular - Perfusion defect,1,0,0,,,,
+training_calibrated_1.0,1.0,Benign cyst,3,0,0,,,,
+training_calibrated_1.0,1.0,Cancer (metastasis),20,5,7,L192_4|L291_1,,L096_1|L143_1|L286_1|L310_1|L506_1,L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1
+training_calibrated_1.0,1.0,Focal fat/focal fatty sparing,3,0,0,,,,
+training_calibrated_1.0,1.0,Hemangioma,3,1,0,,L067_1,L067_1,
+training_calibrated_1.0,1.0,Post op/Post RFA defect,1,0,0,,,,
+training_calibrated_1.0,1.0,Vascular - Perfusion defect,1,0,0,,,,

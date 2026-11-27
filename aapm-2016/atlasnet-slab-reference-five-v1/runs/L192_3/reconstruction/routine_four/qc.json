@@ -1,0 +1,23 @@
+{
+  "arm_pass": true,
+  "case": "L192",
+  "target": "L192_3",
+  "reference_key_instance": 55,
+  "replaced_instances": [
+    53,
+    54,
+    55,
+    56
+  ],
+  "replaced_z_indices": [
+    187,
+    186,
+    185,
+    184
+  ],
+  "unchanged_plane_count": 236,
+  "total_planes": 240,
+  "source_sha256": "2b20e96e965aec73e71016669eb612bb150c88702e9ae0c443e9c3d69e8659fe",
+  "routine_sha256": "f0ea36a5b6be16aaf2dec2a987bdf863dff58d935e1fcae0bf9e8c66b3e1eba1",
+  "output_sha256": "4e6ff2184f9f76b54426bc6095cbd85a188606ed7454598fffca96e24ea814ca"
+}

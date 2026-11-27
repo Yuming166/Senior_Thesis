@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "full_volume_counts": {
+    "old/liver_lesions": 10,
+    "old/liver_vessels": 10,
+    "old/clip_universal": 10,
+    "uniform/liver_lesions": 10,
+    "uniform/liver_vessels": 10,
+    "uniform/clip_universal": 10,
+    "adaptive/liver_lesions": 10,
+    "adaptive/liver_vessels": 10,
+    "adaptive/clip_universal": 10
+  }
+}

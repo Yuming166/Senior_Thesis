@@ -1,0 +1,65 @@
+{
+  "alias": "B",
+  "stage": "standard",
+  "planes": [
+    {
+      "relative_plane": -2,
+      "seed": 1024307735,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1069.48486328125,
+      "max_hu": 1543.8326416015625,
+      "mae_to_low_hu": 12.869075158614578
+    },
+    {
+      "relative_plane": -1,
+      "seed": 3068038158,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1069.3369140625,
+      "max_hu": 1531.97119140625,
+      "mae_to_low_hu": 12.690882811972187
+    },
+    {
+      "relative_plane": 0,
+      "seed": 2961206330,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1069.3582763671875,
+      "max_hu": 1392.5830078125,
+      "mae_to_low_hu": 12.914110707908549
+    },
+    {
+      "relative_plane": 1,
+      "seed": 2132704242,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1069.3765869140625,
+      "max_hu": 1254.046142578125,
+      "mae_to_low_hu": 11.991938214119727
+    },
+    {
+      "relative_plane": 2,
+      "seed": 4107093483,
+      "raw_zero_control_max_difference_from_frozen_sampler_hu": 0.0,
+      "min_hu": -1069.353759765625,
+      "max_hu": 1220.7208251953125,
+      "mae_to_low_hu": 11.78076639930623
+    }
+  ],
+  "input_sha256": "e77187e3f96e99bba83de2eadd8d7f16664124902f494ee7bc36b4eb418440a8",
+  "model_source_sha256": "312c5ac9e33533da3db70f18ff6ee42ad70f9e1049bb62d3b38cb45553beb48d",
+  "checkpoint_sha256": "0a0c55f9e3c1b7a7f8709ee4c8f466e70aec09db1bf65ef25d3c4db0e10ba72c",
+  "held_out_checkpoint": "strong_fold1.pt",
+  "sampler_alpha": [
+    0.00025,
+    0.22,
+    0.68,
+    0.96
+  ],
+  "pixel_spacing_x_y_mm": [
+    0.78125,
+    0.78125
+  ],
+  "output_sha256": "225568c7220a68af809dc8c1d042ad844516626cbec4b69ad232d915b5a96c1d",
+  "instructions_sha256": null,
+  "code_sha256": "cafbd0a8892ac59da6c946688286f6bb24157479bcb0d5e93c0cdd87103c55c7",
+  "device": "cuda:0",
+  "torch": "2.8.0+cu128"
+}

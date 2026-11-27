@@ -1,0 +1,91 @@
+{
+  "references": 31,
+  "patients": 10,
+  "candidates": 50,
+  "enumerated_patient_subsets": 320,
+  "tp_ceiling": 8,
+  "per_patient_tp_ceiling": {
+    "L067": 1,
+    "L096": 1,
+    "L109": 0,
+    "L143": 1,
+    "L192": 1,
+    "L286": 1,
+    "L291": 1,
+    "L310": 1,
+    "L333": 0,
+    "L506": 1
+  },
+  "full_candidate_hits": [
+    "L067_1",
+    "L096_1",
+    "L143_1",
+    "L192_4",
+    "L286_1",
+    "L291_1",
+    "L310_1",
+    "L506_1"
+  ],
+  "with_any_eligible_candidate": [
+    "L067_1",
+    "L096_1",
+    "L143_1",
+    "L192_4",
+    "L286_1",
+    "L291_1",
+    "L291_3",
+    "L310_1",
+    "L506_1"
+  ],
+  "cyst_eligible_points": {
+    "L067_4": [],
+    "L067_5": [],
+    "L143_2": []
+  },
+  "original_baseline_at_exact_fp": {
+    "10": {
+      "threshold": 0.57021164894104,
+      "calls": 16,
+      "tp": 6,
+      "fp": 10,
+      "fn": 25,
+      "fp_per_scan": 1.0,
+      "sensitivity": 0.1935483870967742,
+      "precision": 0.375,
+      "hits": "L067_1|L096_1|L143_1|L286_1|L310_1|L506_1"
+    },
+    "5": {
+      "threshold": 0.7784809470176697,
+      "calls": 11,
+      "tp": 6,
+      "fp": 5,
+      "fn": 25,
+      "fp_per_scan": 0.5,
+      "sensitivity": 0.1935483870967742,
+      "precision": 0.5454545454545454,
+      "hits": "L067_1|L096_1|L143_1|L286_1|L310_1|L506_1"
+    },
+    "20": {
+      "threshold": 0.0768222063779831,
+      "calls": 27,
+      "tp": 7,
+      "fp": 20,
+      "fn": 24,
+      "fp_per_scan": 2.0,
+      "sensitivity": 0.22580645161290322,
+      "precision": 0.25925925925925924,
+      "hits": "L067_1|L096_1|L143_1|L192_4|L286_1|L310_1|L506_1"
+    },
+    "42": {
+      "threshold": 0.0065388246439397335,
+      "calls": 50,
+      "tp": 8,
+      "fp": 42,
+      "fn": 23,
+      "fp_per_scan": 4.2,
+      "sensitivity": 0.25806451612903225,
+      "precision": 0.16,
+      "hits": "L067_1|L096_1|L143_1|L192_4|L286_1|L291_1|L310_1|L506_1"
+    }
+  }
+}

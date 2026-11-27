@@ -1,0 +1,88 @@
+[
+  {
+    "panel": "P01",
+    "alias": "U4",
+    "x": 190.0,
+    "y": 259.0,
+    "radius_mm": 5.5,
+    "planes": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "X": "multi_review",
+    "Y": "multi_strong"
+  },
+  {
+    "panel": "P02",
+    "alias": "U2",
+    "x": 122.0,
+    "y": 282.0,
+    "radius_mm": 6.0,
+    "planes": [
+      -2,
+      -1,
+      0
+    ],
+    "X": "multi_strong",
+    "Y": "multi_review"
+  },
+  {
+    "panel": "P03",
+    "alias": "U2",
+    "x": 239.0,
+    "y": 215.0,
+    "radius_mm": 4.0,
+    "planes": [
+      -2,
+      -1
+    ],
+    "X": "multi_strong",
+    "Y": "multi_review"
+  },
+  {
+    "panel": "P04",
+    "alias": "U3",
+    "x": 120.0,
+    "y": 265.0,
+    "radius_mm": 4.6,
+    "planes": [
+      -1,
+      0,
+      1
+    ],
+    "X": "multi_strong",
+    "Y": "multi_review"
+  },
+  {
+    "panel": "P05",
+    "alias": "U4",
+    "x": 142.0,
+    "y": 256.0,
+    "radius_mm": 3.3,
+    "planes": [
+      -1,
+      0,
+      1
+    ],
+    "X": "multi_review",
+    "Y": "multi_strong"
+  },
+  {
+    "panel": "P06",
+    "alias": "U2",
+    "x": 161.0,
+    "y": 270.0,
+    "radius_mm": 4.5,
+    "planes": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "X": "multi_review",
+    "Y": "multi_strong"
+  }
+]

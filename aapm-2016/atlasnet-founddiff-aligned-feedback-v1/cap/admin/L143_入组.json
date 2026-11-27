@@ -1,0 +1,15 @@
+{
+  "case": "L143",
+  "lesion": "L143_2",
+  "baseline": [
+    "L143_1",
+    "L143_3"
+  ],
+  "local_reference": [
+    "L143_1",
+    "L143_2",
+    "L143_3"
+  ],
+  "eligible": true,
+  "threshold": 0.5754687786102295
+}

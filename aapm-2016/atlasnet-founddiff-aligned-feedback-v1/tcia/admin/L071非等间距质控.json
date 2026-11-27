@@ -1,0 +1,20 @@
+{
+  "low": {
+    "slices": 154,
+    "spacing_counts_mm": {
+      "3.0": 150,
+      "2.95": 2,
+      "3.05": 1
+    },
+    "misstep": []
+  },
+  "routine": {
+    "slices": 154,
+    "spacing_counts_mm": {
+      "3.0": 150,
+      "2.95": 2,
+      "3.05": 1
+    },
+    "misstep": []
+  }
+}

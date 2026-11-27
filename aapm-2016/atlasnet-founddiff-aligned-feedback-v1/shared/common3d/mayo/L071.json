@@ -1,0 +1,84 @@
+{
+  "case": "L071",
+  "points": [
+    {
+      "lesion": "L071_1",
+      "xyz": [
+        56.89641905413342,
+        87.43977651383234,
+        79.82716049382717
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 3.523699609375,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L071_2",
+      "xyz": [
+        92.5357245168903,
+        27.75412108421748,
+        85.85185185185185
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.80121875,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L071_3",
+      "xyz": [
+        36.03747409401953,
+        81.88824484821346,
+        73.80246913580247
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L071_4",
+      "xyz": [
+        48.49918519157481,
+        82.48384461530058,
+        72.2962962962963
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.4,
+      "diagnosis": "Cancer (metastasis)"
+    },
+    {
+      "lesion": "L071_5",
+      "xyz": [
+        78.41083398839206,
+        25.348822394454974,
+        79.82716049382717
+      ],
+      "is_metastasis": false,
+      "center_radius_mm": 2.9924253906250002,
+      "diagnosis": "Focal Fat/ focal fatty sparing"
+    },
+    {
+      "lesion": "L071_6",
+      "xyz": [
+        63.744869459005855,
+        33.99704152012206,
+        81.33333333333333
+      ],
+      "is_metastasis": true,
+      "center_radius_mm": 2.449596875,
+      "diagnosis": "Cancer (metastasis)"
+    }
+  ],
+  "unknown_or_ambiguous_excluded": [],
+  "sha256": "5350740670279154254314b054499ae51d549e9d807567b7e038a0e5cf1709bd",
+  "output_variants": [
+    "low",
+    "founddiff",
+    "fidelity"
+  ],
+  "unlabeled_tumor_evidence_ignored": true,
+  "source_sha256": {
+    "low": "06c1019099f58ce63ae291d93aa4bb7e289b4211ff44f8b656a7e0b5e1d581bf",
+    "founddiff": "5cbf65cfabc28c7b9518703eca2144b77598c6f3597786c03b6bd2aec17feec0",
+    "fidelity": "46648244c476e1fabacb658823327e85479227bd3359bb0f58cf02518824cd06"
+  }
+}

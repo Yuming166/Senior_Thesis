@@ -1,0 +1,5 @@
+﻿arm,draw,n,qc_pass,hits,lost,fp_raw,fp,fp_new_locations
+direct,1,4,4,0,0,1,2,1
+direct,2,4,4,0,0,1,2,2
+guided,1,4,4,0,0,1,1,1
+guided,2,4,4,0,0,1,1,0

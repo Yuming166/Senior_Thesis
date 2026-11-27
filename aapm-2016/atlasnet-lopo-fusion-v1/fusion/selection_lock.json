@@ -1,0 +1,14 @@
+{
+  "status": "Locked before score files or reference files were opened for this fusion task.",
+  "formula": "(1-w)*raw_baseline_score + w*raw_head_score",
+  "scale": "original unit interval scores, no recalibration or interpretation as disease probabilities",
+  "weights": "integer k from 0 through 20 inclusive divided by 20",
+  "inputs_per_outer_fold": "nine training patients' nested out-of-fold predictions, five sealed candidates per patient, and only those nine training reference shards",
+  "selection_primary": "maximize matched distinct references under at most 9 unmatched detections",
+  "selection_secondary": "maximize the sum of the maximum matched references under budgets of 5 and 18 unmatched detections",
+  "selection_last": "choose the smallest w",
+  "calibration": "one inclusive common threshold across all training patients; whole tied groups; no interpolation; include empty calls; among feasible thresholds maximize matched references, then maximize unmatched detections through the 9-detection budget, then choose the highest threshold",
+  "baseline_calibration": "same threshold rule on raw baseline scores",
+  "matching": "use prior frozen one-to-one geometric matching rules, independently per patient at each threshold",
+  "application": "record decisions for all ten folds, then join held-out candidates to previous sealed predictions by patient and candidate ID and apply fold-specific weights and cutoffs without reading held-out reference labels"
+}

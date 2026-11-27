@@ -1,0 +1,13 @@
+﻿alias,target,arm,valid_candidates,target_recoverable,number_recovered,target_recoverable_at_no_extra_fp_and_keep_raw,oracle_best,oracle_hit,oracle_lost_ids,oracle_fp,oracle_fp_delta
+M01,L291_4,direct,2,0,0,0,direct1,0,,0,0
+M01,L291_4,guided,2,0,0,0,guided1,0,,0,0
+M01,L291_4,pooled,4,0,0,0,direct1,0,,0,0
+M02,L506_2,direct,2,0,0,0,direct1,0,,1,0
+M02,L506_2,guided,2,0,0,0,guided1,0,,0,-1
+M02,L506_2,pooled,4,0,0,0,guided1,0,,0,-1
+M03,L291_5,direct,2,0,0,0,direct1,0,,1,1
+M03,L291_5,guided,2,0,0,0,guided2,0,,0,0
+M03,L291_5,pooled,4,0,0,0,guided2,0,,0,0
+M04,L291_3,direct,2,0,0,0,direct1,0,,0,0
+M04,L291_3,guided,2,0,0,0,guided1,0,,0,0
+M04,L291_3,pooled,4,0,0,0,direct1,0,,0,0

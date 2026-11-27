@@ -1,0 +1,5 @@
+{
+  "integer_threshold_comparisons": 270,
+  "independent_reference": "scipy.ndimage.label, 26-neighbour, two signs and excluded voxels",
+  "threshold_connected_sets_match": true
+}

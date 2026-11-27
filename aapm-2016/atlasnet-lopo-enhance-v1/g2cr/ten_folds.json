@@ -1,0 +1,179 @@
+{
+  "declared_at_utc": "2026-11-21T09:11:16.483087+00:00",
+  "folds": [
+    {
+      "held_out": "L067",
+      "protocol_sha256": "66aeeeec0e938c6f58b7f1a23d4d38bf6f84d16661ea46fb8145d6befaca4a0b",
+      "steps": 27000,
+      "train_patients": [
+        "L096",
+        "L109",
+        "L143",
+        "L192",
+        "L286",
+        "L291",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2154
+    },
+    {
+      "held_out": "L096",
+      "protocol_sha256": "575e19534c9bcb12701d24b1e9569e815b96198daa332122668ca63790cfaaaa",
+      "steps": 25600,
+      "train_patients": [
+        "L067",
+        "L109",
+        "L143",
+        "L192",
+        "L286",
+        "L291",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2048
+    },
+    {
+      "held_out": "L109",
+      "protocol_sha256": "5d795f7adb03abcbff3cf4e47144756be072823a5d6298b5c411ed59376f6cbc",
+      "steps": 28200,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L143",
+        "L192",
+        "L286",
+        "L291",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2250
+    },
+    {
+      "held_out": "L143",
+      "protocol_sha256": "c5d77b00df9090603b1b36a0fc5a523a04f66b87dafb025748987c697840b7f7",
+      "steps": 26800,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L192",
+        "L286",
+        "L291",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2144
+    },
+    {
+      "held_out": "L192",
+      "protocol_sha256": "90c4b5f3894be69c9479b35bdb111d4df88082fbfcfc6f57f3a119a02f211020",
+      "steps": 26800,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L143",
+        "L286",
+        "L291",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2138
+    },
+    {
+      "held_out": "L286",
+      "protocol_sha256": "03b6c90c0c3e8cf204b0d35b387875378434986fa3f65c92b11d84be93492899",
+      "steps": 27200,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L143",
+        "L192",
+        "L291",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2168
+    },
+    {
+      "held_out": "L291",
+      "protocol_sha256": "1b6e7a80d6eea8d344875efb370e1c409b29b8a957e36cdf3a26ad7890956369",
+      "steps": 25600,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L143",
+        "L192",
+        "L286",
+        "L310",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2035
+    },
+    {
+      "held_out": "L310",
+      "protocol_sha256": "15b319c914e75257db087c0230cafeb2735eb2cdfb8618e90ef9722c8526f65f",
+      "steps": 27200,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L143",
+        "L192",
+        "L286",
+        "L291",
+        "L333",
+        "L506"
+      ],
+      "train_slices": 2164
+    },
+    {
+      "held_out": "L333",
+      "protocol_sha256": "f87016ba013c0df0b4044ebdb420e0c6dcdeaf7be123e03e584d34762d7ddabd",
+      "steps": 26800,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L143",
+        "L192",
+        "L286",
+        "L291",
+        "L310",
+        "L506"
+      ],
+      "train_slices": 2134
+    },
+    {
+      "held_out": "L506",
+      "protocol_sha256": "2183f3812b5cf5a39019d09b0c5b1fdf80738be95dc9c42045015c4b2999db7d",
+      "steps": 27200,
+      "train_patients": [
+        "L067",
+        "L096",
+        "L109",
+        "L143",
+        "L192",
+        "L286",
+        "L291",
+        "L310",
+        "L333"
+      ],
+      "train_slices": 2167
+    }
+  ],
+  "max_concurrent_folds": 2,
+  "paper": "https://papers.miccai.org/miccai-2024/paper/3737_paper.pdf",
+  "source_commit": "a9973e0eb37f98f7084c310539f774390b892ab8",
+  "total_steps": 268400
+}

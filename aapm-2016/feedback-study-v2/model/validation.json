@@ -1,0 +1,19 @@
+{
+ "held_out_patients": 10,
+ "tissue_patches": 640,
+ "lesion_marks": 31,
+ "parameters_previous": 8341,
+ "parameters_v2": 86810,
+ "soft_tissue__raw": 22.7335,
+ "soft_tissue__first_gen": 15.0123,
+ "soft_tissue__larger_gen": 13.4943,
+ "soft_tissue__number_better_v2_than_v1": 10,
+ "lesion_contrast__raw": 6.0,
+ "lesion_contrast__first_gen": 3.7363,
+ "lesion_contrast__larger_gen": 6.6502,
+ "lesion_contrast__number_better_v2_than_v1": 10,
+ "pilot_site__raw": 29.0158,
+ "pilot_site__first_gen": 15.7077,
+ "pilot_site__larger_gen": 14.5753,
+ "pilot_site__number_better_v2_than_v1": 10
+}

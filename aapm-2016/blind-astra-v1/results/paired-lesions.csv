@@ -1,0 +1,32 @@
+case,lesion,diagnosis,sol,astra,pattern,sol_candidate,astra_candidate,astra_nearest_xy_mm,astra_nearest_z_mm
+L067,L067_1,Hemangioma,1,1,both,S05_001_034.1,S05_001_034.1,1.48,2.0
+L067,L067_2,Hemangioma,0,0,neither,,,28.14,92.0
+L067,L067_3,Post op/Post RFA defect,0,0,neither,,,75.89,44.0
+L067,L067_4,Benign cyst,0,0,neither,,,35.2,46.0
+L067,L067_5,Benign cyst,0,0,neither,,,50.21,22.0
+L096,L096_1,Cancer (metastasis),1,1,both,S10_103_136.1,S10_103_136.1,2.68,6.0
+L096,L096_2,Cancer (metastasis),0,0,neither,,,56.57,4.0
+L096,L096_3,Hemangioma,0,0,neither,,,35.01,12.0
+L096,L096_4,Cancer (metastasis),0,0,neither,,,37.63,24.0
+L096,L096_5,Vascular - Perfusion defect,0,0,neither,,,76.3,42.0
+L143,L143_1,Cancer (metastasis),1,1,both,S09_103_136.1,S09_103_136.1,1.83,0.0
+L143,L143_2,Benign cyst,0,0,neither,,,76.45,0.0
+L143,L143_3,Cancer (metastasis),1,1,both,S09_103_136.2,S09_103_136.2,1.16,2.0
+L143,L143_4,Cancer (metastasis),0,0,neither,,,32.25,62.0
+L192,L192_1,Cancer (metastasis),0,0,neither,,,48.55,36.0
+L192,L192_2,Cancer (metastasis),0,0,neither,,,33.65,8.0
+L192,L192_3,Cancer (metastasis),0,0,neither,,,65.78,46.0
+L192,L192_4,Cancer (metastasis),0,1,astra_only,,S07_069_102.1,1.41,0.0
+L192,L192_5,Cancer (metastasis),0,0,neither,,,55.76,0.0
+L286,L286_1,Cancer (metastasis),0,1,astra_only,,S06_001_034.1,0.94,0.0
+L291,L291_1,Cancer (metastasis),0,0,neither,,,77.14,92.0
+L291,L291_2,Cancer (metastasis),0,0,neither,,,26.23,84.0
+L291,L291_3,Cancer (metastasis),0,0,neither,,,78.75,80.0
+L291,L291_4,Cancer (metastasis),0,0,neither,,,13.44,28.0
+L291,L291_5,Cancer (metastasis),0,0,neither,,,52.34,12.0
+L291,L291_6,Focal fat/focal fatty sparing,0,0,neither,,,34.0,40.0
+L291,L291_7,Focal fat/focal fatty sparing,0,0,neither,,,20.79,2.0
+L291,L291_8,Focal fat/focal fatty sparing,0,0,neither,,,46.17,34.0
+L310,L310_1,Cancer (metastasis),1,1,both,S04_001_034.1,S04_001_034.1,2.23,2.0
+L506,L506_1,Cancer (metastasis),1,1,both,S02_001_034.1,S02_001_034.1,1.05,4.0
+L506,L506_2,Cancer (metastasis),0,0,neither,,,38.21,18.0

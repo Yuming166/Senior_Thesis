@@ -1,0 +1,20 @@
+{
+  "frozen_sha256": "0f15ccd99db90f4bb822f78c3d394b80006e09cd01298b5c98edc8c21600f450",
+  "reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14",
+  "scoring_rule_sha256": "3b2af0758a93d10265ad60d6395cc6fa0203ee2dd470ef82e4ce9b63cacbbc6c",
+  "threshold": 0.5754687786102295,
+  "targets": [
+    "L192_3",
+    "L291_3",
+    "L291_4",
+    "L291_5",
+    "L506_2"
+  ],
+  "treatments": 5,
+  "matched_targets": 4,
+  "tables": {
+    "逐目标四层对照.csv": "9ff61d69b5c13b2e828693f71ee8251a853fa55b2aab3609f9bd59d9609076c8",
+    "整卷逐灶对照.csv": "58b2b9519484ae70f05034898d829635072cf7d9a7436e30e9e9cb80f5d2bad8",
+    "所有固定候选.csv": "19f19991148d0185cbfb08c846f85ea1f389f35d7883f96e9b9c05e65ea7493a"
+  }
+}

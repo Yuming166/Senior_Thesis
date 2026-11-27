@@ -1,0 +1,157 @@
+﻿target,case,arm,lesion,reference_type,reference_key_instance,is_target,hit,matched_candidate,matched_3d_error_mm,eligible_top5_rank,eligible_top5_score,alias
+L291_4,L291,raw,L291_1,Cancer (metastasis),118,0,0,,,3,0.01342825498431921,M01
+L291_4,L291,raw,L291_2,Cancer (metastasis),122,0,0,,,,,M01
+L291_4,L291,raw,L291_3,Cancer (metastasis),124,0,0,,,3,0.01342825498431921,M01
+L291_4,L291,raw,L291_4,Cancer (metastasis),150,1,0,,,,,M01
+L291_4,L291,raw,L291_5,Cancer (metastasis),183,0,0,,,,,M01
+L291_4,L291,raw,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M01
+L291_4,L291,raw,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M01
+L291_4,L291,raw,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M01
+L291_4,L291,routine,L291_1,Cancer (metastasis),118,0,0,,,2,0.9995986819267273,M01
+L291_4,L291,routine,L291_2,Cancer (metastasis),122,0,0,,,,,M01
+L291_4,L291,routine,L291_3,Cancer (metastasis),124,0,1,L291-H0002,4.33879,2,0.9995986819267273,M01
+L291_4,L291,routine,L291_4,Cancer (metastasis),150,1,1,L291-H0003,4.57995,3,0.9984269142150879,M01
+L291_4,L291,routine,L291_5,Cancer (metastasis),183,0,1,L291-H0001,2.82644,1,0.9996273517608643,M01
+L291_4,L291,routine,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M01
+L291_4,L291,routine,L291_7,Focal fat/focal fatty sparing,165,0,0,,,5,0.04569203034043312,M01
+L291_4,L291,routine,L291_8,Focal fat/focal fatty sparing,147,0,0,,,4,0.0572819747030735,M01
+L291_4,L291,direct1,L291_1,Cancer (metastasis),118,0,0,,,5,0.011869121342897415,M01
+L291_4,L291,direct1,L291_2,Cancer (metastasis),122,0,0,,,,,M01
+L291_4,L291,direct1,L291_3,Cancer (metastasis),124,0,0,,,5,0.011869121342897415,M01
+L291_4,L291,direct1,L291_4,Cancer (metastasis),150,1,0,,,,,M01
+L291_4,L291,direct1,L291_5,Cancer (metastasis),183,0,0,,,,,M01
+L291_4,L291,direct1,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M01
+L291_4,L291,direct1,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M01
+L291_4,L291,direct1,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M01
+L291_4,L291,direct2,L291_1,Cancer (metastasis),118,0,0,,,,,M01
+L291_4,L291,direct2,L291_2,Cancer (metastasis),122,0,0,,,,,M01
+L291_4,L291,direct2,L291_3,Cancer (metastasis),124,0,0,,,,,M01
+L291_4,L291,direct2,L291_4,Cancer (metastasis),150,1,0,,,,,M01
+L291_4,L291,direct2,L291_5,Cancer (metastasis),183,0,0,,,,,M01
+L291_4,L291,direct2,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M01
+L291_4,L291,direct2,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M01
+L291_4,L291,direct2,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M01
+L291_4,L291,guided1,L291_1,Cancer (metastasis),118,0,0,,,,,M01
+L291_4,L291,guided1,L291_2,Cancer (metastasis),122,0,0,,,,,M01
+L291_4,L291,guided1,L291_3,Cancer (metastasis),124,0,0,,,,,M01
+L291_4,L291,guided1,L291_4,Cancer (metastasis),150,1,0,,,1,0.18742996454238892,M01
+L291_4,L291,guided1,L291_5,Cancer (metastasis),183,0,0,,,,,M01
+L291_4,L291,guided1,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M01
+L291_4,L291,guided1,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M01
+L291_4,L291,guided1,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M01
+L291_4,L291,guided2,L291_1,Cancer (metastasis),118,0,0,,,,,M01
+L291_4,L291,guided2,L291_2,Cancer (metastasis),122,0,0,,,,,M01
+L291_4,L291,guided2,L291_3,Cancer (metastasis),124,0,0,,,,,M01
+L291_4,L291,guided2,L291_4,Cancer (metastasis),150,1,0,,,,,M01
+L291_4,L291,guided2,L291_5,Cancer (metastasis),183,0,0,,,,,M01
+L291_4,L291,guided2,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M01
+L291_4,L291,guided2,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M01
+L291_4,L291,guided2,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M01
+L506_2,L506,raw,L506_1,Cancer (metastasis),36,0,1,L506-H0001,4.61008,1,0.8975157737731934,M02
+L506_2,L506,raw,L506_2,Cancer (metastasis),43,1,0,,,,,M02
+L506_2,L506,routine,L506_1,Cancer (metastasis),36,0,1,L506-H0001,4.94996,1,0.9998089671134949,M02
+L506_2,L506,routine,L506_2,Cancer (metastasis),43,1,1,L506-H0003,4.37135,3,0.6619228720664978,M02
+L506_2,L506,direct1,L506_1,Cancer (metastasis),36,0,1,L506-H0001,4.47285,1,0.8975157737731934,M02
+L506_2,L506,direct1,L506_2,Cancer (metastasis),43,1,0,,,,,M02
+L506_2,L506,direct2,L506_1,Cancer (metastasis),36,0,1,L506-H0001,4.42434,1,0.9039745330810547,M02
+L506_2,L506,direct2,L506_2,Cancer (metastasis),43,1,0,,,,,M02
+L506_2,L506,guided1,L506_1,Cancer (metastasis),36,0,1,L506-H0001,4.52928,1,0.8958876132965088,M02
+L506_2,L506,guided1,L506_2,Cancer (metastasis),43,1,0,,,,,M02
+L506_2,L506,guided2,L506_1,Cancer (metastasis),36,0,1,L506-H0001,4.61008,1,0.8966140151023865,M02
+L506_2,L506,guided2,L506_2,Cancer (metastasis),43,1,0,,,,,M02
+L291_5,L291,raw,L291_1,Cancer (metastasis),118,0,0,,,3,0.01342825498431921,M03
+L291_5,L291,raw,L291_2,Cancer (metastasis),122,0,0,,,,,M03
+L291_5,L291,raw,L291_3,Cancer (metastasis),124,0,0,,,3,0.01342825498431921,M03
+L291_5,L291,raw,L291_4,Cancer (metastasis),150,0,0,,,,,M03
+L291_5,L291,raw,L291_5,Cancer (metastasis),183,1,0,,,,,M03
+L291_5,L291,raw,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M03
+L291_5,L291,raw,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M03
+L291_5,L291,raw,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M03
+L291_5,L291,routine,L291_1,Cancer (metastasis),118,0,0,,,2,0.9995986819267273,M03
+L291_5,L291,routine,L291_2,Cancer (metastasis),122,0,0,,,,,M03
+L291_5,L291,routine,L291_3,Cancer (metastasis),124,0,1,L291-H0002,4.33879,2,0.9995986819267273,M03
+L291_5,L291,routine,L291_4,Cancer (metastasis),150,0,1,L291-H0003,4.57995,3,0.9984269142150879,M03
+L291_5,L291,routine,L291_5,Cancer (metastasis),183,1,1,L291-H0001,2.82644,1,0.9996273517608643,M03
+L291_5,L291,routine,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M03
+L291_5,L291,routine,L291_7,Focal fat/focal fatty sparing,165,0,0,,,5,0.04569203034043312,M03
+L291_5,L291,routine,L291_8,Focal fat/focal fatty sparing,147,0,0,,,4,0.0572819747030735,M03
+L291_5,L291,direct1,L291_1,Cancer (metastasis),118,0,0,,,4,0.01342825498431921,M03
+L291_5,L291,direct1,L291_2,Cancer (metastasis),122,0,0,,,,,M03
+L291_5,L291,direct1,L291_3,Cancer (metastasis),124,0,0,,,4,0.01342825498431921,M03
+L291_5,L291,direct1,L291_4,Cancer (metastasis),150,0,0,,,,,M03
+L291_5,L291,direct1,L291_5,Cancer (metastasis),183,1,0,,,,,M03
+L291_5,L291,direct1,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M03
+L291_5,L291,direct1,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M03
+L291_5,L291,direct1,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M03
+L291_5,L291,direct2,L291_1,Cancer (metastasis),118,0,0,,,3,0.01342825498431921,M03
+L291_5,L291,direct2,L291_2,Cancer (metastasis),122,0,0,,,,,M03
+L291_5,L291,direct2,L291_3,Cancer (metastasis),124,0,0,,,3,0.01342825498431921,M03
+L291_5,L291,direct2,L291_4,Cancer (metastasis),150,0,0,,,,,M03
+L291_5,L291,direct2,L291_5,Cancer (metastasis),183,1,0,,,,,M03
+L291_5,L291,direct2,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M03
+L291_5,L291,direct2,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M03
+L291_5,L291,direct2,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M03
+L291_5,L291,guided1,L291_1,Cancer (metastasis),118,0,0,,,3,0.01342825498431921,M03
+L291_5,L291,guided1,L291_2,Cancer (metastasis),122,0,0,,,,,M03
+L291_5,L291,guided1,L291_3,Cancer (metastasis),124,0,0,,,3,0.01342825498431921,M03
+L291_5,L291,guided1,L291_4,Cancer (metastasis),150,0,0,,,,,M03
+L291_5,L291,guided1,L291_5,Cancer (metastasis),183,1,0,,,,,M03
+L291_5,L291,guided1,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M03
+L291_5,L291,guided1,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M03
+L291_5,L291,guided1,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M03
+L291_5,L291,guided2,L291_1,Cancer (metastasis),118,0,0,,,4,0.01342825498431921,M03
+L291_5,L291,guided2,L291_2,Cancer (metastasis),122,0,0,,,,,M03
+L291_5,L291,guided2,L291_3,Cancer (metastasis),124,0,0,,,4,0.01342825498431921,M03
+L291_5,L291,guided2,L291_4,Cancer (metastasis),150,0,0,,,,,M03
+L291_5,L291,guided2,L291_5,Cancer (metastasis),183,1,0,,,,,M03
+L291_5,L291,guided2,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M03
+L291_5,L291,guided2,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M03
+L291_5,L291,guided2,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M03
+L291_3,L291,raw,L291_1,Cancer (metastasis),118,0,0,,,3,0.01342825498431921,M04
+L291_3,L291,raw,L291_2,Cancer (metastasis),122,0,0,,,,,M04
+L291_3,L291,raw,L291_3,Cancer (metastasis),124,1,0,,,3,0.01342825498431921,M04
+L291_3,L291,raw,L291_4,Cancer (metastasis),150,0,0,,,,,M04
+L291_3,L291,raw,L291_5,Cancer (metastasis),183,0,0,,,,,M04
+L291_3,L291,raw,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M04
+L291_3,L291,raw,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M04
+L291_3,L291,raw,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M04
+L291_3,L291,routine,L291_1,Cancer (metastasis),118,0,0,,,2,0.9995986819267273,M04
+L291_3,L291,routine,L291_2,Cancer (metastasis),122,0,0,,,,,M04
+L291_3,L291,routine,L291_3,Cancer (metastasis),124,1,1,L291-H0002,4.33879,2,0.9995986819267273,M04
+L291_3,L291,routine,L291_4,Cancer (metastasis),150,0,1,L291-H0003,4.57995,3,0.9984269142150879,M04
+L291_3,L291,routine,L291_5,Cancer (metastasis),183,0,1,L291-H0001,2.82644,1,0.9996273517608643,M04
+L291_3,L291,routine,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M04
+L291_3,L291,routine,L291_7,Focal fat/focal fatty sparing,165,0,0,,,5,0.04569203034043312,M04
+L291_3,L291,routine,L291_8,Focal fat/focal fatty sparing,147,0,0,,,4,0.0572819747030735,M04
+L291_3,L291,direct1,L291_1,Cancer (metastasis),118,0,0,,,,,M04
+L291_3,L291,direct1,L291_2,Cancer (metastasis),122,0,0,,,,,M04
+L291_3,L291,direct1,L291_3,Cancer (metastasis),124,1,0,,,,,M04
+L291_3,L291,direct1,L291_4,Cancer (metastasis),150,0,0,,,,,M04
+L291_3,L291,direct1,L291_5,Cancer (metastasis),183,0,0,,,,,M04
+L291_3,L291,direct1,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M04
+L291_3,L291,direct1,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M04
+L291_3,L291,direct1,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M04
+L291_3,L291,direct2,L291_1,Cancer (metastasis),118,0,0,,,,,M04
+L291_3,L291,direct2,L291_2,Cancer (metastasis),122,0,0,,,,,M04
+L291_3,L291,direct2,L291_3,Cancer (metastasis),124,1,0,,,,,M04
+L291_3,L291,direct2,L291_4,Cancer (metastasis),150,0,0,,,,,M04
+L291_3,L291,direct2,L291_5,Cancer (metastasis),183,0,0,,,,,M04
+L291_3,L291,direct2,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M04
+L291_3,L291,direct2,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M04
+L291_3,L291,direct2,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M04
+L291_3,L291,guided1,L291_1,Cancer (metastasis),118,0,0,,,,,M04
+L291_3,L291,guided1,L291_2,Cancer (metastasis),122,0,0,,,,,M04
+L291_3,L291,guided1,L291_3,Cancer (metastasis),124,1,0,,,,,M04
+L291_3,L291,guided1,L291_4,Cancer (metastasis),150,0,0,,,,,M04
+L291_3,L291,guided1,L291_5,Cancer (metastasis),183,0,0,,,,,M04
+L291_3,L291,guided1,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M04
+L291_3,L291,guided1,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M04
+L291_3,L291,guided1,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M04
+L291_3,L291,guided2,L291_1,Cancer (metastasis),118,0,0,,,,,M04
+L291_3,L291,guided2,L291_2,Cancer (metastasis),122,0,0,,,,,M04
+L291_3,L291,guided2,L291_3,Cancer (metastasis),124,1,0,,,,,M04
+L291_3,L291,guided2,L291_4,Cancer (metastasis),150,0,0,,,,,M04
+L291_3,L291,guided2,L291_5,Cancer (metastasis),183,0,0,,,,,M04
+L291_3,L291,guided2,L291_6,Focal fat/focal fatty sparing,144,0,0,,,,,M04
+L291_3,L291,guided2,L291_7,Focal fat/focal fatty sparing,165,0,0,,,,,M04
+L291_3,L291,guided2,L291_8,Focal fat/focal fatty sparing,147,0,0,,,,,M04

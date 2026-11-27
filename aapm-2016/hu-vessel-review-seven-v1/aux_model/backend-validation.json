@@ -1,0 +1,45 @@
+{
+  "chainer": "7.8.1",
+  "torch": "2.8.0+cu128",
+  "numpy": "2.5.5",
+  "details": {
+    "synthetic": {
+      "first_conv": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0
+      },
+      "first_bn_relu": {
+        "max_abs": 3.814697265625e-06,
+        "mean_abs": 1.4350953847497294e-07
+      },
+      "deconv1": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0
+      },
+      "softmax": {
+        "max_abs": 1.1324882507324219e-06,
+        "mean_abs": 5.826495552696542e-08
+      },
+      "decision_mismatches": 0
+    },
+    "organ_centroid_patch_no_labels": {
+      "first_conv": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0
+      },
+      "first_bn_relu": {
+        "max_abs": 3.814697265625e-06,
+        "mean_abs": 8.954433639019044e-08
+      },
+      "deconv1": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0
+      },
+      "softmax": {
+        "max_abs": 1.0728836059570312e-06,
+        "mean_abs": 6.394522245045664e-08
+      },
+      "decision_mismatches": 0
+    }
+  }
+}

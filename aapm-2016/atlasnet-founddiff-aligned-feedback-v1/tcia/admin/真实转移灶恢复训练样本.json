@@ -1,0 +1,82 @@
+[
+  {
+    "case": "L229",
+    "lesion": "L229_1",
+    "split": "train",
+    "source_low": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/low.nii",
+    "background": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/founddiff.nii",
+    "scoped_teacher": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/scope-L229_1.nii",
+    "full_reference": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/routine.nii",
+    "native_center_xyz": [
+      158.38302195553382,
+      317.18078706416844,
+      115
+    ],
+    "native_routine_dicom_instance": 21,
+    "native_z_mm": -122.5,
+    "clinical_radius_pixels": 10.8,
+    "support_xyz": [
+      [
+        132,
+        184
+      ],
+      [
+        291,
+        343
+      ],
+      [
+        114,
+        117
+      ]
+    ],
+    "detector_operating_threshold": 0.5754687786102295,
+    "known_location_reference_check_only": true,
+    "old_hits_preserved": true,
+    "hashes": {
+      "low.nii": "13a432537242cf949b66a0eb600e3873d5399130d1a114c59f4bcc6b5e2b0b41",
+      "founddiff.nii": "8839799f788229b17f33e1423659bc91b15e06676fd24bc843eb67271bd4ecad",
+      "scope-L229_1.nii": "637b00c1e59feeb62577cf5ad48b7e901b1063655089b18049eeaba90d6ee481",
+      "routine.nii": "70ea00dc0934fe7305295b6e920437fe84690ac48cabfe7feaf01e10b5612334"
+    }
+  },
+  {
+    "case": "L229",
+    "lesion": "L229_3",
+    "split": "train",
+    "source_low": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/low.nii",
+    "background": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/founddiff.nii",
+    "scoped_teacher": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/scope.nii",
+    "full_reference": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-aligned-feedback-v1/tcia/data/pilot/L229/routine.nii",
+    "native_center_xyz": [
+      237.15588784438702,
+      173.9102523268232,
+      102
+    ],
+    "native_routine_dicom_instance": 34,
+    "native_z_mm": -161.5,
+    "clinical_radius_pixels": 5.5,
+    "support_xyz": [
+      [
+        211,
+        263
+      ],
+      [
+        148,
+        200
+      ],
+      [
+        101,
+        104
+      ]
+    ],
+    "detector_operating_threshold": 0.5754687786102295,
+    "known_location_reference_check_only": true,
+    "old_hits_preserved": true,
+    "hashes": {
+      "low.nii": "13a432537242cf949b66a0eb600e3873d5399130d1a114c59f4bcc6b5e2b0b41",
+      "founddiff.nii": "8839799f788229b17f33e1423659bc91b15e06676fd24bc843eb67271bd4ecad",
+      "scope.nii": "b265bb6cd4bc5004d90f747cc39c41678dfc0458f071fcc086d4dc3483bb21c9",
+      "routine.nii": "70ea00dc0934fe7305295b6e920437fe84690ac48cabfe7feaf01e10b5612334"
+    }
+  }
+]

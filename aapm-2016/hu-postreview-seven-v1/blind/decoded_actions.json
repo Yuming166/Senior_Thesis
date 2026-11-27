@@ -1,0 +1,154 @@
+{
+  "decision_sha256": "7df0d32a21be7306294496467c8d3bec19af731a04c0eb80049162bd6b791226",
+  "observations_sha256": "a515049ae50f03e52e9cb0feb8f9554813f1a54c19aa0f3c52ba051a90a7a3ec",
+  "cases": {
+    "L067": [
+      {
+        "id": "L067_4",
+        "place": "target",
+        "action": "new",
+        "anon_id": "3B24FEF6",
+        "previous_action": "new",
+        "pending_letter": "A",
+        "choice_letter": "A",
+        "retained": true
+      },
+      {
+        "id": "L067_4",
+        "place": "sham",
+        "action": "new",
+        "anon_id": "B2EE09C1",
+        "previous_action": "base",
+        "pending_letter": "C",
+        "choice_letter": "A",
+        "retained": false
+      },
+      {
+        "id": "L067_5",
+        "place": "target",
+        "action": "new",
+        "anon_id": "4FC1F099",
+        "previous_action": "new",
+        "pending_letter": "C",
+        "choice_letter": "C",
+        "retained": true
+      },
+      {
+        "id": "L067_5",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "FC98D95B",
+        "previous_action": "old",
+        "pending_letter": "C",
+        "choice_letter": "C",
+        "retained": true
+      }
+    ],
+    "L096": [
+      {
+        "id": "L096_3",
+        "place": "target",
+        "action": "old",
+        "anon_id": "B76C453D",
+        "previous_action": "old",
+        "pending_letter": "B",
+        "choice_letter": "B",
+        "retained": true
+      },
+      {
+        "id": "L096_3",
+        "place": "sham",
+        "action": "base",
+        "anon_id": "AC589473",
+        "previous_action": "base",
+        "pending_letter": "A",
+        "choice_letter": "A",
+        "retained": true
+      }
+    ],
+    "L143": [
+      {
+        "id": "L143_4",
+        "place": "target",
+        "action": "new",
+        "anon_id": "1D8FAA0F",
+        "previous_action": "old",
+        "pending_letter": "C",
+        "choice_letter": "A",
+        "retained": false
+      },
+      {
+        "id": "L143_4",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "D8E3AE35",
+        "previous_action": "old",
+        "pending_letter": "B",
+        "choice_letter": "B",
+        "retained": true
+      }
+    ],
+    "L291": [
+      {
+        "id": "L291_3",
+        "place": "target",
+        "action": "new",
+        "anon_id": "F3A8139E",
+        "previous_action": "new",
+        "pending_letter": "C",
+        "choice_letter": "C",
+        "retained": true
+      },
+      {
+        "id": "L291_3",
+        "place": "sham",
+        "action": "base",
+        "anon_id": "7E3AD556",
+        "previous_action": "base",
+        "pending_letter": "B",
+        "choice_letter": "B",
+        "retained": true
+      },
+      {
+        "id": "L291_5",
+        "place": "target",
+        "action": "new",
+        "anon_id": "88189E70",
+        "previous_action": "base",
+        "pending_letter": "C",
+        "choice_letter": "A",
+        "retained": false
+      },
+      {
+        "id": "L291_5",
+        "place": "sham",
+        "action": "new",
+        "anon_id": "F86E00B1",
+        "previous_action": "old",
+        "pending_letter": "B",
+        "choice_letter": "C",
+        "retained": false
+      },
+      {
+        "id": "L291_8",
+        "place": "target",
+        "action": "new",
+        "anon_id": "593A7CB2",
+        "previous_action": "old",
+        "pending_letter": "B",
+        "choice_letter": "A",
+        "retained": false
+      },
+      {
+        "id": "L291_8",
+        "place": "sham",
+        "action": "old",
+        "anon_id": "3BBFEDF0",
+        "previous_action": "old",
+        "pending_letter": "B",
+        "choice_letter": "B",
+        "retained": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "decisions": [
+    {
+      "anon_id": "C76B2356",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "同层高点可沿强化血管分支追踪。粗尺度LD的峰间落差仅4.1 HU，五个比例阈值均连通，三版的粗尺度表现彼此近似。首轮支持A/B/C，保留待版C。"
+    },
+    {
+      "anon_id": "F8992630",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "向负层的低端贴近肝缘，粗尺度LD落差仅1.1 HU，三版均为0 HU。图上没有可区别于裂隙的第二局灶。首轮支持A/B/C，保留待版A。"
+    },
+    {
+      "anon_id": "5F14A123",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "同层附近的低端贴近斜行边缘。粗尺度三版落差0.1至0.6 HU，远层的另一假设又位于裁剪末层。首轮支持A/B/C，保留待版B。"
+    },
+    {
+      "anon_id": "76B3B011",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "靠近包膜的亮点缺少独立边界，两个尺度的五档状态在三版中分别一致，单个中心没有选择性丢失。首轮支持A/B/C，保留待版B。"
+    },
+    {
+      "anon_id": "3C11DA89",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "向正层两个亮峰之间有低谷，也可追到弧形外侧亮臂。A在两尺度较早连通，B/C在较高阈值则失去一端，未能确认更换会同时保住端点与分界。首轮支持A/B/C，保留待版B。"
+    },
+    {
+      "anon_id": "FAE80B63",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "远端明显呈长条并通向旁侧间隙。尽管C在90%阈值保住中心低点，35%至80%各版的分离状态相同，仍无法认定两处独立局灶。首轮支持A/B/C，保留待版C。"
+    },
+    {
+      "anon_id": "8CDFB875",
+      "choice": "B",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "向正层的高点与原图管状分支一致，三版的两尺度阈值状态和曲线均近似。首轮支持A/B/C，保留待版B。"
+    },
+    {
+      "anon_id": "905651A1",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "远端无可复认的轮廓，三版的细尺度远端均低于最低阈值12.1 HU。各版中心深浅有差，不能据此判定双结构分界。首轮支持A/B/C，保留待版A。"
+    },
+    {
+      "anon_id": "32E4DAD6",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "近同层的两个低点在粗尺度LD的峰间落差约0.3 HU，各候选均为0 HU。细尺度不同阈值下的失端不足以抵消包膜影响。首轮支持A/B/C，保留待版A。"
+    },
+    {
+      "anon_id": "47537750",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "同层附近两点之间确有斜行暗带，粗尺度却没有稳定鞍部。C的弱端较高，但粗尺度仍与LD一样连通。首轮支持A/B/C，保留待版C。"
+    },
+    {
+      "anon_id": "CAC02412",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "两亮端可解释为邻近血管段，三版的两端曲线、瓶颈强度与阈值状态近乎相同。首轮支持A/B/C，保留待版A。"
+    },
+    {
+      "anon_id": "4A9E3788",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "贴包膜的条形低影和另一远端弱纹理未形成两个明确轮廓。三版远端在两个尺度上均从65%起失端。首轮支持A/B/C，保留待版A。"
+    },
+    {
+      "anon_id": "9BA6AD61",
+      "choice": "A",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "中心附近纹理没有形成可追踪的两个轮廓，也无合格种子、鞍部或两端阈值可供互证。首轮支持A/B/C，保留待版A。"
+    },
+    {
+      "anon_id": "3C36A07C",
+      "choice": "C",
+      "confidence": "low",
+      "reliable_difference": false,
+      "rationale": "局部暗点散在多个弱条纹之间。即使假定为两个局灶，三版在两尺度均从65%起失端，不能择优。首轮支持A/B/C，保留待版C。"
+    }
+  ]
+}

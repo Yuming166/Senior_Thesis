@@ -1,0 +1,41 @@
+{
+  "nominations": 1,
+  "used": {
+    "z": 4,
+    "x": 198,
+    "y": 171,
+    "confidence": 2,
+    "observation": "Small rounded low-attenuation focus at the inferior margin of the left hepatic lobe. Its proximity to the porta hepatis makes the parenchymal boundary uncertain."
+  },
+  "stats": [
+    {
+      "panel": 1,
+      "core": 94.0,
+      "annulus": 88.0,
+      "difference": -6.0
+    },
+    {
+      "panel": 2,
+      "core": 79.0,
+      "annulus": 79.0,
+      "difference": 0.0
+    },
+    {
+      "panel": 3,
+      "core": 51.0,
+      "annulus": 35.0,
+      "difference": -16.0
+    },
+    {
+      "panel": 4,
+      "core": 0.0,
+      "annulus": 0.0,
+      "difference": 0.0
+    }
+  ],
+  "direct_fallback": false,
+  "reader_asset_hashes": [
+    "ddfb55a637f95da423eb89089e7d9b608cf1110cbd187054f4411b50434a5c75"
+  ],
+  "reader_raw_event_log": "M01.a1795270134888932224.jsonl"
+}

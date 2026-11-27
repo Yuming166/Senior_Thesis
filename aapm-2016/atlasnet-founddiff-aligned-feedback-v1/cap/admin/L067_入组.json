@@ -1,0 +1,13 @@
+{
+  "case": "L067",
+  "lesion": "L067_4",
+  "baseline": [
+    "L067_1"
+  ],
+  "local_reference": [
+    "L067_1",
+    "L067_4"
+  ],
+  "eligible": true,
+  "threshold": 0.5754687786102295
+}

@@ -1,0 +1,254 @@
+{
+  "31034F162E": {
+    "native_crop_start_xyz": [
+      31,
+      213,
+      62
+    ],
+    "shape_zyx": [
+      17,
+      75,
+      75
+    ],
+    "spacing_xyz_mm": [
+      0.8203125,
+      0.8203125,
+      2.0
+    ],
+    "pair_count": 0
+  },
+  "9B86F4A0E0": {
+    "native_crop_start_xyz": [
+      62,
+      214,
+      183
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 6
+  },
+  "55353CB14F": {
+    "native_crop_start_xyz": [
+      97,
+      91,
+      170
+    ],
+    "shape_zyx": [
+      17,
+      91,
+      91
+    ],
+    "spacing_xyz_mm": [
+      0.6640625,
+      0.6640625,
+      2.0
+    ],
+    "pair_count": 6
+  },
+  "F0E5813DA7": {
+    "native_crop_start_xyz": [
+      154,
+      134,
+      188
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 3
+  },
+  "C1DB403F58": {
+    "native_crop_start_xyz": [
+      64,
+      230,
+      211
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 2
+  },
+  "9A0E3C482E": {
+    "native_crop_start_xyz": [
+      65,
+      163,
+      62
+    ],
+    "shape_zyx": [
+      17,
+      75,
+      75
+    ],
+    "spacing_xyz_mm": [
+      0.8203125,
+      0.8203125,
+      2.0
+    ],
+    "pair_count": 3
+  },
+  "DDE954638F": {
+    "native_crop_start_xyz": [
+      36,
+      200,
+      152
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 4
+  },
+  "AE0ABA61D8": {
+    "native_crop_start_xyz": [
+      188,
+      84,
+      188
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 6
+  },
+  "E1CFADA339": {
+    "native_crop_start_xyz": [
+      113,
+      233,
+      211
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 0
+  },
+  "DE0D5D1D5F": {
+    "native_crop_start_xyz": [
+      77,
+      234,
+      152
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 3
+  },
+  "184449D8C3": {
+    "native_crop_start_xyz": [
+      38,
+      231,
+      170
+    ],
+    "shape_zyx": [
+      17,
+      91,
+      91
+    ],
+    "spacing_xyz_mm": [
+      0.6640625,
+      0.6640625,
+      2.0
+    ],
+    "pair_count": 3
+  },
+  "C423E36C7B": {
+    "native_crop_start_xyz": [
+      45,
+      179,
+      183
+    ],
+    "shape_zyx": [
+      17,
+      81,
+      81
+    ],
+    "spacing_xyz_mm": [
+      0.7421875,
+      0.7421875,
+      2.0
+    ],
+    "pair_count": 3
+  },
+  "88BB1035AF": {
+    "native_crop_start_xyz": [
+      143,
+      78,
+      170
+    ],
+    "shape_zyx": [
+      17,
+      91,
+      91
+    ],
+    "spacing_xyz_mm": [
+      0.6640625,
+      0.6640625,
+      2.0
+    ],
+    "pair_count": 6
+  },
+  "132FAF222F": {
+    "native_crop_start_xyz": [
+      37,
+      189,
+      170
+    ],
+    "shape_zyx": [
+      17,
+      91,
+      91
+    ],
+    "spacing_xyz_mm": [
+      0.6640625,
+      0.6640625,
+      2.0
+    ],
+    "pair_count": 3
+  }
+}

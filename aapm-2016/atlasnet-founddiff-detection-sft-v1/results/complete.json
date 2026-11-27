@@ -1,0 +1,15 @@
+{
+  "threshold": 0.5754687786102295,
+  "files": {
+    "检测反馈与域适配报告.txt": "50fe0dd69ee4a229d484d8093876e3af049d6e54eb20c60583ac6b8232805cc2",
+    "逐灶对照.csv": "9620e36331062cced04de334dc52903e8f579d61d46931ab2a7d0b1dfa1995b8",
+    "按患者整卷对照.csv": "34395856cbefa0932b952777682b3088b262edc55dfada1a5ddd739dae87b2e2",
+    "独立冻结检测器.csv": "13ca5367364fe51985af08f31615a91ce30abcc0d4face7fc4962ad849e30456",
+    "domain_training.csv": "227b4f699a3cc2e30301c10ca3bfe27e0eeccf1353efc6611c8e3a1995954978",
+    "病灶HU与形态指标.csv": "7a7c36f60b4b836c0bcc13e086aa8b1987661fe43cc6547aab95f99256214c3f",
+    "整肝HU误差.csv": "1035282c67a91d6dc49e8259c3d1e3c20a37ecd24aa898187656bd99a7c64acc",
+    "sft_training.csv": "a5115ddf6615abeff49c2cbd7ce34abd69c5cef4ec02d842fe307a748817306a",
+    "AtlasNet候选与报警.csv": "2b5265a23908f72b2d1000a20521290582ed0726bf770d17df98789372537eda",
+    "training_observer.csv": "8579408fcc6049ea72d846e0dec15dc6e959f666db8171637c1ef8d2943b765b"
+  }
+}

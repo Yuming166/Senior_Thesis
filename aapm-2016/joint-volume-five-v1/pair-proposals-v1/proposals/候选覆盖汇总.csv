@@ -1,0 +1,7 @@
+﻿seed,mode,n,peak_a,peak_b,any_peak,both_peak,distinct,all_eligible,top1,top3,top5,top10,miss_no_peak,miss_only_one_endpoint,miss_reuses_peak,miss_separation,miss_depth10,median_peaks,median_pairs
+primary,standard,240,227,225,240,212,212,212,52,95,117,147,0,28,0,0,65,14.0,71.5
+primary,uncoupled,240,227,221,240,208,208,208,58,99,118,149,0,32,0,0,59,14.0,68.5
+primary,joint,240,227,221,240,208,208,208,57,101,120,152,0,32,0,0,56,14.0,69.5
+repeat,uncoupled,240,225,222,239,208,208,208,56,100,117,148,1,31,0,0,60,14.0,70.5
+repeat,joint,240,223,220,239,204,204,204,58,98,116,148,1,35,0,0,56,14.0,70.5
+fixed,raw,240,236,238,240,234,234,234,30,62,81,105,0,6,0,0,129,21.0,166.5

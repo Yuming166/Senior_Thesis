@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "liver_vessels",
+  "case": "L096",
+  "execution": "reuse",
+  "input_nifti_sha256": "f3ed98f03d1d51083d8d38c802ec00616fe5cd91c6934017f22d0dacf70df5e1",
+  "mask_sha256": "06ffa311b7eb57474b3b5d44b8faa68c87ff5a00d8b2bbf3a246dee243664626",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-postreview-seven-v1/cad/runs/review/liver_vessels/L096.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-oracle-seven-v1/cad/runs/target_strong/liver_vessels/L096.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T13:19:57+0800"
+}

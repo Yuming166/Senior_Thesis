@@ -1,0 +1,22 @@
+{
+  "M01": {
+    "manifest": "0f71e20970adf231f04b9740e7b289909c28d1a77433acdf538fb4689b2f77fb",
+    "low_raster": "f5b532f1556330e7655e0a012d1e065b687f5a424218fc1d85397f24b226b4ed",
+    "routine_raster": "4e1522e791a911e412f3c7ef9016e19e6781b8b3d9fb2a8f5cf5013b77542fb9"
+  },
+  "M02": {
+    "manifest": "4f1c97cf900df0def8f6c312c0086f2250b73ebd29f106ce0d47ff916d454307",
+    "low_raster": "75fd4ef861f2b113f6ecc7316fd26563e7810f814245f2a2e1101909e02f5c65",
+    "routine_raster": "1e9ac59974bb8625ce6a51103470c8e6d78123a53e0bfd44b668f9e0c7124f98"
+  },
+  "M03": {
+    "manifest": "76eb31ad23041e4865ed7a008055b2cf754348207e1e92af27cc2a55fe598fef",
+    "low_raster": "08af109f39339249df8f5c1260b1c9100f02792d51dadb06ae78c0450d2b299e",
+    "routine_raster": "3c3cc73a188b7b1d6f1c39c997f69a67b18466e43b607909383c6857de4c69ed"
+  },
+  "M04": {
+    "manifest": "50ed8b371b91a684cfbda8c3ef0792b65670e88ae070db8909bead97091c597b",
+    "low_raster": "534e52f06e55f2e6761a22d381ff0a9ad00ecc95367ede3d1c4b22b9018ccd1c",
+    "routine_raster": "e3dce392831a920c878cf14efd8aab65dcd0cbefb5993ee83a4ade92439c8a25"
+  }
+}

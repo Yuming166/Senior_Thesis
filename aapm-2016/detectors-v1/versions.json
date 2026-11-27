@@ -1,0 +1,14 @@
+{
+  "TotalSegmentator": "2.18.0",
+  "nnunetv2": "2.8.1",
+  "dynamic-network-architectures": "0.4.4",
+  "torch": "2.8.0",
+  "torchvision": "0.23.0",
+  "scipy": "1.18.1",
+  "numpy": "2.5.5",
+  "nibabel": "5.5.0",
+  "pydicom": "3.0.2",
+  "monai_for_universal": "0.9.0",
+  "universal_revision": "ljwztc/CLIP-Driven-Universal-Model 43c12399cc98a40f447342a8dc2cecae5edae84c",
+  "universal_sha256": "cde35d9ca344a744c849ebe0cd086cb64984e79f605376c56bd04531c767ed07"
+}

@@ -1,0 +1,8 @@
+﻿case,lesion,diagnosis,raw_low,paired_routine,baseline,target_strong,target_weak,sham_strong,sham_weak
+L067,L067_4,Benign cyst,,clip_universal|liver_lesions,,,,,
+L067,L067_5,Benign cyst,,liver_lesions,clip_universal|liver_lesions,clip_universal,clip_universal,clip_universal|liver_lesions,clip_universal|liver_lesions
+L096,L096_3,Hemangioma,,clip_universal,,,,,
+L143,L143_4,Cancer (metastasis),,liver_lesions,,,,,
+L291,L291_3,Cancer (metastasis),,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_lesions|liver_vessels
+L291,L291_5,Cancer (metastasis),,clip_universal|liver_lesions|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_vessels,clip_universal|liver_vessels
+L291,L291_8,Focal fat/focal fatty sparing,,clip_universal,clip_universal,clip_universal,clip_universal,clip_universal,clip_universal

@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-11-21T07:43:36.554219+00:00",
+  "rules": [
+    "native baseline_score > 0.5",
+    "decision=supported, verify combined_score >= 1",
+    "exploratory ld_evidence >= 1"
+  ],
+  "sha256": {
+    "prespecified.py": "c5a75763c57d8090625c87395127a9f3df336c4ea239edcad9a3096f0a827554",
+    "evaluation-lock.json": "40e4d01b8d5a4116a9790857e7cc319b56d78c91c96f8aececc297c2f0f47e48"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "arm": "review",
+  "model": "clip_universal",
+  "case": "L143",
+  "execution": "reuse",
+  "input_nifti_sha256": "b1f6b61e029e943d517e860a091dc0faa9a04dbce9950abb667fa26ee2088d2d",
+  "mask_sha256": "c8ff9b2b100c7251f9c97360ca0fbaad7e1687374e4e2d465cbb8b673efa5688",
+  "source_audit": "/mnt/data/ymgao/aapm-2016/hu-postreview-seven-v1/cad/runs/review/clip_universal/L143.json",
+  "source_mask": "/mnt/data/ymgao/aapm-2016/hu-postreview-seven-v1/cad/runs/review/clip_universal/L143.nii.gz",
+  "seconds": 0,
+  "gpu": null,
+  "completed_local": "2026-11-21T13:20:02+0800"
+}

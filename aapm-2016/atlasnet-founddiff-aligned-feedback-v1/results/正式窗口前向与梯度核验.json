@@ -1,0 +1,49 @@
+{
+  "forward": {
+    "case": "L143",
+    "roi": "lesion_region/L143/261/168/119",
+    "processed_tiles": 12,
+    "mirrors": 8,
+    "roi_voxels": 87,
+    "tile_input_max_abs": 4.76837158203125e-07,
+    "native_raw_logit_max_abs": 0.0078125,
+    "native_raw_logit_mean_abs": 0.0007943339878693223,
+    "native_raw_logit_exact_fraction": 0.6551724137931034,
+    "official_pooled": 5.9464287757873535,
+    "differentiable_pooled": 5.945870876312256,
+    "founddiff_pooled": -9.381696701049805,
+    "scope_matched_reference_pooled": 5.961774826049805,
+    "seconds_forward": 3.014283959598591
+  },
+  "gradient": {
+    "active": true,
+    "response": 2.109828472137451,
+    "loss": 0.26815569400787354,
+    "input_grad_l2": 0.013437345623970032,
+    "network_params_require_grad": 0,
+    "directions": [
+      {
+        "perturbation_rms_hu": 0.5,
+        "numerical": -0.11550171673297882,
+        "autodiff": -0.11626068502664566,
+        "relative_error": 0.006528159484806858,
+        "same_sign": true
+      },
+      {
+        "perturbation_rms_hu": 1.0,
+        "numerical": -0.11696551740169525,
+        "autodiff": -0.11626068502664566,
+        "relative_error": 0.00606251696253167,
+        "same_sign": true
+      },
+      {
+        "perturbation_rms_hu": 2.0,
+        "numerical": -0.12132242135703564,
+        "autodiff": -0.11626068502664566,
+        "relative_error": 0.04353781615195096,
+        "same_sign": true
+      }
+    ]
+  },
+  "paired_native_ref": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-observer-audit-v1/inputs/routine_core/L143.nii"
+}

@@ -1,0 +1,221 @@
+{
+  "provenance": {
+    "manifest": "/mnt/data/ymgao/aapm-2016/atlasnet-ld-blind-v1/candidates/frozen.json",
+    "manifest_sha256": "61b02b169ee6f5c2d82f8bdd76732c0bf5ae364ebb2e63331174d579837f26db",
+    "member_count": 16,
+    "unique_verified_input_files": 51,
+    "protocol_sha256": "9e38bc890f7c0d43c9fee6e28c8d36518b5211927a052ace7aec61e5ee70481e",
+    "rule_source": "/mnt/data/ymgao/aapm-2016/blind-astra-v1/code/score.py",
+    "rule_sha256": "70374314bb1e25a551902f259bb914927aae9802b586623f46db3e0278fde2c5",
+    "verified_before_reference_utc": "2026-11-21T07:20:16.569925+00:00",
+    "reference": "/mnt/data/ymgao/aapm-2016/blind-astra-v1/results/reference.csv",
+    "reference_sha256": "7188289510b35d2758534ce1bf7b8bee214569052cb520c559146a2e9c0e2e14"
+  },
+  "cases": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333",
+    "L506"
+  ],
+  "reference_count": 31,
+  "diagnosis_counts": {
+    "Cancer (metastasis)": 20,
+    "Focal fat/focal fatty sparing": 3,
+    "Hemangioma": 3,
+    "Post op/Post RFA defect": 1,
+    "Benign cyst": 3,
+    "Vascular - Perfusion defect": 1
+  },
+  "endpoint": "Maximum-cardinality, minimum normalized XY/Z cost, one candidate per lesion and one lesion per candidate, within case.",
+  "unmatched_definition": "A candidate with no one-to-one match to the supplied coordinates. This is an operational FP count, without independent pathology adjudication.",
+  "arms": {
+    "primary_top5": {
+      "candidates": 50,
+      "matched": 8,
+      "missed": 23,
+      "unmatched": 42,
+      "recall": 0.25806451612903225,
+      "unmatched_per_case": 4.2,
+      "precision": 0.16
+    },
+    "hard_all": {
+      "candidates": 16,
+      "matched": 6,
+      "missed": 25,
+      "unmatched": 10,
+      "recall": 0.1935483870967742,
+      "unmatched_per_case": 1.0,
+      "precision": 0.375
+    },
+    "primary_hard_only": {
+      "candidates": 16,
+      "matched": 6,
+      "missed": 25,
+      "unmatched": 10,
+      "recall": 0.1935483870967742,
+      "unmatched_per_case": 1.0,
+      "precision": 0.375
+    },
+    "primary_peak_only": {
+      "candidates": 34,
+      "matched": 4,
+      "missed": 27,
+      "unmatched": 30,
+      "recall": 0.12903225806451613,
+      "unmatched_per_case": 3.0,
+      "precision": 0.11764705882352941
+    }
+  },
+  "primary_composition": {
+    "hard_component": {
+      "candidates": 16,
+      "matched": 6,
+      "unmatched": 10
+    },
+    "residual_peak": {
+      "candidates": 34,
+      "matched": 2,
+      "unmatched": 32
+    }
+  },
+  "primary_diagnoses": [
+    {
+      "arm": "primary_top5",
+      "diagnosis": "Benign cyst",
+      "reference": 3,
+      "matched": 0,
+      "missed": 3,
+      "recall": 0.0,
+      "matched_lesions": "",
+      "missed_lesions": "L067_4|L067_5|L143_2"
+    },
+    {
+      "arm": "primary_top5",
+      "diagnosis": "Cancer (metastasis)",
+      "reference": 20,
+      "matched": 7,
+      "missed": 13,
+      "recall": 0.35,
+      "matched_lesions": "L506_1|L291_1|L310_1|L286_1|L192_4|L143_1|L096_1",
+      "missed_lesions": "L506_2|L291_2|L291_3|L291_4|L291_5|L192_1|L192_2|L192_3|L192_5|L143_3|L143_4|L096_2|L096_4"
+    },
+    {
+      "arm": "primary_top5",
+      "diagnosis": "Focal fat/focal fatty sparing",
+      "reference": 3,
+      "matched": 0,
+      "missed": 3,
+      "recall": 0.0,
+      "matched_lesions": "",
+      "missed_lesions": "L291_6|L291_7|L291_8"
+    },
+    {
+      "arm": "primary_top5",
+      "diagnosis": "Hemangioma",
+      "reference": 3,
+      "matched": 1,
+      "missed": 2,
+      "recall": 0.3333333333333333,
+      "matched_lesions": "L067_1",
+      "missed_lesions": "L067_2|L096_3"
+    },
+    {
+      "arm": "primary_top5",
+      "diagnosis": "Post op/Post RFA defect",
+      "reference": 1,
+      "matched": 0,
+      "missed": 1,
+      "recall": 0.0,
+      "matched_lesions": "",
+      "missed_lesions": "L067_3"
+    },
+    {
+      "arm": "primary_top5",
+      "diagnosis": "Vascular - Perfusion defect",
+      "reference": 1,
+      "matched": 0,
+      "missed": 1,
+      "recall": 0.0,
+      "matched_lesions": "",
+      "missed_lesions": "L096_5"
+    }
+  ],
+  "primary_cysts": {
+    "references": 3,
+    "matched": 0,
+    "hits": [],
+    "misses": [
+      "L067_4",
+      "L067_5",
+      "L143_2"
+    ]
+  },
+  "L291_pair": {
+    "primary_top5": {
+      "L291_1": "L291-P0003",
+      "L291_3": null,
+      "both_distinct": 0
+    },
+    "hard_all": {
+      "L291_1": null,
+      "L291_3": null,
+      "both_distinct": 0
+    },
+    "primary_hard_only": {
+      "L291_1": null,
+      "L291_3": null,
+      "both_distinct": 0
+    },
+    "primary_peak_only": {
+      "L291_1": "L291-P0003",
+      "L291_3": null,
+      "both_distinct": 0
+    }
+  },
+  "primary_hits": [
+    "L067_1",
+    "L096_1",
+    "L143_1",
+    "L192_4",
+    "L286_1",
+    "L291_1",
+    "L310_1",
+    "L506_1"
+  ],
+  "primary_misses": [
+    "L067_2",
+    "L067_3",
+    "L067_4",
+    "L067_5",
+    "L096_2",
+    "L096_3",
+    "L096_4",
+    "L096_5",
+    "L143_2",
+    "L143_3",
+    "L143_4",
+    "L192_1",
+    "L192_2",
+    "L192_3",
+    "L192_5",
+    "L291_2",
+    "L291_3",
+    "L291_4",
+    "L291_5",
+    "L291_6",
+    "L291_7",
+    "L291_8",
+    "L506_2"
+  ],
+  "primary_miss_reasons": {
+    "no hard mask voxel in tolerance region and no eligible Top5 representative": 22,
+    "eligible Top5 representative assigned to another lesion": 1
+  },
+  "checked_utc": "2026-11-21T07:20:17.782117+00:00"
+}

@@ -1,0 +1,10 @@
+﻿roi,comparison,aggregation,delta_small,delta_whole
+lesion_region/L310/150/311/185,complete_routine_vs_founddiff,within_each_ROI,-0.28926944732666016,0.5199041366577148
+lesion_region/L310/150/311/186,complete_routine_vs_founddiff,within_each_ROI,0.5540943145751953,0.603001594543457
+lesion_region/L310/150/311/187,complete_routine_vs_founddiff,within_each_ROI,-0.7188105583190918,0.6149959564208984
+lesion_region/L310/146/314/186,complete_routine_vs_founddiff,within_each_ROI,2.579174041748047,0.6085186004638672
+lesion_region/L310/154/308/186,complete_routine_vs_founddiff,within_each_ROI,-1.2297840118408203,0.6062707901000977
+L310_1: 5 repeated ROIs,complete_routine_vs_founddiff,median_of_5_paired_deltas,-0.28926944732666016,0.6062707901000977
+lesion_region/L310/146/314/186,routine_core_vs_founddiff,selected_single_ROI,1.164863109588623,-1.9762840270996094
+lesion_region/L310/146/314/186,fit_fidelity_vs_founddiff,selected_single_ROI,1.0718011856079102,-1.9602413177490234
+lesion_region/L310/146/314/186,fit_task_vs_founddiff,selected_single_ROI,3.28853702545166,-0.9321279525756836

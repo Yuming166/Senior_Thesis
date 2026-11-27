@@ -1,0 +1,17 @@
+{
+  "checkpoint_sha256": "67b3404f63950f1b795d72d5040146efe9dbd3f0905e1ba6a5f0a52f7c1cb1b2",
+  "checkpoint_train": [
+    "L067",
+    "L109",
+    "L192",
+    "L291",
+    "L333"
+  ],
+  "selected_cases": [
+    "L057",
+    "L061",
+    "L106",
+    "L123"
+  ],
+  "intersection": []
+}

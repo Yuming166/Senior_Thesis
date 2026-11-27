@@ -1,0 +1,35 @@
+{
+  "group": "B",
+  "alias": "M04",
+  "target": "L291_3",
+  "case": "L291",
+  "arm": "r20_routine_inside",
+  "radius_mm": 20,
+  "taper_mm": 4,
+  "inside": "routine",
+  "uses_annotation": true,
+  "uses_routine": true,
+  "routine_sha256": "c3116a84039937ce6cb575a4831efe63ce7b28c5f9a823f951cad11eb9c2bbc8",
+  "center_xy": [
+    153.0,
+    273.0
+  ],
+  "arm_pass": true,
+  "volume": "/mnt/data/ymgao/aapm-2016/atlasnet-founddiff-mechanism-v1/runs/M04/reconstruction/r20_routine_inside/ct/L291.nii",
+  "volume_sha256": "4709ebf1d4246eb18db60fa4d9943cf1ff5456741c8d25800eb92e67ffdc04a6",
+  "source_sha256": "ca2976e56ee42afecd5cf09338234b174ccf9c5faa510ea999f761fcf142f1c7",
+  "founddiff_sha256": "640b9f89c1ac5f0b3bba001ab9a3d029b609f7ec9a6a944edace38f98442b33a",
+  "output_z_indices": [
+    221,
+    220,
+    219,
+    218
+  ],
+  "dicom_instances": [
+    122,
+    123,
+    124,
+    125
+  ],
+  "changed_planes": 4
+}
